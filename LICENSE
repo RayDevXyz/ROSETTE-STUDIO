@@ -1,21 +1,30 @@
-MIT License
+Rosette Studio
+Copyright (c) 2026 Ray (https://github.com/RayDevXyz)
 
-Copyright (c) 2026 Ray
+This work, including the source code, the 3D models and the STL files it
+generates, the plate presets, the logo and the documentation, is licensed
+under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International License (CC BY-NC-SA 4.0).
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+In short (the full legal text below is what counts):
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+  You MAY
+    - use it, print the parts and plates for yourself, and share them;
+    - change it, build on it and contribute your changes back.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+  Under these terms
+    - Attribution: credit "Rosette Studio by Ray", link to this license and
+      to https://github.com/RayDevXyz/ROSETTE-STUDIO, and say if you made
+      changes.
+    - NonCommercial: you may not use it for commercial purposes. That
+      includes selling the software, selling STL files or printed parts made
+      with it, or offering it as a paid service.
+    - ShareAlike: if you share a changed version, you must share it under
+      this same license.
+
+  Want to use it commercially? Ask the author for permission first.
+
+Full legal text:
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Human-readable summary:
+  https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -6,6 +6,8 @@
 
 <p align="center"><i>A small workshop for carved corner rosettes on bookcases.</i></p>
 
+<p align="center"><a href="LICENSE"><img alt="License: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-8b1e1e"></a></p>
+
 Old bookcases often have a carved wooden rosette on each corner block. **Rosette Studio** makes that idea 3D-printable. A holder press-fits onto your bookcase without screws or glue, and a small carved plate pops into its face. You design the plates in the browser, export print-ready STL files, and swap plates whenever you like.
 
 Everything runs in one HTML file with no build tools, no server and no dependencies.
@@ -130,6 +132,17 @@ python3 tests/check_stl.py tests/out
 
 `generator/` contains the original command-line version: the post, edge and L-corner holders plus plate presets, and `png2plate.py` to turn any grayscale image into a plate. See [`generator/README.md`](generator/README.md).
 
+## Contributing
+
+Contributions are welcome: bug fixes, new presets, new holder types and print-test reports. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
-[MIT](LICENSE) © 2026 Ray
+© 2026 Ray. Licensed under [Creative Commons BY-NC-SA 4.0](LICENSE).
+
+- ✅ Use it, print the parts for yourself, share them, change them and contribute back
+- ✅ Credit *Rosette Studio by Ray* and link back here
+- ❌ **No commercial use.** Don't sell the software, the STL files or printed parts, or offer it as a paid service
+- 🔁 Share changed versions under the same license
+
+For commercial use, ask first.
