@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosette Studio</title>
+<meta name="description" content="Design carved rosette plates and 3D-printable press-fit holders for the corners of your bookcase.">
+<link rel="icon" type="image/svg+xml" href="/*FAVICON*/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cinzel+Decorative:wght@700&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{
+  --oak0:#0d0805; --oak1:#21150c; --oak2:#33210f; --oak3:#4a3019;
+  --parch:#ecdcb6; --parch2:#e3cfa1; --parch3:#f5ead0; --rule:#b0905a; --rule2:#8c6b3a;
+  --ink:#2a1a0d; --ink2:#5a4129; --ink3:#86694a;
+  --gold:#c9a24a; --gold2:#ecd08a; --red:#8b1e1e; --red2:#b23a2e; --verd:#3e6a55; --verd2:#5f957a; --blue:#2f4a6b;
+  --r:3px;
+  --cap:"Cinzel","Trajan Pro",Georgia,serif; --deco:"Cinzel Decorative","Cinzel",Georgia,serif;
+  --fell:"IM Fell English","Iowan Old Style","Palatino Linotype",Georgia,serif; --sc:"IM Fell English SC","IM Fell English",Georgia,serif;
+  --black:"UnifrakturMaguntia","Old English Text MT","Cinzel",serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--oak0);color:var(--ink);font:15px/1.35 var(--fell);overflow:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+/* candle-lit study behind the model */
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;
+  background:
+    radial-gradient(ellipse 60% 55% at 55% 38%,rgba(255,190,110,.20) 0%,rgba(255,170,80,.06) 45%,transparent 70%),
+    repeating-linear-gradient(90deg,rgba(0,0,0,.10) 0 2px,transparent 2px 9px,rgba(255,220,170,.025) 9px 10px,transparent 10px 23px),
+    radial-gradient(ellipse at 50% 40%,#3c2615 0%,#1d1209 55%,#0a0604 100%)}
+/* ---------- wooden plaques (top bar, status, view tools) */
+.plaque{background:linear-gradient(180deg,#4a3019 0%,#33210f 55%,#28190b 100%);border:1px solid #7a5a2c;
+  box-shadow:inset 0 1px 0 rgba(236,208,138,.25),inset 0 0 0 2px rgba(0,0,0,.35),0 3px 10px rgba(0,0,0,.55);border-radius:var(--r);color:var(--gold2)}
+#top{position:fixed;left:10px;right:10px;top:10px;height:40px;display:flex;align-items:center;gap:8px;pointer-events:none;z-index:5}
+#top>*{pointer-events:auto}
+.brand{height:40px;display:flex;align-items:center;gap:8px;padding:0 12px 0 6px}
+.brand svg{width:30px;height:30px;filter:drop-shadow(0 1px 1px rgba(0,0,0,.6))}
+.brand .wm{font:400 23px/1 var(--black);color:var(--gold2);text-shadow:0 1px 0 #000,0 0 10px rgba(201,162,74,.25);letter-spacing:.01em;margin-top:2px}
+.seg{display:flex;padding:3px;gap:3px}
+.seg button{border:1px solid transparent;background:transparent;padding:0 12px;height:30px;border-radius:2px;cursor:pointer;font:700 11px var(--cap);letter-spacing:.14em;color:#d8bf86}
+.seg button:hover{color:var(--gold2)}
+.seg button.on{background:linear-gradient(180deg,#a5302a,#7a1818);color:#f7e3b0;border-color:#d9a94e;box-shadow:inset 0 1px 0 rgba(255,220,160,.3),0 1px 3px rgba(0,0,0,.6);text-shadow:0 1px 0 rgba(0,0,0,.6)}
+#dockBody .seg{background:var(--parch2);border:1px solid var(--rule);border-radius:var(--r);flex-wrap:wrap}
+#dockBody .seg button{color:var(--ink2)}
+#dockBody .seg button:hover{color:var(--red)}
+#dockBody .seg.c button.on{background:linear-gradient(180deg,#4f7f67,#33594a);border-color:#a9c4a2;color:#f2ead2}
+.spacer{flex:1}
+.btn{height:32px;padding:0 12px;border-radius:2px;border:1px solid #7a5a2c;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
+  background:linear-gradient(180deg,#4a3019,#2e1d0e);color:var(--gold2);font:700 11px var(--cap);letter-spacing:.12em;
+  box-shadow:inset 0 1px 0 rgba(236,208,138,.22),0 2px 6px rgba(0,0,0,.5)}
+.btn:hover{border-color:var(--gold);color:#fff1c8}
+.btn.pri{background:radial-gradient(circle at 35% 30%,#c9473c 0%,#9b2420 45%,#6e1212 100%);border-color:#e0b25a;color:#fbe9bd;text-shadow:0 1px 0 rgba(0,0,0,.5)}
+.btn.cy{background:linear-gradient(180deg,#527f68,#30564a);border-color:#a9c4a2;color:#f2ead2}
+.btn.sm{height:25px;padding:0 9px;font-size:10px}
+.btn.ic{width:34px;padding:0;justify-content:center}
+.btn:disabled{opacity:.38;cursor:default}
+.tb{display:flex;gap:4px;padding:3px}
+/* ---------- parchment dock */
+.parch{background:
+   radial-gradient(ellipse at 20% 0%,rgba(255,255,240,.55),transparent 55%),
+   radial-gradient(ellipse at 90% 100%,rgba(140,100,50,.22),transparent 60%),
+   radial-gradient(circle at 70% 30%,rgba(160,120,60,.08),transparent 40%),
+   linear-gradient(180deg,#efe0bd,#e6d3a7);
+  border:1px solid #6d4f27;box-shadow:inset 0 0 0 3px #e9d8b0,inset 0 0 0 4px var(--rule),inset 0 0 22px rgba(120,80,30,.35),0 8px 26px rgba(0,0,0,.6);color:var(--ink)}
+#dock{position:fixed;left:10px;top:60px;bottom:42px;width:316px;display:flex;flex-direction:column;z-index:4;border-radius:4px;transition:transform .2s ease}
+#dock.hide{transform:translateX(-340px)}
+#dockHead{display:flex;align-items:center;gap:6px;padding:10px 10px 8px 14px;margin:4px 4px 0;border-bottom:1px solid var(--rule)}
+#dockHead .t{font:700 13px var(--cap);letter-spacing:.16em;color:var(--red);flex:1}
+#dockHead .t::before{content:"❧ ";color:var(--rule2)}
+#dockBody{overflow:auto;padding:8px 14px 16px;flex:1;scrollbar-width:thin;scrollbar-color:#a88a58 transparent;margin:0 4px 4px}
+.sec{margin:8px 0 14px}
+.sec>h4{margin:0 0 8px;font:700 10.5px var(--cap);letter-spacing:.18em;color:var(--red);text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.sec>h4::after{content:"";flex:1;height:3px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{border:1px solid var(--rule);background:var(--parch3);border-radius:2px;padding:3px 9px;font:400 13.5px var(--fell);cursor:pointer;color:var(--ink);box-shadow:0 1px 0 rgba(255,255,255,.5)}
+.chip:hover{border-color:var(--red);color:var(--red)}
+.row{display:grid;grid-template-columns:94px 1fr 58px;align-items:center;gap:8px;margin:4px 0}
+.row label{font:400 13.5px var(--sc);color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row.wide{grid-template-columns:94px 1fr}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:20px;background:transparent;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;border:1px solid #9a7c4c;background:linear-gradient(90deg,var(--red) var(--p,50%),#d9c393 var(--p,50%))}
+input[type=range]::-moz-range-track{height:4px;background:#d9c393;border:1px solid #9a7c4c;border-radius:2px}
+input[type=range]::-moz-range-progress{height:4px;background:var(--red);border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;margin-top:-6px;border:1px solid #6d4f27;
+  background:radial-gradient(circle at 35% 30%,#fff2c4,#d8b25c 55%,#8f6b2a);box-shadow:0 1px 2px rgba(0,0,0,.45)}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;border:1px solid #6d4f27;background:radial-gradient(circle at 35% 30%,#fff2c4,#d8b25c 55%,#8f6b2a)}
+.cy input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--verd) var(--p,50%),#d9c393 var(--p,50%))}
+.cy input[type=range]::-moz-range-progress{background:var(--verd)}
+.num{width:58px;height:25px;border:1px solid var(--rule);background:var(--parch3);border-radius:2px;padding:0 5px;font:400 14px var(--fell);text-align:right;color:var(--ink);box-shadow:inset 0 1px 2px rgba(90,60,20,.18)}
+.num:focus,.txt:focus,select:focus,textarea:focus{outline:1px solid var(--red);border-color:var(--red)}
+select,.txt{height:27px;border:1px solid var(--rule);background:var(--parch3);border-radius:2px;padding:0 6px;font:400 14px var(--fell);width:100%;color:var(--ink)}
+.tog{display:flex;align-items:center;gap:8px;cursor:pointer;font:400 13.5px var(--fell);color:var(--ink2);margin:7px 0}
+.tog input{display:none}
+.tog span.sw{width:30px;height:16px;border-radius:9px;background:#cdb789;border:1px solid #9a7c4c;position:relative;flex:none;transition:.15s}
+.tog span.sw::after{content:"";position:absolute;left:1px;top:1px;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e9e2d0,#8a8478);transition:.15s}
+.tog input:checked+span.sw{background:#7e1d1d;border-color:#5a1212}
+.tog input:checked+span.sw::after{left:15px;background:radial-gradient(circle at 35% 30%,#fff2c4,#d8b25c 55%,#8f6b2a)}
+/* layers: little slips of parchment */
+.layer{border:1px solid var(--rule);border-radius:2px;margin:5px 0;background:rgba(250,242,222,.75);box-shadow:0 1px 2px rgba(90,60,20,.15)}
+.layer.sel{border-color:var(--red);box-shadow:0 0 0 1px rgba(139,30,30,.25),0 2px 6px rgba(90,60,20,.25);background:var(--parch3)}
+.lh{display:flex;align-items:center;gap:4px;padding:4px 5px 4px 6px;cursor:pointer}
+.lh .nm{flex:1;font:400 14.5px var(--fell);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lh .md{font:700 8.5px var(--cap);letter-spacing:.12em;padding:2px 5px;border-radius:2px;background:#d8c290;color:var(--ink2);text-transform:uppercase}
+.lh .md.carve{color:#f2ead2;background:var(--blue)} .lh .md.set{color:#f7e3b0;background:var(--red)} .lh .md.add{color:#f2ead2;background:var(--verd)}
+.ib{width:22px;height:22px;border:0;background:transparent;color:var(--ink3);cursor:pointer;border-radius:2px;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.ib:hover{background:rgba(139,30,30,.1);color:var(--red)}
+.ib svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.layer.off .nm{color:var(--ink3);text-decoration:line-through}
+.lb{padding:3px 9px 9px;border-top:1px dashed var(--rule)}
+.addgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.addgrid button{height:29px;border:1px dashed var(--rule2);background:transparent;border-radius:2px;cursor:pointer;font:400 14px var(--fell);color:var(--ink2)}
+.addgrid button:hover{border-color:var(--red);color:var(--red);border-style:solid;background:rgba(139,30,30,.05)}
+.hint{font:italic 400 13.5px/1.42 var(--fell);color:var(--ink2);margin:7px 0}
+.hint b{color:var(--ink);font-style:normal;font-weight:400;font-family:var(--sc)}
+/* framed height map */
+#mini{position:fixed;right:10px;top:60px;width:186px;z-index:4;padding:10px;border-radius:3px}
+#mini canvas{width:160px;height:160px;display:block;border:3px solid #2a190d;outline:1px solid var(--gold);box-shadow:inset 0 0 12px rgba(0,0,0,.7),0 2px 6px rgba(0,0,0,.4)}
+#mini .t{font:700 10px var(--cap);letter-spacing:.16em;color:var(--red);margin:0 0 7px;display:flex;justify-content:space-between}
+#mini .t span:last-child{font:italic 400 12px var(--fell);letter-spacing:0;color:var(--ink2)}
+#vt{position:fixed;right:10px;bottom:44px;z-index:4;display:flex;flex-direction:column;gap:5px}
+#vt .btn{font-size:9.5px;letter-spacing:.08em;width:58px}
+#status{position:fixed;left:10px;right:10px;bottom:8px;height:27px;display:flex;align-items:center;gap:16px;padding:0 12px;z-index:4;
+  font:400 13.5px var(--fell);color:#d8bf86}
+#status b{color:var(--gold2);font-weight:400;font-family:var(--sc)}
+#status .dot{width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffe7a3,#f0a63a 50%,#a5560f);box-shadow:0 0 8px #f0a63a}
+#status .dot.busy{background:radial-gradient(circle at 40% 35%,#ffb3a3,#c9473c 50%,#6e1212);box-shadow:0 0 9px #c9473c}
+#status .msg{margin-left:auto;color:var(--gold2);font-style:italic;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#status .msg.err{color:#ff9a86}
+/* menus + modal on parchment */
+.menu{position:fixed;z-index:20;min-width:260px;border-radius:3px;padding:8px;display:none}
+.menu.open{display:block}
+.menu button{display:flex;flex-direction:column;align-items:flex-start;width:100%;border:0;background:transparent;padding:7px 10px;border-radius:2px;cursor:pointer;text-align:left}
+.menu button:hover{background:rgba(139,30,30,.09)}
+.menu button span{font:700 11.5px var(--cap);letter-spacing:.1em;color:var(--red)}
+.menu button small{font:italic 400 13px var(--fell);color:var(--ink2);margin-top:2px}
+.menu hr{border:0;border-top:1px solid var(--rule);margin:6px 4px}
+#modal{position:fixed;inset:0;background:rgba(10,6,3,.7);z-index:30;display:none;align-items:center;justify-content:center}
+#modal.open{display:flex}
+#modal .box{width:min(580px,92vw);max-height:80vh;overflow:auto;border-radius:3px;padding:20px 22px}
+#modal h3{margin:0 0 10px;font:700 15px var(--cap);letter-spacing:.14em;color:var(--red)}
+#modal textarea{width:100%;height:260px;background:var(--parch3);border:1px solid var(--rule);border-radius:2px;color:var(--ink);font:12px ui-monospace,Consolas,monospace;padding:8px}
+#modal p{margin:.5em 0}
+.kbd{font:700 10px var(--cap);border:1px solid var(--rule2);border-bottom-width:2px;border-radius:2px;padding:0 4px;color:var(--ink);background:var(--parch3)}
+/* ---------- about: an illuminated page */
+#about{position:fixed;left:0;right:0;top:58px;bottom:0;z-index:6;overflow:auto;display:none;padding:14px 12px 40px;
+  background:radial-gradient(ellipse at 50% 30%,rgba(30,18,9,.55),rgba(8,5,3,.92))}
+#about.open{display:block}
+.folio{max-width:780px;margin:0 auto;padding:40px 54px 46px;border-radius:2px;position:relative}
+.folio::before,.folio::after{content:"✠";position:absolute;top:14px;font-size:18px;color:var(--red);opacity:.75}
+.folio::before{left:18px}.folio::after{right:18px}
+.folio header{text-align:center;margin-bottom:14px}
+.folio header svg{width:116px;height:116px;filter:drop-shadow(0 3px 4px rgba(60,30,10,.45))}
+.folio h1{font:400 46px/1 var(--black);color:var(--red);margin:8px 0 2px;text-shadow:0 1px 0 rgba(255,255,255,.4)}
+.folio .sub{font:italic 400 18px var(--fell);color:var(--ink2)}
+.folio .orn{text-align:center;color:var(--rule2);letter-spacing:.6em;margin:14px 0;font-size:15px}
+.folio h2{font:700 15px var(--cap);letter-spacing:.16em;color:var(--red);margin:26px 0 8px;text-transform:uppercase}
+.folio p,.folio li{font:400 17px/1.55 var(--fell);color:var(--ink)}
+.folio ul{padding-left:22px}.folio li{margin:4px 0}
+.folio li::marker{content:"❦  ";color:var(--red)}
+.folio .lead::first-letter{float:left;font:700 64px/0.82 var(--deco);color:var(--red);padding:7px 10px 2px 0;margin-right:4px;
+  text-shadow:1px 1px 0 var(--gold),2px 2px 0 rgba(0,0,0,.15)}
+.folio .lead{min-height:4.2em}
+.folio a{color:var(--red);text-decoration-color:var(--rule)}
+.folio table{border-collapse:collapse;width:100%;margin:6px 0;font:400 16px var(--fell)}
+.folio td{border-bottom:1px solid var(--rule);padding:5px 6px;vertical-align:top}
+.folio td:first-child{font-family:var(--sc);color:var(--ink2);white-space:nowrap;width:150px}
+.folio footer{margin-top:28px;text-align:center;font:italic 400 15px var(--fell);color:var(--ink2)}
+.folio .seal{display:inline-block;margin-top:12px;width:56px;height:56px;border-radius:50%;font:700 13px var(--cap);line-height:56px;color:#f7e3b0;letter-spacing:.04em;
+  background:radial-gradient(circle at 35% 30%,#c9473c,#8b1e1e 55%,#5c0f0f);box-shadow:0 2px 6px rgba(60,10,10,.5),inset 0 0 0 3px rgba(0,0,0,.15)}
+@media (max-width:760px){ #dock{width:min(316px,calc(100vw - 20px))} #mini{display:none} .brand .wm{display:none} .folio{padding:30px 22px} .folio h1{font-size:36px} }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 64 64">/*LOGO*/</symbol></svg>
+<canvas id="view"></canvas>
+
+<div id="top">
+  <div class="brand plaque" title="Rosette Studio"><svg><use href="#logo"/></svg><span class="wm">Rosette Studio</span></div>
+  <div class="seg plaque" id="tabs">
+    <button data-tab="plate" class="on">PLATE</button>
+    <button data-tab="holder">HOLDER</button>
+    <button data-tab="about">ABOUT</button>
+  </div>
+  <div class="tb plaque">
+    <button class="btn ic" id="undo" title="Undo (Ctrl+Z)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+    <button class="btn ic" id="redo" title="Redo (Ctrl+Shift+Z)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 14 5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
+  </div>
+  <div class="spacer"></div>
+  <button class="btn" id="fileBtn">FILE ▾</button>
+  <button class="btn pri" id="exportBtn">EXPORT STL ▾</button>
+</div>
+
+<div id="dock" class="parch">
+  <div id="dockHead"><span class="t" id="dockTitle">PLATE DESIGN</span>
+    <button class="ib" id="dockHide" title="Hide panel (Tab)"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button></div>
+  <div id="dockBody"></div>
+</div>
+<button class="btn ic" id="dockShow" style="position:fixed;left:10px;top:60px;z-index:3" title="Show panel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></button>
+
+<div id="mini" class="parch"><div class="t"><span>HEIGHT MAP</span><span id="miniInfo">0–2.2 mm</span></div><canvas id="map" width="160" height="160"></canvas></div>
+
+<div id="vt">
+  <button class="btn ic" data-view="iso" title="Iso view (1)">ISO</button>
+  <button class="btn ic" data-view="front" title="Front view (2)">FRONT</button>
+  <button class="btn ic" data-view="top" title="Top view (3)">TOP</button>
+  <button class="btn ic" id="woodBtn" title="Show/hide wood (W)">WOOD</button>
+</div>
+
+<div id="status" class="plaque"><span class="dot" id="dot"></span><span id="stat1"></span><span id="stat2"></span><span class="msg" id="msg">Drag to orbit · right-drag to pan · wheel to zoom</span></div>
+
+<div class="menu parch" id="exportMenu">
+  <button data-act="plate"><span>PLATE → .ZIP</span><small>The current plate as STL (print flat, carving up)</small></button>
+  <button data-act="holder"><span>HOLDER → .ZIP</span><small>Holder STL(s) in print orientation, plus a fit-test print</small></button>
+  <hr>
+  <button data-act="all"><span>EVERYTHING → .ZIP</span><small>Holder, fit test, plate, design file and print notes</small></button>
+</div>
+<div class="menu parch" id="fileMenu">
+  <button data-act="save"><span>SAVE DESIGN (.JSON)</span><small>Plate layers and holder settings</small></button>
+  <button data-act="load"><span>OPEN DESIGN…</span><small>Load a .json saved from here</small></button>
+  <button data-act="copy"><span>COPY / PASTE JSON</span><small>For when downloads are blocked</small></button>
+  <hr>
+  <button data-act="help"><span>HELP &amp; SHORTCUTS</span><small>Mouse, keys and the short version</small></button>
+</div>
+<div id="modal"><div class="box parch" id="modalBox"></div></div>
+
+<div id="about">
+  <article class="folio parch">
+    <header>
+      <svg><use href="#logo"/></svg>
+      <h1>Rosette Studio</h1>
+      <div class="sub">a small workshop for carved corner rosettes on bookcases</div>
+    </header>
+    <div class="orn">❧ ✦ ❧</div>
+    <p class="lead">Old bookcases often have a carved wooden rosette on each corner block. Rosette Studio makes that idea 3D-printable. A holder press-fits onto the wood of your bookcase without screws or glue, and a small carved plate pops into its face. Design the plates here and swap them whenever you like.</p>
+
+    <h2>The plate</h2>
+    <p>A plate is a small square tile with relief carving on top. Build the carving from layers: frame beads, rings, domes, petals, rays, dots, stars, your own lettering, or any grayscale image (white is high, black is low). Each layer can <i>raise</i>, <i>add</i>, <i>carve</i> or <i>set</i> what lies beneath it. The plate's base is exactly as thick as the socket is deep, so it sits flush and only the carving stands proud.</p>
+
+    <h2>The holders</h2>
+    <ul>
+      <li><b>Post</b>: wraps a square upright on three sides and hooks behind it.</li>
+      <li><b>Shelf edge</b>: clamps over the front edge of a shelf.</li>
+      <li><b>L, left or right</b>: sits where a shelf meets a side panel, with the rosette over the joint. Under a shelf, use the other hand turned upside down.</li>
+      <li><b>Split post / split edge</b>: two jaws slide into each other around the wood. The rosette face then slides over their rail, which locks them together.</li>
+    </ul>
+    <p>Single-piece holders can <i>turn</i> and <i>tip</i> the rosette, for example 45° to face out across a corner. Every holder grips the wood with small crush ribs, so it holds without marking the wood.</p>
+
+    <h2>Making a set</h2>
+    <table>
+      <tr><td>1 · Measure</td><td>Set your wood sizes on the Holder page (20 mm by default).</td></tr>
+      <tr><td>2 · Test the fit</td><td>Export the holder and print the small fit-test part first. Too loose or too tight? Change <i>crush rib</i> by 0.05 mm.</td></tr>
+      <tr><td>3 · Print</td><td>Holders print as exported, with no supports (PETG grips best). Print plates flat with the carving up, on fine layers.</td></tr>
+      <tr><td>4 · Fit</td><td>Press the holder onto the wood and pop in a plate. To change it, pry the plate out at the notch.</td></tr>
+    </table>
+
+    <h2>Your work</h2>
+    <p>Everything runs in your browser. Designs are kept in this browser automatically. Use <i>File → Save</i> for a copy you can keep or share. Exports are .zip files with print-ready STLs and print notes.</p>
+
+    <footer>
+      <div class="orn">❦</div>
+      <div>Made by Ray · free to use under the MIT License</div>
+      <div id="aboutVersion"></div>
+      <div id="aboutRepo"></div>
+      <div class="seal">R·S</div>
+    </footer>
+  </article>
+</div>
+
+<input type="file" id="openFile" accept=".json,application/json" hidden>
+<input type="file" id="imgFile" accept="image/*" hidden>
+
+<script id="core">
+/*CORE*/
+</script>
+<script>
+/*APP*/
+</script>
+</body>
+</html>

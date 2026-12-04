@@ -1,0 +1,2078 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosette Studio</title>
+<meta name="description" content="Design carved rosette plates and 3D-printable press-fit holders for the corners of your bookcase.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiY3ciIHgxPSIwIiB4Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjM2EyNDE0Ii8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iIzZhNDQyNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzNhMjQxNCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGQ9Ik0zMiAwLjYgbDEuNiAyLjYgaC0zLjJ6IiBmaWxsPSIjYzlhMjRhIi8+PHBhdGggZD0iTTguNSA1NyBWMjIgQzguNSAxMyAxOS41IDYgMzIgMyBDNDQuNSA2IDU1LjUgMTMgNTUuNSAyMiBWNTcgWiIgZmlsbD0idXJsKCNiY3cpIiBzdHJva2U9IiNjOWEyNGEiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTEyLjYgNTUuNCBWMjQuMiBDMTIuNiAxNy40IDIxLjQgMTEuNiAzMiA5IEM0Mi42IDExLjYgNTEuNCAxNy40IDUxLjQgMjQuMiBWNTUuNCBaIiBmaWxsPSIjMTYwYzA1Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzIgMTYuNikiPjxlbGxpcHNlIGN4PSIwIiBjeT0iLTIuMyIgcng9IjEuMDUiIHJ5PSIyLjEiIGZpbGw9IiNjOWEyNGEiIHRyYW5zZm9ybT0icm90YXRlKDApIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSItMi4zIiByeD0iMS4wNSIgcnk9IjIuMSIgZmlsbD0iI2M5YTI0YSIgdHJhbnNmb3JtPSJyb3RhdGUoNDUpIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSItMi4zIiByeD0iMS4wNSIgcnk9IjIuMSIgZmlsbD0iI2M5YTI0YSIgdHJhbnNmb3JtPSJyb3RhdGUoOTApIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSItMi4zIiByeD0iMS4wNSIgcnk9IjIuMSIgZmlsbD0iI2M5YTI0YSIgdHJhbnNmb3JtPSJyb3RhdGUoMTM1KSIvPjxlbGxpcHNlIGN4PSIwIiBjeT0iLTIuMyIgcng9IjEuMDUiIHJ5PSIyLjEiIGZpbGw9IiNjOWEyNGEiIHRyYW5zZm9ybT0icm90YXRlKDE4MCkiLz48ZWxsaXBzZSBjeD0iMCIgY3k9Ii0yLjMiIHJ4PSIxLjA1IiByeT0iMi4xIiBmaWxsPSIjYzlhMjRhIiB0cmFuc2Zvcm09InJvdGF0ZSgyMjUpIi8+PGVsbGlwc2UgY3g9IjAiIGN5PSItMi4zIiByeD0iMS4wNSIgcnk9IjIuMSIgZmlsbD0iI2M5YTI0YSIgdHJhbnNmb3JtPSJyb3RhdGUoMjcwKSIvPjxlbGxpcHNlIGN4PSIwIiBjeT0iLTIuMyIgcng9IjEuMDUiIHJ5PSIyLjEiIGZpbGw9IiNjOWEyNGEiIHRyYW5zZm9ybT0icm90YXRlKDMxNSkiLz48Y2lyY2xlIHI9IjEuNCIgZmlsbD0iIzhiMWUxZSIgc3Ryb2tlPSIjYzlhMjRhIiBzdHJva2Utd2lkdGg9Ii41Ii8+PC9nPjxyZWN0IHg9IjEyLjYiIHk9IjMzLjIiIHdpZHRoPSIzOC44IiBoZWlnaHQ9IjIuMiIgZmlsbD0iIzZiNDUyNiIgc3Ryb2tlPSIjYzlhMjRhIiBzdHJva2Utd2lkdGg9Ii41NSIvPjxyZWN0IHg9IjEyLjYiIHk9IjQ0LjQiIHdpZHRoPSIzOC44IiBoZWlnaHQ9IjIuMiIgZmlsbD0iIzZiNDUyNiIgc3Ryb2tlPSIjYzlhMjRhIiBzdHJva2Utd2lkdGg9Ii41NSIvPjxyZWN0IHg9IjEzLjIwIiB5PSIyNi44NyIgd2lkdGg9IjIuMjUiIGhlaWdodD0iNi4zMyIgZmlsbD0iIzhiMWUxZSIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIvPjxyZWN0IHg9IjEzLjQ1IiB5PSIyNy45NyIgd2lkdGg9IjEuNzUiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIxMy40NSIgeT0iMzEuNjAiIHdpZHRoPSIxLjc1IiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMTUuNjAiIHk9IjI2LjAyIiB3aWR0aD0iMS45IiBoZWlnaHQ9IjcuMTgiIGZpbGw9IiM3YTNiMWMiIHN0cm9rZT0iIzEyMDkwNCIgc3Ryb2tlLXdpZHRoPSIuMzUiLz48cmVjdCB4PSIxNS44NSIgeT0iMjcuMTIiIHdpZHRoPSIxLjQwIiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMTUuODUiIHk9IjMxLjYwIiB3aWR0aD0iMS40MCIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjE3LjY1IiB5PSIyNS4yMCIgd2lkdGg9IjIuNjIiIGhlaWdodD0iOC4wIiBmaWxsPSIjM2U1YTNhIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iMTcuOTAiIHk9IjI2LjMwIiB3aWR0aD0iMi4xMiIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjE3LjkwIiB5PSIzMS42MCIgd2lkdGg9IjIuMTIiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIyMC40MiIgeT0iMjYuMjUiIHdpZHRoPSIxLjg1IiBoZWlnaHQ9IjYuOTUiIGZpbGw9IiMyZjRhNmIiIHN0cm9rZT0iIzEyMDkwNCIgc3Ryb2tlLXdpZHRoPSIuMzUiLz48cmVjdCB4PSIyMC42NyIgeT0iMjcuMzUiIHdpZHRoPSIxLjM1IiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMjAuNjciIHk9IjMxLjYwIiB3aWR0aD0iMS4zNSIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjIyLjQyIiB5PSIyNS45OSIgd2lkdGg9IjIuMTQiIGhlaWdodD0iNy4yMSIgZmlsbD0iIzhiMWUxZSIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIvPjxyZWN0IHg9IjIyLjY3IiB5PSIyNy4wOSIgd2lkdGg9IjEuNjQiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIyMi42NyIgeT0iMzEuNjAiIHdpZHRoPSIxLjY0IiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMjQuNzEiIHk9IjI2LjkzIiB3aWR0aD0iMi45NiIgaGVpZ2h0PSI2LjI3IiBmaWxsPSIjM2U1YTNhIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iMjQuOTYiIHk9IjI4LjAzIiB3aWR0aD0iMi40NiIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjI0Ljk2IiB5PSIzMS42MCIgd2lkdGg9IjIuNDYiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIyNy44MiIgeT0iMjUuOTIiIHdpZHRoPSIyLjY4IiBoZWlnaHQ9IjcuMjgiIGZpbGw9IiM4YjFlMWUiIHN0cm9rZT0iIzEyMDkwNCIgc3Ryb2tlLXdpZHRoPSIuMzUiLz48cmVjdCB4PSIyOC4wNyIgeT0iMjcuMDIiIHdpZHRoPSIyLjE4IiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMjguMDciIHk9IjMxLjYwIiB3aWR0aD0iMi4xOCIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjMwLjY1IiB5PSIyNi4zMyIgd2lkdGg9IjIuNjEiIGhlaWdodD0iNi44NyIgZmlsbD0iIzNlNWEzYSIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIvPjxyZWN0IHg9IjMwLjkwIiB5PSIyNy40MyIgd2lkdGg9IjIuMTEiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIzMC45MCIgeT0iMzEuNjAiIHdpZHRoPSIyLjExIiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMzMuNDEiIHk9IjI1LjMxIiB3aWR0aD0iMS44NyIgaGVpZ2h0PSI3Ljg5IiBmaWxsPSIjNWEyYTRhIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iMzMuNjYiIHk9IjI2LjQxIiB3aWR0aD0iMS4zNyIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjMzLjY2IiB5PSIzMS42MCIgd2lkdGg9IjEuMzciIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIzNS40MyIgeT0iMjYuMDEiIHdpZHRoPSIyLjM5IiBoZWlnaHQ9IjcuMTkiIGZpbGw9IiM1YTJhNGEiIHN0cm9rZT0iIzEyMDkwNCIgc3Ryb2tlLXdpZHRoPSIuMzUiLz48cmVjdCB4PSIzNS42OCIgeT0iMjcuMTEiIHdpZHRoPSIxLjg5IiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMzUuNjgiIHk9IjMxLjYwIiB3aWR0aD0iMS44OSIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjQxIiB5PSIyNS42IiB3aWR0aD0iMi42IiBoZWlnaHQ9IjcuOCIgZmlsbD0iIzNlNWEzYSIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIgdHJhbnNmb3JtPSJyb3RhdGUoMTggNDIuMyAzMy4yKSIvPjxyZWN0IHg9IjEzLjIwIiB5PSIzNy4xNSIgd2lkdGg9IjIuNzUiIGhlaWdodD0iNy4yNSIgZmlsbD0iIzNlNWEzYSIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIvPjxyZWN0IHg9IjEzLjQ1IiB5PSIzOC4yNSIgd2lkdGg9IjIuMjUiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIxMy40NSIgeT0iNDIuODAiIHdpZHRoPSIyLjI1IiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMTYuMTAiIHk9IjM2LjA5IiB3aWR0aD0iMi4zMiIgaGVpZ2h0PSI4LjMxIiBmaWxsPSIjMmY0YTZiIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iMTYuMzUiIHk9IjM3LjE5IiB3aWR0aD0iMS44MiIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjE2LjM1IiB5PSI0Mi44MCIgd2lkdGg9IjEuODIiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIxOC41NyIgeT0iMzUuOTEiIHdpZHRoPSIyLjU5IiBoZWlnaHQ9IjguNDkiIGZpbGw9IiMyNTQwNWEiIHN0cm9rZT0iIzEyMDkwNCIgc3Ryb2tlLXdpZHRoPSIuMzUiLz48cmVjdCB4PSIxOC44MiIgeT0iMzcuMDEiIHdpZHRoPSIyLjA5IiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMTguODIiIHk9IjQyLjgwIiB3aWR0aD0iMi4wOSIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjIxLjMxIiB5PSIzNi4zNyIgd2lkdGg9IjIuNzUiIGhlaWdodD0iOC4wMyIgZmlsbD0iIzdhM2IxYyIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIvPjxyZWN0IHg9IjIxLjU2IiB5PSIzNy40NyIgd2lkdGg9IjIuMjUiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIyMS41NiIgeT0iNDIuODAiIHdpZHRoPSIyLjI1IiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMjQuMjEiIHk9IjM1LjE4IiB3aWR0aD0iMi40NSIgaGVpZ2h0PSI5LjIyIiBmaWxsPSIjN2EzYjFjIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iMjQuNDYiIHk9IjM2LjI4IiB3aWR0aD0iMS45NSIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjI0LjQ2IiB5PSI0Mi44MCIgd2lkdGg9IjEuOTUiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIyNi44MSIgeT0iMzUuNDkiIHdpZHRoPSIyLjIyIiBoZWlnaHQ9IjguOTEiIGZpbGw9IiMzZTVhM2EiIHN0cm9rZT0iIzEyMDkwNCIgc3Ryb2tlLXdpZHRoPSIuMzUiLz48cmVjdCB4PSIyNy4wNiIgeT0iMzYuNTkiIHdpZHRoPSIxLjcyIiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMjcuMDYiIHk9IjQyLjgwIiB3aWR0aD0iMS43MiIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjI5LjE4IiB5PSIzNi42OCIgd2lkdGg9IjEuOTEiIGhlaWdodD0iNy43MiIgZmlsbD0iIzI1NDA1YSIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIvPjxyZWN0IHg9IjI5LjQzIiB5PSIzNy43OCIgd2lkdGg9IjEuNDEiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIyOS40MyIgeT0iNDIuODAiIHdpZHRoPSIxLjQxIiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMzEuMjQiIHk9IjM1LjY1IiB3aWR0aD0iMy4wMyIgaGVpZ2h0PSI4Ljc1IiBmaWxsPSIjNWEyYTRhIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iMzEuNDkiIHk9IjM2Ljc1IiB3aWR0aD0iMi41MyIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjMxLjQ5IiB5PSI0Mi44MCIgd2lkdGg9IjIuNTMiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIzNC40MiIgeT0iMzcuMjIiIHdpZHRoPSIyLjY1IiBoZWlnaHQ9IjcuMTgiIGZpbGw9IiNkOWMzOWEiIHN0cm9rZT0iIzEyMDkwNCIgc3Ryb2tlLXdpZHRoPSIuMzUiLz48cmVjdCB4PSIzNC42NyIgeT0iMzguMzIiIHdpZHRoPSIyLjE1IiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMzQuNjciIHk9IjQyLjgwIiB3aWR0aD0iMi4xNSIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjM3LjIyIiB5PSIzNi41OCIgd2lkdGg9IjIuMDMiIGhlaWdodD0iNy44MiIgZmlsbD0iIzI1NDA1YSIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIvPjxyZWN0IHg9IjM3LjQ3IiB5PSIzNy42OCIgd2lkdGg9IjEuNTMiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIzNy40NyIgeT0iNDIuODAiIHdpZHRoPSIxLjUzIiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMzkuNDAiIHk9IjM1LjA5IiB3aWR0aD0iMi4zOSIgaGVpZ2h0PSI5LjMxIiBmaWxsPSIjMmY0YTZiIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iMzkuNjUiIHk9IjM2LjE5IiB3aWR0aD0iMS44OSIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjM5LjY1IiB5PSI0Mi44MCIgd2lkdGg9IjEuODkiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSI0NS42IiB5PSIzOC42IiB3aWR0aD0iMi40IiBoZWlnaHQ9IjUuOCIgcng9Ii40IiBmaWxsPSIjZWZlM2MyIi8+PHJlY3QgeD0iNDQuNCIgeT0iNDMuNCIgd2lkdGg9IjQuOCIgaGVpZ2h0PSIxIiByeD0iLjQiIGZpbGw9IiNhODc5MmYiLz48cGF0aCBkPSJNNDYuOCAzNS4yIEM0NS43IDM2LjYgNDUuOSAzNy44IDQ2LjggMzguMyBDNDcuNyAzNy44IDQ3LjkgMzYuNiA0Ni44IDM1LjJaIiBmaWxsPSIjZjRiMjNjIi8+PHJlY3QgeD0iMTQuMCIgeT0iNTMuMTAiIHdpZHRoPSIxMyIgaGVpZ2h0PSIyLjEiIGZpbGw9IiM4YjFlMWUiIHN0cm9rZT0iIzEyMDkwNCIgc3Ryb2tlLXdpZHRoPSIuMzUiLz48cmVjdCB4PSIxNC42IiB5PSI1MC44MCIgd2lkdGg9IjExLjUiIGhlaWdodD0iMi4xIiBmaWxsPSIjMmY0YTZiIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iMTUuMiIgeT0iNDguNTAiIHdpZHRoPSIxMi41IiBoZWlnaHQ9IjIuMSIgZmlsbD0iI2E4NzkyZiIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIvPjxyZWN0IHg9IjI5LjUwIiB5PSI0Ni45MSIgd2lkdGg9IjIuODciIGhlaWdodD0iOC40OSIgZmlsbD0iIzdhM2IxYyIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIvPjxyZWN0IHg9IjI5Ljc1IiB5PSI0OC4wMSIgd2lkdGg9IjIuMzciIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIyOS43NSIgeT0iNTMuODAiIHdpZHRoPSIyLjM3IiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMzIuNTIiIHk9IjQ3LjQ5IiB3aWR0aD0iMi4yOCIgaGVpZ2h0PSI3LjkxIiBmaWxsPSIjMjU0MDVhIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iMzIuNzciIHk9IjQ4LjU5IiB3aWR0aD0iMS43OCIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjMyLjc3IiB5PSI1My44MCIgd2lkdGg9IjEuNzgiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIzNC45NSIgeT0iNDcuMjEiIHdpZHRoPSIyLjYxIiBoZWlnaHQ9IjguMTkiIGZpbGw9IiMyZjRhNmIiIHN0cm9rZT0iIzEyMDkwNCIgc3Ryb2tlLXdpZHRoPSIuMzUiLz48cmVjdCB4PSIzNS4yMCIgeT0iNDguMzEiIHdpZHRoPSIyLjExIiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iMzUuMjAiIHk9IjUzLjgwIiB3aWR0aD0iMi4xMSIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjM3LjcxIiB5PSI0Ny4xNyIgd2lkdGg9IjMuMTIiIGhlaWdodD0iOC4yMyIgZmlsbD0iIzJmNGE2YiIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIvPjxyZWN0IHg9IjM3Ljk2IiB5PSI0OC4yNyIgd2lkdGg9IjIuNjIiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSIzNy45NiIgeT0iNTMuODAiIHdpZHRoPSIyLjYyIiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iNDAuOTgiIHk9IjQ2LjU4IiB3aWR0aD0iMS44OCIgaGVpZ2h0PSI4LjgyIiBmaWxsPSIjMjU0MDVhIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iNDEuMjMiIHk9IjQ3LjY4IiB3aWR0aD0iMS4zOCIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjQxLjIzIiB5PSI1My44MCIgd2lkdGg9IjEuMzgiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSI0My4wMSIgeT0iNDcuNDAiIHdpZHRoPSIyLjIiIGhlaWdodD0iOC4wIiBmaWxsPSIjN2EzYjFjIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iNDMuMjYiIHk9IjQ4LjUwIiB3aWR0aD0iMS43MCIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjQzLjI2IiB5PSI1My44MCIgd2lkdGg9IjEuNzAiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSI0NS4zNiIgeT0iNDcuMjAiIHdpZHRoPSIxLjgzIiBoZWlnaHQ9IjguMiIgZmlsbD0iI2E4NzkyZiIgc3Ryb2tlPSIjMTIwOTA0IiBzdHJva2Utd2lkdGg9Ii4zNSIvPjxyZWN0IHg9IjQ1LjYxIiB5PSI0OC4zMCIgd2lkdGg9IjEuMzMiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSI0NS42MSIgeT0iNTMuODAiIHdpZHRoPSIxLjMzIiBoZWlnaHQ9Ii40NSIgZmlsbD0iI2M5YTI0YSIgb3BhY2l0eT0iLjg1Ii8+PHJlY3QgeD0iNDcuMzQiIHk9IjQ3LjEyIiB3aWR0aD0iMi42NiIgaGVpZ2h0PSI4LjI4IiBmaWxsPSIjM2U1YTNhIiBzdHJva2U9IiMxMjA5MDQiIHN0cm9rZS13aWR0aD0iLjM1Ii8+PHJlY3QgeD0iNDcuNTkiIHk9IjQ4LjIyIiB3aWR0aD0iMi4xNiIgaGVpZ2h0PSIuNDUiIGZpbGw9IiNjOWEyNGEiIG9wYWNpdHk9Ii44NSIvPjxyZWN0IHg9IjQ3LjU5IiB5PSI1My44MCIgd2lkdGg9IjIuMTYiIGhlaWdodD0iLjQ1IiBmaWxsPSIjYzlhMjRhIiBvcGFjaXR5PSIuODUiLz48cmVjdCB4PSI1IiB5PSI1Ni42IiB3aWR0aD0iNTQiIGhlaWdodD0iNC40IiByeD0iLjgiIGZpbGw9IiMyYTE5MGQiIHN0cm9rZT0iI2M5YTI0YSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48cmVjdCB4PSI3LjUiIHk9IjYxIiB3aWR0aD0iNSIgaGVpZ2h0PSIyLjQiIGZpbGw9IiMyYTE5MGQiIHN0cm9rZT0iI2M5YTI0YSIgc3Ryb2tlLXdpZHRoPSIuOCIvPjxyZWN0IHg9IjUxLjUiIHk9IjYxIiB3aWR0aD0iNSIgaGVpZ2h0PSIyLjQiIGZpbGw9IiMyYTE5MGQiIHN0cm9rZT0iI2M5YTI0YSIgc3Ryb2tlLXdpZHRoPSIuOCIvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cinzel+Decorative:wght@700&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{
+  --oak0:#0d0805; --oak1:#21150c; --oak2:#33210f; --oak3:#4a3019;
+  --parch:#ecdcb6; --parch2:#e3cfa1; --parch3:#f5ead0; --rule:#b0905a; --rule2:#8c6b3a;
+  --ink:#2a1a0d; --ink2:#5a4129; --ink3:#86694a;
+  --gold:#c9a24a; --gold2:#ecd08a; --red:#8b1e1e; --red2:#b23a2e; --verd:#3e6a55; --verd2:#5f957a; --blue:#2f4a6b;
+  --r:3px;
+  --cap:"Cinzel","Trajan Pro",Georgia,serif; --deco:"Cinzel Decorative","Cinzel",Georgia,serif;
+  --fell:"IM Fell English","Iowan Old Style","Palatino Linotype",Georgia,serif; --sc:"IM Fell English SC","IM Fell English",Georgia,serif;
+  --black:"UnifrakturMaguntia","Old English Text MT","Cinzel",serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--oak0);color:var(--ink);font:15px/1.35 var(--fell);overflow:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+/* candle-lit study behind the model */
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;
+  background:
+    radial-gradient(ellipse 60% 55% at 55% 38%,rgba(255,190,110,.20) 0%,rgba(255,170,80,.06) 45%,transparent 70%),
+    repeating-linear-gradient(90deg,rgba(0,0,0,.10) 0 2px,transparent 2px 9px,rgba(255,220,170,.025) 9px 10px,transparent 10px 23px),
+    radial-gradient(ellipse at 50% 40%,#3c2615 0%,#1d1209 55%,#0a0604 100%)}
+/* ---------- wooden plaques (top bar, status, view tools) */
+.plaque{background:linear-gradient(180deg,#4a3019 0%,#33210f 55%,#28190b 100%);border:1px solid #7a5a2c;
+  box-shadow:inset 0 1px 0 rgba(236,208,138,.25),inset 0 0 0 2px rgba(0,0,0,.35),0 3px 10px rgba(0,0,0,.55);border-radius:var(--r);color:var(--gold2)}
+#top{position:fixed;left:10px;right:10px;top:10px;height:40px;display:flex;align-items:center;gap:8px;pointer-events:none;z-index:5}
+#top>*{pointer-events:auto}
+.brand{height:40px;display:flex;align-items:center;gap:8px;padding:0 12px 0 6px}
+.brand svg{width:30px;height:30px;filter:drop-shadow(0 1px 1px rgba(0,0,0,.6))}
+.brand .wm{font:400 23px/1 var(--black);color:var(--gold2);text-shadow:0 1px 0 #000,0 0 10px rgba(201,162,74,.25);letter-spacing:.01em;margin-top:2px}
+.seg{display:flex;padding:3px;gap:3px}
+.seg button{border:1px solid transparent;background:transparent;padding:0 12px;height:30px;border-radius:2px;cursor:pointer;font:700 11px var(--cap);letter-spacing:.14em;color:#d8bf86}
+.seg button:hover{color:var(--gold2)}
+.seg button.on{background:linear-gradient(180deg,#a5302a,#7a1818);color:#f7e3b0;border-color:#d9a94e;box-shadow:inset 0 1px 0 rgba(255,220,160,.3),0 1px 3px rgba(0,0,0,.6);text-shadow:0 1px 0 rgba(0,0,0,.6)}
+#dockBody .seg{background:var(--parch2);border:1px solid var(--rule);border-radius:var(--r);flex-wrap:wrap}
+#dockBody .seg button{color:var(--ink2)}
+#dockBody .seg button:hover{color:var(--red)}
+#dockBody .seg.c button.on{background:linear-gradient(180deg,#4f7f67,#33594a);border-color:#a9c4a2;color:#f2ead2}
+.spacer{flex:1}
+.btn{height:32px;padding:0 12px;border-radius:2px;border:1px solid #7a5a2c;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
+  background:linear-gradient(180deg,#4a3019,#2e1d0e);color:var(--gold2);font:700 11px var(--cap);letter-spacing:.12em;
+  box-shadow:inset 0 1px 0 rgba(236,208,138,.22),0 2px 6px rgba(0,0,0,.5)}
+.btn:hover{border-color:var(--gold);color:#fff1c8}
+.btn.pri{background:radial-gradient(circle at 35% 30%,#c9473c 0%,#9b2420 45%,#6e1212 100%);border-color:#e0b25a;color:#fbe9bd;text-shadow:0 1px 0 rgba(0,0,0,.5)}
+.btn.cy{background:linear-gradient(180deg,#527f68,#30564a);border-color:#a9c4a2;color:#f2ead2}
+.btn.sm{height:25px;padding:0 9px;font-size:10px}
+.btn.ic{width:34px;padding:0;justify-content:center}
+.btn:disabled{opacity:.38;cursor:default}
+.tb{display:flex;gap:4px;padding:3px}
+/* ---------- parchment dock */
+.parch{background:
+   radial-gradient(ellipse at 20% 0%,rgba(255,255,240,.55),transparent 55%),
+   radial-gradient(ellipse at 90% 100%,rgba(140,100,50,.22),transparent 60%),
+   radial-gradient(circle at 70% 30%,rgba(160,120,60,.08),transparent 40%),
+   linear-gradient(180deg,#efe0bd,#e6d3a7);
+  border:1px solid #6d4f27;box-shadow:inset 0 0 0 3px #e9d8b0,inset 0 0 0 4px var(--rule),inset 0 0 22px rgba(120,80,30,.35),0 8px 26px rgba(0,0,0,.6);color:var(--ink)}
+#dock{position:fixed;left:10px;top:60px;bottom:42px;width:316px;display:flex;flex-direction:column;z-index:4;border-radius:4px;transition:transform .2s ease}
+#dock.hide{transform:translateX(-340px)}
+#dockHead{display:flex;align-items:center;gap:6px;padding:10px 10px 8px 14px;margin:4px 4px 0;border-bottom:1px solid var(--rule)}
+#dockHead .t{font:700 13px var(--cap);letter-spacing:.16em;color:var(--red);flex:1}
+#dockHead .t::before{content:"❧ ";color:var(--rule2)}
+#dockBody{overflow:auto;padding:8px 14px 16px;flex:1;scrollbar-width:thin;scrollbar-color:#a88a58 transparent;margin:0 4px 4px}
+.sec{margin:8px 0 14px}
+.sec>h4{margin:0 0 8px;font:700 10.5px var(--cap);letter-spacing:.18em;color:var(--red);text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.sec>h4::after{content:"";flex:1;height:3px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{border:1px solid var(--rule);background:var(--parch3);border-radius:2px;padding:3px 9px;font:400 13.5px var(--fell);cursor:pointer;color:var(--ink);box-shadow:0 1px 0 rgba(255,255,255,.5)}
+.chip:hover{border-color:var(--red);color:var(--red)}
+.row{display:grid;grid-template-columns:94px 1fr 58px;align-items:center;gap:8px;margin:4px 0}
+.row label{font:400 13.5px var(--sc);color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row.wide{grid-template-columns:94px 1fr}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:20px;background:transparent;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;border:1px solid #9a7c4c;background:linear-gradient(90deg,var(--red) var(--p,50%),#d9c393 var(--p,50%))}
+input[type=range]::-moz-range-track{height:4px;background:#d9c393;border:1px solid #9a7c4c;border-radius:2px}
+input[type=range]::-moz-range-progress{height:4px;background:var(--red);border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;margin-top:-6px;border:1px solid #6d4f27;
+  background:radial-gradient(circle at 35% 30%,#fff2c4,#d8b25c 55%,#8f6b2a);box-shadow:0 1px 2px rgba(0,0,0,.45)}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;border:1px solid #6d4f27;background:radial-gradient(circle at 35% 30%,#fff2c4,#d8b25c 55%,#8f6b2a)}
+.cy input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--verd) var(--p,50%),#d9c393 var(--p,50%))}
+.cy input[type=range]::-moz-range-progress{background:var(--verd)}
+.num{width:58px;height:25px;border:1px solid var(--rule);background:var(--parch3);border-radius:2px;padding:0 5px;font:400 14px var(--fell);text-align:right;color:var(--ink);box-shadow:inset 0 1px 2px rgba(90,60,20,.18)}
+.num:focus,.txt:focus,select:focus,textarea:focus{outline:1px solid var(--red);border-color:var(--red)}
+select,.txt{height:27px;border:1px solid var(--rule);background:var(--parch3);border-radius:2px;padding:0 6px;font:400 14px var(--fell);width:100%;color:var(--ink)}
+.tog{display:flex;align-items:center;gap:8px;cursor:pointer;font:400 13.5px var(--fell);color:var(--ink2);margin:7px 0}
+.tog input{display:none}
+.tog span.sw{width:30px;height:16px;border-radius:9px;background:#cdb789;border:1px solid #9a7c4c;position:relative;flex:none;transition:.15s}
+.tog span.sw::after{content:"";position:absolute;left:1px;top:1px;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e9e2d0,#8a8478);transition:.15s}
+.tog input:checked+span.sw{background:#7e1d1d;border-color:#5a1212}
+.tog input:checked+span.sw::after{left:15px;background:radial-gradient(circle at 35% 30%,#fff2c4,#d8b25c 55%,#8f6b2a)}
+/* layers: little slips of parchment */
+.layer{border:1px solid var(--rule);border-radius:2px;margin:5px 0;background:rgba(250,242,222,.75);box-shadow:0 1px 2px rgba(90,60,20,.15)}
+.layer.sel{border-color:var(--red);box-shadow:0 0 0 1px rgba(139,30,30,.25),0 2px 6px rgba(90,60,20,.25);background:var(--parch3)}
+.lh{display:flex;align-items:center;gap:4px;padding:4px 5px 4px 6px;cursor:pointer}
+.lh .nm{flex:1;font:400 14.5px var(--fell);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lh .md{font:700 8.5px var(--cap);letter-spacing:.12em;padding:2px 5px;border-radius:2px;background:#d8c290;color:var(--ink2);text-transform:uppercase}
+.lh .md.carve{color:#f2ead2;background:var(--blue)} .lh .md.set{color:#f7e3b0;background:var(--red)} .lh .md.add{color:#f2ead2;background:var(--verd)}
+.ib{width:22px;height:22px;border:0;background:transparent;color:var(--ink3);cursor:pointer;border-radius:2px;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.ib:hover{background:rgba(139,30,30,.1);color:var(--red)}
+.ib svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.layer.off .nm{color:var(--ink3);text-decoration:line-through}
+.lb{padding:3px 9px 9px;border-top:1px dashed var(--rule)}
+.addgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.addgrid button{height:29px;border:1px dashed var(--rule2);background:transparent;border-radius:2px;cursor:pointer;font:400 14px var(--fell);color:var(--ink2)}
+.addgrid button:hover{border-color:var(--red);color:var(--red);border-style:solid;background:rgba(139,30,30,.05)}
+.hint{font:italic 400 13.5px/1.42 var(--fell);color:var(--ink2);margin:7px 0}
+.hint b{color:var(--ink);font-style:normal;font-weight:400;font-family:var(--sc)}
+/* framed height map */
+#mini{position:fixed;right:10px;top:60px;width:186px;z-index:4;padding:10px;border-radius:3px}
+#mini canvas{width:160px;height:160px;display:block;border:3px solid #2a190d;outline:1px solid var(--gold);box-shadow:inset 0 0 12px rgba(0,0,0,.7),0 2px 6px rgba(0,0,0,.4)}
+#mini .t{font:700 10px var(--cap);letter-spacing:.16em;color:var(--red);margin:0 0 7px;display:flex;justify-content:space-between}
+#mini .t span:last-child{font:italic 400 12px var(--fell);letter-spacing:0;color:var(--ink2)}
+#vt{position:fixed;right:10px;bottom:44px;z-index:4;display:flex;flex-direction:column;gap:5px}
+#vt .btn{font-size:9.5px;letter-spacing:.08em;width:58px}
+#status{position:fixed;left:10px;right:10px;bottom:8px;height:27px;display:flex;align-items:center;gap:16px;padding:0 12px;z-index:4;
+  font:400 13.5px var(--fell);color:#d8bf86}
+#status b{color:var(--gold2);font-weight:400;font-family:var(--sc)}
+#status .dot{width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffe7a3,#f0a63a 50%,#a5560f);box-shadow:0 0 8px #f0a63a}
+#status .dot.busy{background:radial-gradient(circle at 40% 35%,#ffb3a3,#c9473c 50%,#6e1212);box-shadow:0 0 9px #c9473c}
+#status .msg{margin-left:auto;color:var(--gold2);font-style:italic;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#status .msg.err{color:#ff9a86}
+/* menus + modal on parchment */
+.menu{position:fixed;z-index:20;min-width:260px;border-radius:3px;padding:8px;display:none}
+.menu.open{display:block}
+.menu button{display:flex;flex-direction:column;align-items:flex-start;width:100%;border:0;background:transparent;padding:7px 10px;border-radius:2px;cursor:pointer;text-align:left}
+.menu button:hover{background:rgba(139,30,30,.09)}
+.menu button span{font:700 11.5px var(--cap);letter-spacing:.1em;color:var(--red)}
+.menu button small{font:italic 400 13px var(--fell);color:var(--ink2);margin-top:2px}
+.menu hr{border:0;border-top:1px solid var(--rule);margin:6px 4px}
+#modal{position:fixed;inset:0;background:rgba(10,6,3,.7);z-index:30;display:none;align-items:center;justify-content:center}
+#modal.open{display:flex}
+#modal .box{width:min(580px,92vw);max-height:80vh;overflow:auto;border-radius:3px;padding:20px 22px}
+#modal h3{margin:0 0 10px;font:700 15px var(--cap);letter-spacing:.14em;color:var(--red)}
+#modal textarea{width:100%;height:260px;background:var(--parch3);border:1px solid var(--rule);border-radius:2px;color:var(--ink);font:12px ui-monospace,Consolas,monospace;padding:8px}
+#modal p{margin:.5em 0}
+.kbd{font:700 10px var(--cap);border:1px solid var(--rule2);border-bottom-width:2px;border-radius:2px;padding:0 4px;color:var(--ink);background:var(--parch3)}
+/* ---------- about: an illuminated page */
+#about{position:fixed;left:0;right:0;top:58px;bottom:0;z-index:6;overflow:auto;display:none;padding:14px 12px 40px;
+  background:radial-gradient(ellipse at 50% 30%,rgba(30,18,9,.55),rgba(8,5,3,.92))}
+#about.open{display:block}
+.folio{max-width:780px;margin:0 auto;padding:40px 54px 46px;border-radius:2px;position:relative}
+.folio::before,.folio::after{content:"✠";position:absolute;top:14px;font-size:18px;color:var(--red);opacity:.75}
+.folio::before{left:18px}.folio::after{right:18px}
+.folio header{text-align:center;margin-bottom:14px}
+.folio header svg{width:116px;height:116px;filter:drop-shadow(0 3px 4px rgba(60,30,10,.45))}
+.folio h1{font:400 46px/1 var(--black);color:var(--red);margin:8px 0 2px;text-shadow:0 1px 0 rgba(255,255,255,.4)}
+.folio .sub{font:italic 400 18px var(--fell);color:var(--ink2)}
+.folio .orn{text-align:center;color:var(--rule2);letter-spacing:.6em;margin:14px 0;font-size:15px}
+.folio h2{font:700 15px var(--cap);letter-spacing:.16em;color:var(--red);margin:26px 0 8px;text-transform:uppercase}
+.folio p,.folio li{font:400 17px/1.55 var(--fell);color:var(--ink)}
+.folio ul{padding-left:22px}.folio li{margin:4px 0}
+.folio li::marker{content:"❦  ";color:var(--red)}
+.folio .lead::first-letter{float:left;font:700 64px/0.82 var(--deco);color:var(--red);padding:7px 10px 2px 0;margin-right:4px;
+  text-shadow:1px 1px 0 var(--gold),2px 2px 0 rgba(0,0,0,.15)}
+.folio .lead{min-height:4.2em}
+.folio a{color:var(--red);text-decoration-color:var(--rule)}
+.folio table{border-collapse:collapse;width:100%;margin:6px 0;font:400 16px var(--fell)}
+.folio td{border-bottom:1px solid var(--rule);padding:5px 6px;vertical-align:top}
+.folio td:first-child{font-family:var(--sc);color:var(--ink2);white-space:nowrap;width:150px}
+.folio footer{margin-top:28px;text-align:center;font:italic 400 15px var(--fell);color:var(--ink2)}
+.folio .seal{display:inline-block;margin-top:12px;width:56px;height:56px;border-radius:50%;font:700 13px var(--cap);line-height:56px;color:#f7e3b0;letter-spacing:.04em;
+  background:radial-gradient(circle at 35% 30%,#c9473c,#8b1e1e 55%,#5c0f0f);box-shadow:0 2px 6px rgba(60,10,10,.5),inset 0 0 0 3px rgba(0,0,0,.15)}
+@media (max-width:760px){ #dock{width:min(316px,calc(100vw - 20px))} #mini{display:none} .brand .wm{display:none} .folio{padding:30px 22px} .folio h1{font-size:36px} }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 64 64"><defs><linearGradient id="bcw" x1="0" x2="1"><stop offset="0" stop-color="#3a2414"/><stop offset=".5" stop-color="#6a4426"/><stop offset="1" stop-color="#3a2414"/></linearGradient></defs><path d="M32 0.6 l1.6 2.6 h-3.2z" fill="#c9a24a"/><path d="M8.5 57 V22 C8.5 13 19.5 6 32 3 C44.5 6 55.5 13 55.5 22 V57 Z" fill="url(#bcw)" stroke="#c9a24a" stroke-width="1.6" stroke-linejoin="round"/><path d="M12.6 55.4 V24.2 C12.6 17.4 21.4 11.6 32 9 C42.6 11.6 51.4 17.4 51.4 24.2 V55.4 Z" fill="#160c05"/><g transform="translate(32 16.6)"><ellipse cx="0" cy="-2.3" rx="1.05" ry="2.1" fill="#c9a24a" transform="rotate(0)"/><ellipse cx="0" cy="-2.3" rx="1.05" ry="2.1" fill="#c9a24a" transform="rotate(45)"/><ellipse cx="0" cy="-2.3" rx="1.05" ry="2.1" fill="#c9a24a" transform="rotate(90)"/><ellipse cx="0" cy="-2.3" rx="1.05" ry="2.1" fill="#c9a24a" transform="rotate(135)"/><ellipse cx="0" cy="-2.3" rx="1.05" ry="2.1" fill="#c9a24a" transform="rotate(180)"/><ellipse cx="0" cy="-2.3" rx="1.05" ry="2.1" fill="#c9a24a" transform="rotate(225)"/><ellipse cx="0" cy="-2.3" rx="1.05" ry="2.1" fill="#c9a24a" transform="rotate(270)"/><ellipse cx="0" cy="-2.3" rx="1.05" ry="2.1" fill="#c9a24a" transform="rotate(315)"/><circle r="1.4" fill="#8b1e1e" stroke="#c9a24a" stroke-width=".5"/></g><rect x="12.6" y="33.2" width="38.8" height="2.2" fill="#6b4526" stroke="#c9a24a" stroke-width=".55"/><rect x="12.6" y="44.4" width="38.8" height="2.2" fill="#6b4526" stroke="#c9a24a" stroke-width=".55"/><rect x="13.20" y="26.87" width="2.25" height="6.33" fill="#8b1e1e" stroke="#120904" stroke-width=".35"/><rect x="13.45" y="27.97" width="1.75" height=".45" fill="#c9a24a" opacity=".85"/><rect x="13.45" y="31.60" width="1.75" height=".45" fill="#c9a24a" opacity=".85"/><rect x="15.60" y="26.02" width="1.9" height="7.18" fill="#7a3b1c" stroke="#120904" stroke-width=".35"/><rect x="15.85" y="27.12" width="1.40" height=".45" fill="#c9a24a" opacity=".85"/><rect x="15.85" y="31.60" width="1.40" height=".45" fill="#c9a24a" opacity=".85"/><rect x="17.65" y="25.20" width="2.62" height="8.0" fill="#3e5a3a" stroke="#120904" stroke-width=".35"/><rect x="17.90" y="26.30" width="2.12" height=".45" fill="#c9a24a" opacity=".85"/><rect x="17.90" y="31.60" width="2.12" height=".45" fill="#c9a24a" opacity=".85"/><rect x="20.42" y="26.25" width="1.85" height="6.95" fill="#2f4a6b" stroke="#120904" stroke-width=".35"/><rect x="20.67" y="27.35" width="1.35" height=".45" fill="#c9a24a" opacity=".85"/><rect x="20.67" y="31.60" width="1.35" height=".45" fill="#c9a24a" opacity=".85"/><rect x="22.42" y="25.99" width="2.14" height="7.21" fill="#8b1e1e" stroke="#120904" stroke-width=".35"/><rect x="22.67" y="27.09" width="1.64" height=".45" fill="#c9a24a" opacity=".85"/><rect x="22.67" y="31.60" width="1.64" height=".45" fill="#c9a24a" opacity=".85"/><rect x="24.71" y="26.93" width="2.96" height="6.27" fill="#3e5a3a" stroke="#120904" stroke-width=".35"/><rect x="24.96" y="28.03" width="2.46" height=".45" fill="#c9a24a" opacity=".85"/><rect x="24.96" y="31.60" width="2.46" height=".45" fill="#c9a24a" opacity=".85"/><rect x="27.82" y="25.92" width="2.68" height="7.28" fill="#8b1e1e" stroke="#120904" stroke-width=".35"/><rect x="28.07" y="27.02" width="2.18" height=".45" fill="#c9a24a" opacity=".85"/><rect x="28.07" y="31.60" width="2.18" height=".45" fill="#c9a24a" opacity=".85"/><rect x="30.65" y="26.33" width="2.61" height="6.87" fill="#3e5a3a" stroke="#120904" stroke-width=".35"/><rect x="30.90" y="27.43" width="2.11" height=".45" fill="#c9a24a" opacity=".85"/><rect x="30.90" y="31.60" width="2.11" height=".45" fill="#c9a24a" opacity=".85"/><rect x="33.41" y="25.31" width="1.87" height="7.89" fill="#5a2a4a" stroke="#120904" stroke-width=".35"/><rect x="33.66" y="26.41" width="1.37" height=".45" fill="#c9a24a" opacity=".85"/><rect x="33.66" y="31.60" width="1.37" height=".45" fill="#c9a24a" opacity=".85"/><rect x="35.43" y="26.01" width="2.39" height="7.19" fill="#5a2a4a" stroke="#120904" stroke-width=".35"/><rect x="35.68" y="27.11" width="1.89" height=".45" fill="#c9a24a" opacity=".85"/><rect x="35.68" y="31.60" width="1.89" height=".45" fill="#c9a24a" opacity=".85"/><rect x="41" y="25.6" width="2.6" height="7.8" fill="#3e5a3a" stroke="#120904" stroke-width=".35" transform="rotate(18 42.3 33.2)"/><rect x="13.20" y="37.15" width="2.75" height="7.25" fill="#3e5a3a" stroke="#120904" stroke-width=".35"/><rect x="13.45" y="38.25" width="2.25" height=".45" fill="#c9a24a" opacity=".85"/><rect x="13.45" y="42.80" width="2.25" height=".45" fill="#c9a24a" opacity=".85"/><rect x="16.10" y="36.09" width="2.32" height="8.31" fill="#2f4a6b" stroke="#120904" stroke-width=".35"/><rect x="16.35" y="37.19" width="1.82" height=".45" fill="#c9a24a" opacity=".85"/><rect x="16.35" y="42.80" width="1.82" height=".45" fill="#c9a24a" opacity=".85"/><rect x="18.57" y="35.91" width="2.59" height="8.49" fill="#25405a" stroke="#120904" stroke-width=".35"/><rect x="18.82" y="37.01" width="2.09" height=".45" fill="#c9a24a" opacity=".85"/><rect x="18.82" y="42.80" width="2.09" height=".45" fill="#c9a24a" opacity=".85"/><rect x="21.31" y="36.37" width="2.75" height="8.03" fill="#7a3b1c" stroke="#120904" stroke-width=".35"/><rect x="21.56" y="37.47" width="2.25" height=".45" fill="#c9a24a" opacity=".85"/><rect x="21.56" y="42.80" width="2.25" height=".45" fill="#c9a24a" opacity=".85"/><rect x="24.21" y="35.18" width="2.45" height="9.22" fill="#7a3b1c" stroke="#120904" stroke-width=".35"/><rect x="24.46" y="36.28" width="1.95" height=".45" fill="#c9a24a" opacity=".85"/><rect x="24.46" y="42.80" width="1.95" height=".45" fill="#c9a24a" opacity=".85"/><rect x="26.81" y="35.49" width="2.22" height="8.91" fill="#3e5a3a" stroke="#120904" stroke-width=".35"/><rect x="27.06" y="36.59" width="1.72" height=".45" fill="#c9a24a" opacity=".85"/><rect x="27.06" y="42.80" width="1.72" height=".45" fill="#c9a24a" opacity=".85"/><rect x="29.18" y="36.68" width="1.91" height="7.72" fill="#25405a" stroke="#120904" stroke-width=".35"/><rect x="29.43" y="37.78" width="1.41" height=".45" fill="#c9a24a" opacity=".85"/><rect x="29.43" y="42.80" width="1.41" height=".45" fill="#c9a24a" opacity=".85"/><rect x="31.24" y="35.65" width="3.03" height="8.75" fill="#5a2a4a" stroke="#120904" stroke-width=".35"/><rect x="31.49" y="36.75" width="2.53" height=".45" fill="#c9a24a" opacity=".85"/><rect x="31.49" y="42.80" width="2.53" height=".45" fill="#c9a24a" opacity=".85"/><rect x="34.42" y="37.22" width="2.65" height="7.18" fill="#d9c39a" stroke="#120904" stroke-width=".35"/><rect x="34.67" y="38.32" width="2.15" height=".45" fill="#c9a24a" opacity=".85"/><rect x="34.67" y="42.80" width="2.15" height=".45" fill="#c9a24a" opacity=".85"/><rect x="37.22" y="36.58" width="2.03" height="7.82" fill="#25405a" stroke="#120904" stroke-width=".35"/><rect x="37.47" y="37.68" width="1.53" height=".45" fill="#c9a24a" opacity=".85"/><rect x="37.47" y="42.80" width="1.53" height=".45" fill="#c9a24a" opacity=".85"/><rect x="39.40" y="35.09" width="2.39" height="9.31" fill="#2f4a6b" stroke="#120904" stroke-width=".35"/><rect x="39.65" y="36.19" width="1.89" height=".45" fill="#c9a24a" opacity=".85"/><rect x="39.65" y="42.80" width="1.89" height=".45" fill="#c9a24a" opacity=".85"/><rect x="45.6" y="38.6" width="2.4" height="5.8" rx=".4" fill="#efe3c2"/><rect x="44.4" y="43.4" width="4.8" height="1" rx=".4" fill="#a8792f"/><path d="M46.8 35.2 C45.7 36.6 45.9 37.8 46.8 38.3 C47.7 37.8 47.9 36.6 46.8 35.2Z" fill="#f4b23c"/><rect x="14.0" y="53.10" width="13" height="2.1" fill="#8b1e1e" stroke="#120904" stroke-width=".35"/><rect x="14.6" y="50.80" width="11.5" height="2.1" fill="#2f4a6b" stroke="#120904" stroke-width=".35"/><rect x="15.2" y="48.50" width="12.5" height="2.1" fill="#a8792f" stroke="#120904" stroke-width=".35"/><rect x="29.50" y="46.91" width="2.87" height="8.49" fill="#7a3b1c" stroke="#120904" stroke-width=".35"/><rect x="29.75" y="48.01" width="2.37" height=".45" fill="#c9a24a" opacity=".85"/><rect x="29.75" y="53.80" width="2.37" height=".45" fill="#c9a24a" opacity=".85"/><rect x="32.52" y="47.49" width="2.28" height="7.91" fill="#25405a" stroke="#120904" stroke-width=".35"/><rect x="32.77" y="48.59" width="1.78" height=".45" fill="#c9a24a" opacity=".85"/><rect x="32.77" y="53.80" width="1.78" height=".45" fill="#c9a24a" opacity=".85"/><rect x="34.95" y="47.21" width="2.61" height="8.19" fill="#2f4a6b" stroke="#120904" stroke-width=".35"/><rect x="35.20" y="48.31" width="2.11" height=".45" fill="#c9a24a" opacity=".85"/><rect x="35.20" y="53.80" width="2.11" height=".45" fill="#c9a24a" opacity=".85"/><rect x="37.71" y="47.17" width="3.12" height="8.23" fill="#2f4a6b" stroke="#120904" stroke-width=".35"/><rect x="37.96" y="48.27" width="2.62" height=".45" fill="#c9a24a" opacity=".85"/><rect x="37.96" y="53.80" width="2.62" height=".45" fill="#c9a24a" opacity=".85"/><rect x="40.98" y="46.58" width="1.88" height="8.82" fill="#25405a" stroke="#120904" stroke-width=".35"/><rect x="41.23" y="47.68" width="1.38" height=".45" fill="#c9a24a" opacity=".85"/><rect x="41.23" y="53.80" width="1.38" height=".45" fill="#c9a24a" opacity=".85"/><rect x="43.01" y="47.40" width="2.2" height="8.0" fill="#7a3b1c" stroke="#120904" stroke-width=".35"/><rect x="43.26" y="48.50" width="1.70" height=".45" fill="#c9a24a" opacity=".85"/><rect x="43.26" y="53.80" width="1.70" height=".45" fill="#c9a24a" opacity=".85"/><rect x="45.36" y="47.20" width="1.83" height="8.2" fill="#a8792f" stroke="#120904" stroke-width=".35"/><rect x="45.61" y="48.30" width="1.33" height=".45" fill="#c9a24a" opacity=".85"/><rect x="45.61" y="53.80" width="1.33" height=".45" fill="#c9a24a" opacity=".85"/><rect x="47.34" y="47.12" width="2.66" height="8.28" fill="#3e5a3a" stroke="#120904" stroke-width=".35"/><rect x="47.59" y="48.22" width="2.16" height=".45" fill="#c9a24a" opacity=".85"/><rect x="47.59" y="53.80" width="2.16" height=".45" fill="#c9a24a" opacity=".85"/><rect x="5" y="56.6" width="54" height="4.4" rx=".8" fill="#2a190d" stroke="#c9a24a" stroke-width="1.2"/><rect x="7.5" y="61" width="5" height="2.4" fill="#2a190d" stroke="#c9a24a" stroke-width=".8"/><rect x="51.5" y="61" width="5" height="2.4" fill="#2a190d" stroke="#c9a24a" stroke-width=".8"/></symbol></svg>
+<canvas id="view"></canvas>
+
+<div id="top">
+  <div class="brand plaque" title="Rosette Studio"><svg><use href="#logo"/></svg><span class="wm">Rosette Studio</span></div>
+  <div class="seg plaque" id="tabs">
+    <button data-tab="plate" class="on">PLATE</button>
+    <button data-tab="holder">HOLDER</button>
+    <button data-tab="about">ABOUT</button>
+  </div>
+  <div class="tb plaque">
+    <button class="btn ic" id="undo" title="Undo (Ctrl+Z)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+    <button class="btn ic" id="redo" title="Redo (Ctrl+Shift+Z)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 14 5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
+  </div>
+  <div class="spacer"></div>
+  <button class="btn" id="fileBtn">FILE ▾</button>
+  <button class="btn pri" id="exportBtn">EXPORT STL ▾</button>
+</div>
+
+<div id="dock" class="parch">
+  <div id="dockHead"><span class="t" id="dockTitle">PLATE DESIGN</span>
+    <button class="ib" id="dockHide" title="Hide panel (Tab)"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button></div>
+  <div id="dockBody"></div>
+</div>
+<button class="btn ic" id="dockShow" style="position:fixed;left:10px;top:60px;z-index:3" title="Show panel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></button>
+
+<div id="mini" class="parch"><div class="t"><span>HEIGHT MAP</span><span id="miniInfo">0–2.2 mm</span></div><canvas id="map" width="160" height="160"></canvas></div>
+
+<div id="vt">
+  <button class="btn ic" data-view="iso" title="Iso view (1)">ISO</button>
+  <button class="btn ic" data-view="front" title="Front view (2)">FRONT</button>
+  <button class="btn ic" data-view="top" title="Top view (3)">TOP</button>
+  <button class="btn ic" id="woodBtn" title="Show/hide wood (W)">WOOD</button>
+</div>
+
+<div id="status" class="plaque"><span class="dot" id="dot"></span><span id="stat1"></span><span id="stat2"></span><span class="msg" id="msg">Drag to orbit · right-drag to pan · wheel to zoom</span></div>
+
+<div class="menu parch" id="exportMenu">
+  <button data-act="plate"><span>PLATE → .ZIP</span><small>The current plate as STL (print flat, carving up)</small></button>
+  <button data-act="holder"><span>HOLDER → .ZIP</span><small>Holder STL(s) in print orientation, plus a fit-test print</small></button>
+  <hr>
+  <button data-act="all"><span>EVERYTHING → .ZIP</span><small>Holder, fit test, plate, design file and print notes</small></button>
+</div>
+<div class="menu parch" id="fileMenu">
+  <button data-act="save"><span>SAVE DESIGN (.JSON)</span><small>Plate layers and holder settings</small></button>
+  <button data-act="load"><span>OPEN DESIGN…</span><small>Load a .json saved from here</small></button>
+  <button data-act="copy"><span>COPY / PASTE JSON</span><small>For when downloads are blocked</small></button>
+  <hr>
+  <button data-act="help"><span>HELP &amp; SHORTCUTS</span><small>Mouse, keys and the short version</small></button>
+</div>
+<div id="modal"><div class="box parch" id="modalBox"></div></div>
+
+<div id="about">
+  <article class="folio parch">
+    <header>
+      <svg><use href="#logo"/></svg>
+      <h1>Rosette Studio</h1>
+      <div class="sub">a small workshop for carved corner rosettes on bookcases</div>
+    </header>
+    <div class="orn">❧ ✦ ❧</div>
+    <p class="lead">Old bookcases often have a carved wooden rosette on each corner block. Rosette Studio makes that idea 3D-printable. A holder press-fits onto the wood of your bookcase without screws or glue, and a small carved plate pops into its face. Design the plates here and swap them whenever you like.</p>
+
+    <h2>The plate</h2>
+    <p>A plate is a small square tile with relief carving on top. Build the carving from layers: frame beads, rings, domes, petals, rays, dots, stars, your own lettering, or any grayscale image (white is high, black is low). Each layer can <i>raise</i>, <i>add</i>, <i>carve</i> or <i>set</i> what lies beneath it. The plate's base is exactly as thick as the socket is deep, so it sits flush and only the carving stands proud.</p>
+
+    <h2>The holders</h2>
+    <ul>
+      <li><b>Post</b>: wraps a square upright on three sides and hooks behind it.</li>
+      <li><b>Shelf edge</b>: clamps over the front edge of a shelf.</li>
+      <li><b>L, left or right</b>: sits where a shelf meets a side panel, with the rosette over the joint. Under a shelf, use the other hand turned upside down.</li>
+      <li><b>Split post / split edge</b>: two jaws slide into each other around the wood. The rosette face then slides over their rail, which locks them together.</li>
+    </ul>
+    <p>Single-piece holders can <i>turn</i> and <i>tip</i> the rosette, for example 45° to face out across a corner. Every holder grips the wood with small crush ribs, so it holds without marking the wood.</p>
+
+    <h2>Making a set</h2>
+    <table>
+      <tr><td>1 · Measure</td><td>Set your wood sizes on the Holder page (20 mm by default).</td></tr>
+      <tr><td>2 · Test the fit</td><td>Export the holder and print the small fit-test part first. Too loose or too tight? Change <i>crush rib</i> by 0.05 mm.</td></tr>
+      <tr><td>3 · Print</td><td>Holders print as exported, with no supports (PETG grips best). Print plates flat with the carving up, on fine layers.</td></tr>
+      <tr><td>4 · Fit</td><td>Press the holder onto the wood and pop in a plate. To change it, pry the plate out at the notch.</td></tr>
+    </table>
+
+    <h2>Your work</h2>
+    <p>Everything runs in your browser. Designs are kept in this browser automatically. Use <i>File → Save</i> for a copy you can keep or share. Exports are .zip files with print-ready STLs and print notes.</p>
+
+    <footer>
+      <div class="orn">❦</div>
+      <div>Made by Ray · free to use under the MIT License</div>
+      <div id="aboutVersion"></div>
+      <div id="aboutRepo"></div>
+      <div class="seal">R·S</div>
+    </footer>
+  </article>
+</div>
+
+<input type="file" id="openFile" accept=".json,application/json" hidden>
+<input type="file" id="imgFile" accept="image/*" hidden>
+
+<script id="core">
+/* Rosette Studio geometry core. Pure JS, no DOM. Shared by the page and its worker.
+   Units: mm. World frame: X right, Y back (front of the wood faces -Y), Z up. */
+var RC = (function () {
+  "use strict";
+
+  var DEFAULTS = {
+    type: "post",          // post | edge | lLeft | lRight
+    post: 20, shelf: 20, panel: 20,
+    length: 32,            // clip length (post / edge)
+    legDepth: 14,          // edge + L legs reach back this far
+    lips: true, lip: 1.2, lipThick: 2.0, lipSteps: 5,
+    outerLeg: true, arm: 40, armThick: 2.4,
+    base: 1.6,             // plate between wood front and rosette face
+    fitClearance: 0.15, crushRib: 0.35, ribWidth: 0.8, wall: 2.0,
+    face: 32, faceFloor: 1.6, socket: 24, socketDepth: 2.4,
+    socketClearance: 0.15, socketRib: 0.25,
+    frameStep: 0.8, frameStepW: 1.0, grooveOffset: 1.0, grooveW: 0.6, grooveD: 0.5,
+    notchW: 6, notchD: 1.6,
+    yaw: 0, tilt: 0,
+    magnets: false, magnet: 6.3, magnetDepth: 2.2, plateMagnetDepth: 1.2,
+    res: 0.25, singleShell: false,
+    // split clamp
+    fingers: 6, fingerGap: 0.2, splitBar: 2.0, splitLip: 3.0, splitFloor: 1.2,
+    railStem: 7, railHead: 11, railNeck: 0.8, railTop: 0.8, railClearance: 0.15, railRib: 0.25,
+    relief: 2.2, plateChamfer: 0.4
+  };
+
+  function plateSize(p) { return p.socket - 2 * p.socketClearance; }
+  function faceThick(p) { return p.socketDepth + p.faceFloor + (p.magnets ? p.magnetDepth : 0); }
+
+  // ------------------------------------------------------------------ vectors
+  function v3(x, y, z) { return [x, y, z]; }
+  function add(a, b) { return [a[0] + b[0], a[1] + b[1], a[2] + b[2]]; }
+  function sub(a, b) { return [a[0] - b[0], a[1] - b[1], a[2] - b[2]]; }
+  function mul(a, s) { return [a[0] * s, a[1] * s, a[2] * s]; }
+  function dot(a, b) { return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]; }
+  function cross(a, b) { return [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]; }
+  function norm(a) { var l = Math.hypot(a[0], a[1], a[2]); return [a[0] / l, a[1] / l, a[2] / l]; }
+
+  // ------------------------------------------------------------------ primitives
+  // world AABB box
+  function box(x0, x1, y0, y1, z0, z1) {
+    return { k: 0, x0: Math.min(x0, x1), x1: Math.max(x0, x1), y0: Math.min(y0, y1), y1: Math.max(y0, y1), z0: Math.min(z0, z1), z1: Math.max(z0, z1) };
+  }
+  // box in a frame {o,u,v,n}: a along u, b along v, c along n
+  function fbox(F, a0, a1, b0, b1, c0, c1) {
+    return { k: 1, F: F, a0: Math.min(a0, a1), a1: Math.max(a0, a1), b0: Math.min(b0, b1), b1: Math.max(b0, b1), c0: Math.min(c0, c1), c1: Math.max(c0, c1) };
+  }
+  function frameAxisAligned(F) {
+    var e = 1e-9;
+    return Math.abs(F.u[0] - 1) < e && Math.abs(F.v[2] - 1) < e && Math.abs(F.n[1] + 1) < e;
+  }
+  function fboxToWorld(pr) { // only for the axis-aligned frame u=+X, v=+Z, n=-Y
+    var o = pr.F.o;
+    return box(o[0] + pr.a0, o[0] + pr.a1, o[1] - pr.c1, o[1] - pr.c0, o[2] + pr.b0, o[2] + pr.b1);
+  }
+  function fboxCorners(pr) {
+    var F = pr.F, out = [];
+    [pr.a0, pr.a1].forEach(function (a) {
+      [pr.b0, pr.b1].forEach(function (b) {
+        [pr.c0, pr.c1].forEach(function (c) {
+          out.push(add(F.o, add(mul(F.u, a), add(mul(F.v, b), mul(F.n, c)))));
+        });
+      });
+    });
+    return out;
+  }
+  function boxCorners(b) {
+    var out = [];
+    [b.x0, b.x1].forEach(function (x) { [b.y0, b.y1].forEach(function (y) { [b.z0, b.z1].forEach(function (z) { out.push([x, y, z]); }); }); });
+    return out;
+  }
+  // convex hull of points as a set of supporting planes (brute force, fine for <= 16 points)
+  function hull(points) {
+    var planes = [], n = points.length, eps = 1e-7;
+    for (var i = 0; i < n; i++) for (var j = i + 1; j < n; j++) for (var k = j + 1; k < n; k++) {
+      var nn = cross(sub(points[j], points[i]), sub(points[k], points[i]));
+      var l = Math.hypot(nn[0], nn[1], nn[2]);
+      if (l < 1e-9) continue;
+      nn = mul(nn, 1 / l);
+      var d = dot(nn, points[i]), pos = 0, neg = 0;
+      for (var m = 0; m < n; m++) { var s = dot(nn, points[m]) - d; if (s > eps) pos++; else if (s < -eps) neg++; }
+      if (pos && neg) continue;
+      if (pos) { nn = mul(nn, -1); d = -d; }
+      var dup = planes.some(function (P) { return Math.abs(P[0] - nn[0]) < 1e-6 && Math.abs(P[1] - nn[1]) < 1e-6 && Math.abs(P[2] - nn[2]) < 1e-6 && Math.abs(P[3] - d) < 1e-6; });
+      if (!dup) planes.push([nn[0], nn[1], nn[2], d]);
+    }
+    var lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
+    points.forEach(function (q) { for (var a = 0; a < 3; a++) { lo[a] = Math.min(lo[a], q[a]); hi[a] = Math.max(hi[a], q[a]); } });
+    return { k: 2, planes: planes, lo: lo, hi: hi };
+  }
+  function primAABB(pr) {
+    if (pr.k === 0) return [[pr.x0, pr.y0, pr.z0], [pr.x1, pr.y1, pr.z1]];
+    if (pr.k === 2) return [pr.lo, pr.hi];
+    var c = fboxCorners(pr), lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
+    c.forEach(function (q) { for (var a = 0; a < 3; a++) { lo[a] = Math.min(lo[a], q[a]); hi[a] = Math.max(hi[a], q[a]); } });
+    return [lo, hi];
+  }
+
+  // ------------------------------------------------------------------ holder model
+  function rotFrame(p, origin) {
+    var t = p.tilt * Math.PI / 180, y = p.yaw * Math.PI / 180;
+    var n = [0, -Math.cos(t), Math.sin(t)], v = [0, Math.sin(t), Math.cos(t)];
+    var rz = function (q) { return [q[0] * Math.cos(y) - q[1] * Math.sin(y), q[0] * Math.sin(y) + q[1] * Math.cos(y), q[2]]; };
+    n = rz(n); v = rz(v);
+    var u = cross(v, n);
+    return { o: origin, u: u, v: v, n: n };
+  }
+
+  function holderModel(p) {
+    var g = p.fitClearance, w = p.wall, r = p.crushRib, rw = p.ribWidth / 2;
+    var body = [], cuts = [], ribs = [], wood = [], attach;   // attach = 4 points on the body front
+    var pivot, up = 1, BIG = 500;
+
+    if (p.type === "post") {
+      var P = p.post, L = p.length, hi = P / 2 + g, depth = P + 2 * g, b = p.base;
+      body.push(box(-hi - w, hi + w, -b, 0, 0, L));
+      body.push(box(-hi - w, -hi, -b, depth, 0, L));
+      body.push(box(hi, hi + w, -b, depth, 0, L));
+      if (p.lips) {
+        for (var i = 0; i < p.lipSteps; i++) {
+          var prot = p.lip * (p.lipSteps - i) / p.lipSteps, y1 = depth + p.lipThick * (i + 1) / p.lipSteps;
+          body.push(box(-hi - w, -hi + prot, depth, y1, 0, L));
+          body.push(box(hi - prot, hi + w, depth, y1, 0, L));
+        }
+      }
+      cuts.push(box(-hi, hi, 0, depth, -BIG, BIG));
+      [depth * 0.3, depth * 0.75].forEach(function (yc) {
+        ribs.push(box(-hi, -hi + r, yc - rw, yc + rw, 0, L));
+        ribs.push(box(hi - r, hi, yc - rw, yc + rw, 0, L));
+      });
+      [-P / 4, P / 4].forEach(function (xc) { ribs.push(box(xc - rw, xc + rw, 0, r, 0, L)); });
+      wood.push(box(-P / 2, P / 2, g, g + P, -30, L + 30));
+      pivot = [0, -b, L / 2];
+      attach = [[-hi - w, -b, 0], [hi + w, -b, 0], [hi + w, -b, L], [-hi - w, -b, L]];
+    } else if (p.type === "edge") {
+      var T = p.shelf, L2 = p.length, he = T / 2 + g, D = p.legDepth, b2 = p.base;
+      body.push(box(0, L2, -b2, 0, -he - w, he + w));
+      body.push(box(0, L2, -b2, D, he, he + w));
+      body.push(box(0, L2, -b2, D, -he - w, -he));
+      cuts.push(box(-BIG, BIG, 0, BIG, -he, he));
+      [D * 0.3, D * 0.75].forEach(function (yc) {
+        ribs.push(box(0, L2, yc - rw, yc + rw, he - r, he));
+        ribs.push(box(0, L2, yc - rw, yc + rw, -he, -he + r));
+      });
+      [-T / 4, T / 4].forEach(function (zc) { ribs.push(box(0, L2, 0, r, zc - rw, zc + rw)); });
+      wood.push(box(-40, L2 + 40, g, 70, -T / 2, T / 2));
+      pivot = [L2 / 2, -b2, 0];
+      attach = [[0, -b2, -he - w], [L2, -b2, -he - w], [L2, -b2, he + w], [0, -b2, he + w]];
+    } else { // L corner (built left-handed, mirrored later for lRight)
+      var Pp = p.panel, Ts = p.shelf, F = p.face, A = p.arm, at = p.armThick, D3 = p.legDepth;
+      var xo = p.outerLeg ? -Pp - g - w : -Pp;
+      var bx0 = xo, bx1 = xo + F, bz0 = -Ts / 2 - F / 2, bz1 = -Ts / 2 + F / 2;
+      var ax1 = g + w, sz0 = -Ts - g - w, sz1 = g + w;
+      var top = Math.max(A, bz1 + 4), right = Math.max(A, bx1 + 4);
+      body.push(box(bx0, bx1, -at, 0, bz0, bz1));
+      body.push(box(xo, ax1, -at, 0, bz1 - 1, top));
+      body.push(box(bx1 - 1, right, -at, 0, sz0, sz1));
+      if (p.outerLeg) body.push(box(xo, -Pp - g, -at, D3, bz0, top));
+      body.push(box(g, ax1, -at, D3, g, top));
+      body.push(box(g, ax1, -at, D3, bz0, -Ts - g));
+      body.push(box(g, right, -at, D3, g, g + w));
+      body.push(box(g, right, -at, D3, -Ts - g - w, -Ts - g));
+      cuts.push(box(-Pp - g, g, 0, BIG, -BIG, BIG));
+      cuts.push(box(-g, BIG, 0, BIG, -Ts - g, g));
+      [D3 * 0.3, D3 * 0.75].forEach(function (yc) {
+        if (p.outerLeg) ribs.push(box(-Pp - g, -Pp - g + r, yc - rw, yc + rw, bz0, top));
+        ribs.push(box(g - r, g, yc - rw, yc + rw, g, top));
+        ribs.push(box(g - r, g, yc - rw, yc + rw, bz0, -Ts - g));
+        ribs.push(box(g, right, yc - rw, yc + rw, g - r, g));
+        ribs.push(box(g, right, yc - rw, yc + rw, -Ts - g, -Ts - g + r));
+      });
+      [-Pp * 0.75, -Pp * 0.25].forEach(function (xc) { ribs.push(box(xc - rw, xc + rw, 0, r, bz0, top)); });
+      [-Ts * 0.75, -Ts * 0.25].forEach(function (zc) { ribs.push(box(2 * w + 1, right, 0, r, zc - rw, zc + rw)); });
+      // flutes on the arms
+      var gw = p.grooveW, gd = p.grooveD, mx = (xo + ax1) / 2, mz = (sz0 + sz1) / 2;
+      cuts.push(box(mx - gw / 2, mx + gw / 2, -at - 1, -at + gd, bz1 + 3, top - 3));
+      cuts.push(box(bx1 + 3, right - 3, -at - 1, -at + gd, mz - gw / 2, mz + gw / 2));
+      wood.push(box(-Pp, 0, g, 70, -75, 75));
+      wood.push(box(0, 95, g, 70, -Ts, 0));
+      pivot = [(bx0 + bx1) / 2, -at, (bz0 + bz1) / 2];
+      var ih = F / 2 - 2;
+      attach = [[pivot[0] - ih, -at, pivot[2] - ih], [pivot[0] + ih, -at, pivot[2] - ih], [pivot[0] + ih, -at, pivot[2] + ih], [pivot[0] - ih, -at, pivot[2] + ih]];
+    }
+
+    // --- rosette face, positioned in front of everything along its normal
+    var angled = Math.abs(p.yaw) > 1e-9 || Math.abs(p.tilt) > 1e-9;
+    var Fr = rotFrame(p, pivot);
+    var Tf = faceThick(p), Fs = p.face;
+    // push the face out until no body material behind its footprint pokes through it
+    var smax = 0, foot = Fs / 2 + 0.5;
+    if (angled) {
+      body.forEach(function (bx) {
+        var sx = Math.max(1, Math.ceil((bx.x1 - bx.x0) / 1)), sy = Math.max(1, Math.ceil((bx.y1 - bx.y0) / 1)), sz = Math.max(1, Math.ceil((bx.z1 - bx.z0) / 1));
+        for (var a = 0; a <= sx; a++) for (var b = 0; b <= sy; b++) for (var c = 0; c <= sz; c++) {
+          if (a > 0 && a < sx && b > 0 && b < sy && c > 0 && c < sz) continue;   // surface points only
+          var q = [bx.x0 + (bx.x1 - bx.x0) * a / sx, bx.y0 + (bx.y1 - bx.y0) * b / sy, bx.z0 + (bx.z1 - bx.z0) * c / sz];
+          var d = sub(q, pivot);
+          if (Math.abs(dot(d, Fr.u)) > foot || Math.abs(dot(d, Fr.v)) > foot) continue;
+          smax = Math.max(smax, dot(Fr.n, d));
+        }
+      });
+      smax += 0.5;
+    }
+    var front = add(pivot, mul(Fr.n, smax + Tf));
+    if (angled && Fr.n[1] < -1e-6) {
+      var maxY = -1e9;
+      [-Fs / 2, Fs / 2].forEach(function (a) { [-Fs / 2, Fs / 2].forEach(function (b) { [-Tf, 0].forEach(function (c) {
+        maxY = Math.max(maxY, front[1] + a * Fr.u[1] + b * Fr.v[1] + c * Fr.n[1]);
+      }); }); });
+      if (maxY > -0.2) front = add(front, mul(Fr.n, (maxY + 0.2) / -Fr.n[1]));
+    }
+    Fr.o = front;
+
+    var ops = [], wedge = null, wedgePts = null;
+    body.forEach(function (bx) { ops.push({ s: 1, p: bx }); });
+    ops.push({ s: 1, p: fbox(Fr, -Fs / 2, Fs / 2, -Fs / 2, Fs / 2, -Tf, 0) });
+    if (angled) {
+      var pts = attach.map(function (q) { return add(q, mul(Fr.n, 0)); });
+      // pull attach points 0.3 mm into the body so the wedge overlaps it
+      pts = attach.map(function (q) { return [q[0], q[1] + 0.3, q[2]]; });
+      var ins = Fs / 2 - 0.5;
+      [[-ins, -ins], [ins, -ins], [ins, ins], [-ins, ins]].forEach(function (ab) {
+        pts.push(add(Fr.o, add(mul(Fr.u, ab[0]), add(mul(Fr.v, ab[1]), mul(Fr.n, -Tf + 0.3)))));
+      });
+      wedge = hull(pts); wedgePts = pts;
+      ops.push({ s: 1, p: wedge });
+    }
+    cuts.forEach(function (c) { ops.push({ s: -1, p: c }); });
+
+    // face details (all in the face frame; c = 0 is the face front, -c into the face)
+    var S = p.socket, Sd = p.socketDepth, st = p.frameStep, sw = p.frameStepW, go = S / 2 + p.grooveOffset;
+    var gw2 = p.grooveW, gd2 = p.grooveD, h2 = Fs / 2;
+    [[-h2 - 1, h2 + 1, -h2 - 1, -h2 + sw], [-h2 - 1, h2 + 1, h2 - sw, h2 + 1], [-h2 - 1, -h2 + sw, -h2 - 1, h2 + 1], [h2 - sw, h2 + 1, -h2 - 1, h2 + 1]]
+      .forEach(function (q) { ops.push({ s: -1, p: fbox(Fr, q[0], q[1], q[2], q[3], -st, 1) }); });
+    [-1, 1].forEach(function (sg) {
+      ops.push({ s: -1, p: fbox(Fr, -go - gw2, go + gw2, sg * go, sg * (go + gw2), -gd2, 1) });
+      ops.push({ s: -1, p: fbox(Fr, sg * go, sg * (go + gw2), -go - gw2, go + gw2, -gd2, 1) });
+    });
+    ops.push({ s: -1, p: fbox(Fr, -S / 2, S / 2, -S / 2, S / 2, -Sd, 1) });
+    ops.push({ s: -1, p: fbox(Fr, -p.notchW / 2, p.notchW / 2, -S / 2 - p.notchD, -S / 2 + 0.01, -Sd, 1) });
+    if (p.magnets) ops.push({ s: -1, p: fbox(Fr, -p.magnet / 2, p.magnet / 2, -p.magnet / 2, p.magnet / 2, -Sd - p.magnetDepth, -Sd + 0.01) });
+    ribs.forEach(function (rb) { ops.push({ s: 1, p: rb }); });
+    var sr = p.socketRib;
+    [-6, 6].forEach(function (off) {
+      ops.push({ s: 1, p: fbox(Fr, -S / 2, -S / 2 + sr, off - rw, off + rw, -Sd, -0.4) });
+      ops.push({ s: 1, p: fbox(Fr, S / 2 - sr, S / 2, off - rw, off + rw, -Sd, -0.4) });
+      ops.push({ s: 1, p: fbox(Fr, off - rw, off + rw, -S / 2, -S / 2 + sr, -Sd, -0.4) });
+      ops.push({ s: 1, p: fbox(Fr, off - rw, off + rw, S / 2 - sr, S / 2, -Sd, -0.4) });
+    });
+
+    // plate seat: plate local (U,V,W) -> world = o + U u + V v + (W - Sd) n
+    return { ops: ops, angled: angled, frame: Fr, wood: wood, up: up, wedge: wedge, wedgePts: wedgePts };
+  }
+
+  // ------------------------------------------------------------------ exact box mesher
+  function meshBoxes(ops) {
+    var lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
+    ops.forEach(function (o) { if (o.s > 0) { var p = o.p; lo[0] = Math.min(lo[0], p.x0); lo[1] = Math.min(lo[1], p.y0); lo[2] = Math.min(lo[2], p.z0); hi[0] = Math.max(hi[0], p.x1); hi[1] = Math.max(hi[1], p.y1); hi[2] = Math.max(hi[2], p.z1); } });
+    var ax = [0, 1, 2].map(function (a) {
+      var key = ["x", "y", "z"][a], s = {};
+      ops.forEach(function (o) {
+        [o.p[key + "0"], o.p[key + "1"]].forEach(function (v) { v = Math.round(Math.min(Math.max(v, lo[a]), hi[a]) * 1e4) / 1e4; s[v] = v; });
+      });
+      return Object.keys(s).map(function (k) { return s[k]; }).sort(function (a, b) { return a - b; });
+    });
+    var nx = ax[0].length - 1, ny = ax[1].length - 1, nz = ax[2].length - 1;
+    var cx = [], cy = [], cz = [], i, j, k;
+    for (i = 0; i < nx; i++) cx.push((ax[0][i] + ax[0][i + 1]) / 2);
+    for (j = 0; j < ny; j++) cy.push((ax[1][j] + ax[1][j + 1]) / 2);
+    for (k = 0; k < nz; k++) cz.push((ax[2][k] + ax[2][k + 1]) / 2);
+    var PX = nx + 2, PY = ny + 2, PZ = nz + 2;
+    var occ = new Uint8Array(PX * PY * PZ);
+    var id = function (i, j, k) { return (i * PY + j) * PZ + k; };
+    ops.forEach(function (o) {
+      var p = o.p;
+      for (i = 0; i < nx; i++) { if (cx[i] <= p.x0 || cx[i] >= p.x1) continue;
+        for (j = 0; j < ny; j++) { if (cy[j] <= p.y0 || cy[j] >= p.y1) continue;
+          for (k = 0; k < nz; k++) { if (cz[k] <= p.z0 || cz[k] >= p.z1) continue;
+            occ[id(i + 1, j + 1, k + 1)] = o.s > 0 ? 1 : 0; } } }
+    });
+    var out = [];
+    var dims = [nx, ny, nz];
+    for (var a = 0; a < 3; a++) {
+      var b = (a + 1) % 3, c = (a + 2) % 3;
+      var idx = [0, 0, 0];
+      for (var ia = 0; ia <= dims[a]; ia++) for (var ib = 1; ib <= dims[b]; ib++) for (var ic = 1; ic <= dims[c]; ic++) {
+        idx[a] = ia; idx[b] = ib; idx[c] = ic;
+        var A = occ[id(idx[0], idx[1], idx[2])];
+        idx[a] = ia + 1;
+        var B = occ[id(idx[0], idx[1], idx[2])];
+        if (A === B) continue;
+        var pa = ax[a][ia], b0 = ax[b][ib - 1], b1 = ax[b][ib], c0 = ax[c][ic - 1], c1 = ax[c][ic];
+        var q = [[b0, c0], [b1, c0], [b1, c1], [b0, c1]].map(function (bc) { var v = [0, 0, 0]; v[a] = pa; v[b] = bc[0]; v[c] = bc[1]; return v; });
+        if (!A) q.reverse();
+        out.push(q[0], q[1], q[2], q[0], q[2], q[3]);
+      }
+    }
+    var arr = new Float32Array(out.length * 3);
+    out.forEach(function (v, t) { arr[t * 3] = v[0]; arr[t * 3 + 1] = v[1]; arr[t * 3 + 2] = v[2]; });
+    return arr;
+  }
+
+  // ------------------------------------------------------------------ SDF + surface nets
+  function primSDF(pr, x, y, z) {
+    var qx, qy, qz;
+    if (pr.k === 0) {
+      qx = Math.abs(x - pr.cx) - pr.hx; qy = Math.abs(y - pr.cy) - pr.hy; qz = Math.abs(z - pr.cz) - pr.hz;
+    } else if (pr.k === 1) {
+      var dx = x - pr.ox, dy = y - pr.oy, dz = z - pr.oz;
+      var a = dx * pr.ux + dy * pr.uy + dz * pr.uz, b = dx * pr.vx + dy * pr.vy + dz * pr.vz, c = dx * pr.nx + dy * pr.ny + dz * pr.nz;
+      qx = Math.abs(a - pr.cx) - pr.hx; qy = Math.abs(b - pr.cy) - pr.hy; qz = Math.abs(c - pr.cz) - pr.hz;
+    } else {
+      var m = -1e9, P = pr.planes;
+      for (var i = 0; i < P.length; i += 4) { var s = P[i] * x + P[i + 1] * y + P[i + 2] * z - P[i + 3]; if (s > m) m = s; }
+      return m;
+    }
+    var mx = qx > 0 ? qx : 0, my = qy > 0 ? qy : 0, mz = qz > 0 ? qz : 0;
+    var inside = Math.max(qx, qy, qz);
+    return Math.sqrt(mx * mx + my * my + mz * mz) + (inside < 0 ? inside : 0);
+  }
+  function compilePrim(pr) {
+    var c, bb = primAABB(pr);
+    if (pr.k === 0) c = { k: 0, cx: (pr.x0 + pr.x1) / 2, cy: (pr.y0 + pr.y1) / 2, cz: (pr.z0 + pr.z1) / 2, hx: (pr.x1 - pr.x0) / 2, hy: (pr.y1 - pr.y0) / 2, hz: (pr.z1 - pr.z0) / 2 };
+    else if (pr.k === 1) c = { k: 1, ox: pr.F.o[0], oy: pr.F.o[1], oz: pr.F.o[2], ux: pr.F.u[0], uy: pr.F.u[1], uz: pr.F.u[2], vx: pr.F.v[0], vy: pr.F.v[1], vz: pr.F.v[2], nx: pr.F.n[0], ny: pr.F.n[1], nz: pr.F.n[2], cx: (pr.a0 + pr.a1) / 2, cy: (pr.b0 + pr.b1) / 2, cz: (pr.c0 + pr.c1) / 2, hx: (pr.a1 - pr.a0) / 2, hy: (pr.b1 - pr.b0) / 2, hz: (pr.c1 - pr.c0) / 2 };
+    else c = { k: 2, planes: [].concat.apply([], pr.planes) };
+    c.lo = bb[0]; c.hi = bb[1];
+    return c;
+  }
+
+  function meshSDF(ops, h, onProgress) {
+    var cops = ops.map(function (o) { var c = compilePrim(o.p); c.s = o.s; return c; });
+    var lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
+    cops.forEach(function (c) { if (c.s > 0) for (var a = 0; a < 3; a++) { lo[a] = Math.min(lo[a], c.lo[a]); hi[a] = Math.max(hi[a], c.hi[a]); } });
+    // the 0.3137 h offset keeps sample points off the (mostly axis-aligned) feature planes
+    for (var a = 0; a < 3; a++) { lo[a] -= 2 * h + 0.3137 * h; hi[a] += 2 * h; }
+    var nx = Math.ceil((hi[0] - lo[0]) / h) + 1, ny = Math.ceil((hi[1] - lo[1]) / h) + 1, nz = Math.ceil((hi[2] - lo[2]) / h) + 1;
+    var N = nx * ny * nz, val = new Float32Array(N);
+    var B = 8, margin = 2.5 * h;
+    var bxN = Math.ceil(nx / B), byN = Math.ceil(ny / B), bzN = Math.ceil(nz / B), done = 0, total = bxN * byN * bzN;
+    for (var bi = 0; bi < bxN; bi++) {
+      for (var bj = 0; bj < byN; bj++) for (var bk = 0; bk < bzN; bk++) {
+        var i0 = bi * B, i1 = Math.min(nx, i0 + B), j0 = bj * B, j1 = Math.min(ny, j0 + B), k0 = bk * B, k1 = Math.min(nz, k0 + B);
+        var blo = [lo[0] + i0 * h - margin, lo[1] + j0 * h - margin, lo[2] + k0 * h - margin];
+        var bhi = [lo[0] + (i1 - 1) * h + margin, lo[1] + (j1 - 1) * h + margin, lo[2] + (k1 - 1) * h + margin];
+        var list = [];
+        for (var t = 0; t < cops.length; t++) {
+          var c = cops[t];
+          if (c.lo[0] > bhi[0] || c.hi[0] < blo[0] || c.lo[1] > bhi[1] || c.hi[1] < blo[1] || c.lo[2] > bhi[2] || c.hi[2] < blo[2]) continue;
+          list.push(c);
+        }
+        var L = list.length;
+        for (var i = i0; i < i1; i++) { var x = lo[0] + i * h;
+          for (var j = j0; j < j1; j++) { var y = lo[1] + j * h;
+            for (var k = k0; k < k1; k++) { var z = lo[2] + k * h, S = 1e3;
+              for (var q = 0; q < L; q++) { var cc = list[q], d = primSDF(cc, x, y, z); if (cc.s > 0) { if (d < S) S = d; } else { if (-d > S) S = -d; } }
+              val[(i * ny + j) * nz + k] = S; } } }
+        done++;
+      }
+      if (onProgress) onProgress(0.7 * done / total);
+    }
+    return surfaceNets(val, nx, ny, nz, lo, h, onProgress);
+  }
+
+  function surfaceNets(val, nx, ny, nz, lo, h, onProgress) {
+    var cny = ny - 1, cnz = nz - 1;
+    var cell = new Int32Array((nx - 1) * cny * cnz).fill(-1);
+    var vx = new Float32Array(1 << 16), vn = 0;
+    var corner = new Float64Array(8);
+    var E = [[0, 1], [2, 3], [4, 5], [6, 7], [0, 2], [1, 3], [4, 6], [5, 7], [0, 4], [1, 5], [2, 6], [3, 7]];
+    // corner c: bit0 = +z, bit1 = +y, bit2 = +x
+    for (var i = 0; i < nx - 1; i++) {
+      for (var j = 0; j < ny - 1; j++) for (var k = 0; k < nz - 1; k++) {
+        var mask = 0;
+        for (var c = 0; c < 8; c++) {
+          var ii = i + (c >> 2 & 1), jj = j + (c >> 1 & 1), kk = k + (c & 1);
+          var vv = val[(ii * ny + jj) * nz + kk]; corner[c] = vv; if (vv < 0) mask |= 1 << c;
+        }
+        if (mask === 0 || mask === 255) continue;
+        var sx = 0, sy = 0, sz = 0, cnt = 0;
+        for (var e = 0; e < 12; e++) {
+          var a = E[e][0], b = E[e][1], va = corner[a], vb = corner[b];
+          if ((va < 0) === (vb < 0)) continue;
+          var t = va / (va - vb);
+          var ax = (a >> 2 & 1), ay = (a >> 1 & 1), az = (a & 1), bx = (b >> 2 & 1), by = (b >> 1 & 1), bz = (b & 1);
+          sx += ax + t * (bx - ax); sy += ay + t * (by - ay); sz += az + t * (bz - az); cnt++;
+        }
+        if (vn * 3 + 3 > vx.length) { var nv = new Float32Array(vx.length * 2); nv.set(vx); vx = nv; }
+        vx[vn * 3] = lo[0] + (i + sx / cnt) * h; vx[vn * 3 + 1] = lo[1] + (j + sy / cnt) * h; vx[vn * 3 + 2] = lo[2] + (k + sz / cnt) * h;
+        cell[(i * cny + j) * cnz + k] = vn++;
+      }
+      if (onProgress && (i & 15) === 0) onProgress(0.7 + 0.15 * i / nx);
+    }
+    var tri = new Float32Array(1 << 18), tn = 0;
+    function V(ci, cj, ck) { return cell[(ci * cny + cj) * cnz + ck]; }
+    function pushTri(a, b, c) {
+      if (tn + 9 > tri.length) { var nt = new Float32Array(tri.length * 2); nt.set(tri); tri = nt; }
+      tri[tn++] = vx[a * 3]; tri[tn++] = vx[a * 3 + 1]; tri[tn++] = vx[a * 3 + 2];
+      tri[tn++] = vx[b * 3]; tri[tn++] = vx[b * 3 + 1]; tri[tn++] = vx[b * 3 + 2];
+      tri[tn++] = vx[c * 3]; tri[tn++] = vx[c * 3 + 1]; tri[tn++] = vx[c * 3 + 2];
+    }
+    function quad(q0, q1, q2, q3, flip) {
+      if (flip) { var t = q1; q1 = q3; q3 = t; }
+      // split along the shorter diagonal
+      var d02 = Math.hypot(vx[q0 * 3] - vx[q2 * 3], vx[q0 * 3 + 1] - vx[q2 * 3 + 1], vx[q0 * 3 + 2] - vx[q2 * 3 + 2]);
+      var d13 = Math.hypot(vx[q1 * 3] - vx[q3 * 3], vx[q1 * 3 + 1] - vx[q3 * 3 + 1], vx[q1 * 3 + 2] - vx[q3 * 3 + 2]);
+      if (d02 <= d13) { pushTri(q0, q1, q2); pushTri(q0, q2, q3); } else { pushTri(q0, q1, q3); pushTri(q1, q2, q3); }
+    }
+    for (i = 0; i < nx - 1; i++) for (j = 1; j < ny - 1; j++) for (k = 1; k < nz - 1; k++) {
+      var in0 = val[(i * ny + j) * nz + k] < 0, in1 = val[((i + 1) * ny + j) * nz + k] < 0;
+      if (in0 === in1) continue;
+      // axes (y, z): cells (j-1,k-1),(j,k-1),(j,k),(j-1,k)
+      quad(V(i, j - 1, k - 1), V(i, j, k - 1), V(i, j, k), V(i, j - 1, k), !in0);
+    }
+    // y and z edges
+    for (i = 0; i < nx; i++) for (j = 0; j < ny - 1; j++) for (k = 0; k < nz; k++) {
+      if (i < 1 || k < 1 || i > nx - 2 || k > nz - 2) continue;
+      var a0 = val[(i * ny + j) * nz + k] < 0, a1 = val[(i * ny + j + 1) * nz + k] < 0;
+      if (a0 === a1) continue;
+      // axes (z, x): cells (k-1,i-1),(k,i-1),(k,i),(k-1,i)
+      quad(V(i - 1, j, k - 1), V(i - 1, j, k), V(i, j, k), V(i, j, k - 1), !a0);
+    }
+    for (i = 0; i < nx; i++) for (j = 0; j < ny; j++) for (k = 0; k < nz - 1; k++) {
+      if (i < 1 || j < 1 || i > nx - 2 || j > ny - 2) continue;
+      var c0 = val[(i * ny + j) * nz + k] < 0, c1 = val[(i * ny + j) * nz + k + 1] < 0;
+      if (c0 === c1) continue;
+      // axes (x, y): cells (i-1,j-1),(i,j-1),(i,j),(i-1,j)
+      quad(V(i - 1, j - 1, k), V(i, j - 1, k), V(i, j, k), V(i - 1, j, k), !c0);
+    }
+    if (onProgress) onProgress(1);
+    return tri.slice(0, tn);
+  }
+
+
+  // triangles of a convex hull given as planes (+ its source points)
+  function hullMesh(H, pts) {
+    var out = [];
+    H.planes.forEach(function (P) {
+      var n = [P[0], P[1], P[2]], on = pts.filter(function (q) { return Math.abs(dot(n, q) - P[3]) < 1e-5; });
+      var uniq = [];
+      on.forEach(function (q) { if (!uniq.some(function (r) { return Math.hypot(r[0] - q[0], r[1] - q[1], r[2] - q[2]) < 1e-6; })) uniq.push(q); });
+      if (uniq.length < 3) return;
+      var c = [0, 0, 0]; uniq.forEach(function (q) { c = add(c, q); }); c = mul(c, 1 / uniq.length);
+      var e1 = norm(sub(uniq[0], c)), e2 = cross(n, e1);
+      uniq.sort(function (a, b) { var da = sub(a, c), db = sub(b, c); return Math.atan2(dot(da, e2), dot(da, e1)) - Math.atan2(dot(db, e2), dot(db, e1)); });
+      for (var i = 1; i < uniq.length - 1; i++) out.push(uniq[0], uniq[i], uniq[i + 1]);
+    });
+    var arr = new Float32Array(out.length * 3);
+    out.forEach(function (v, t) { arr[t * 3] = v[0]; arr[t * 3 + 1] = v[1]; arr[t * 3 + 2] = v[2]; });
+    return arr;
+  }
+
+  function concat(list) {
+    var n = list.reduce(function (a, b) { return a + b.length; }, 0), o = new Float32Array(n), k = 0;
+    list.forEach(function (a) { o.set(a, k); k += a.length; });
+    return o;
+  }
+
+  // angled holder as three exact closed shells: body (world), face block (face frame), wedge (convex hull)
+  function meshExactShells(M) {
+    var bodyOps = [], faceOps = [], F = M.frame;
+    M.ops.forEach(function (o) {
+      if (o.p.k === 0) bodyOps.push(o);
+      else if (o.p.k === 1) faceOps.push({ s: o.s, p: box(o.p.a0, o.p.a1, o.p.b0, o.p.b1, o.p.c0, o.p.c1) });
+    });
+    var body = meshBoxes(bodyOps);
+    var faceLocal = meshBoxes(faceOps), face = new Float32Array(faceLocal.length);
+    for (var t = 0; t < faceLocal.length; t += 3) {
+      var a = faceLocal[t], b = faceLocal[t + 1], c = faceLocal[t + 2];
+      for (var q = 0; q < 3; q++) face[t + q] = F.o[q] + a * F.u[q] + b * F.v[q] + c * F.n[q];
+    }
+    var parts = [body, face];
+    if (M.wedge) parts.push(hullMesh(M.wedge, M.wedgePts));
+    return concat(parts);
+  }
+
+  // ------------------------------------------------------------------ holder build
+  function mirrorX(tris) {
+    var o = new Float32Array(tris.length);
+    for (var t = 0; t < tris.length; t += 9) {
+      // swap vertices 1 and 2 to keep outward winding
+      o[t] = -tris[t]; o[t + 1] = tris[t + 1]; o[t + 2] = tris[t + 2];
+      o[t + 3] = -tris[t + 6]; o[t + 4] = tris[t + 7]; o[t + 5] = tris[t + 8];
+      o[t + 6] = -tris[t + 3]; o[t + 7] = tris[t + 4]; o[t + 8] = tris[t + 5];
+    }
+    return o;
+  }
+
+  function buildHolder(params, onProgress) {
+    var p = Object.assign({}, DEFAULTS, params || {});
+    var M = holderModel(p), tris;
+    if (!M.angled) {
+      var ops = M.ops.map(function (o) { return { s: o.s, p: o.p.k === 1 ? fboxToWorld(o.p) : o.p }; });
+      tris = meshBoxes(ops);
+    } else if (p.singleShell) {
+      tris = meshSDF(M.ops, p.res, onProgress);
+    } else {
+      tris = meshExactShells(M);
+    }
+    var F = M.frame, wood = M.wood;
+    if (p.type === "lRight") {
+      tris = mirrorX(tris);
+      var mo = [-F.o[0], F.o[1], F.o[2]], mn = [-F.n[0], F.n[1], F.n[2]], mv = [-F.v[0], F.v[1], F.v[2]];
+      F = { o: mo, n: mn, v: mv, u: cross(mv, mn) };
+      wood = wood.map(function (b) { return box(-b.x1, -b.x0, b.y0, b.y1, b.z0, b.z1); });
+    }
+    return { tris: tris, frame: F, wood: wood, angled: M.angled, params: p };
+  }
+
+  // print orientation: returns a copy of tris rotated/translated for the printer bed (Z up, min z = 0)
+  function printOrient(tris, p, angled) {
+    var o = new Float32Array(tris.length), f;
+    if (p.type === "post") f = function (x, y, z) { return [x, y, z]; };
+    else if (p.type === "edge") f = function (x, y, z) { return [-z, y, x]; };
+    else if (!angled) f = function (x, y, z) { return [x, -z, y]; };     // face down
+    else f = function (x, y, z) { return [x, z, -y]; };                    // legs down, face up
+    var lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
+    for (var t = 0; t < tris.length; t += 3) {
+      var q = f(tris[t], tris[t + 1], tris[t + 2]);
+      o[t] = q[0]; o[t + 1] = q[1]; o[t + 2] = q[2];
+      for (var a = 0; a < 3; a++) { if (q[a] < lo[a]) lo[a] = q[a]; if (q[a] > hi[a]) hi[a] = q[a]; }
+    }
+    var cx = (lo[0] + hi[0]) / 2, cy = (lo[1] + hi[1]) / 2;
+    for (t = 0; t < o.length; t += 3) { o[t] -= cx; o[t + 1] -= cy; o[t + 2] -= lo[2]; }
+    return o;
+  }
+
+  // ------------------------------------------------------------------ plates
+  function plateGrid(p, res) {
+    var s = plateSize(p), n = Math.round(s / res) + 1;
+    return { n: n, s: s, step: s / (n - 1) };
+  }
+
+  function profile(kind, t) { // t in [0,1] at the centre line, 0 at the edge of the band
+    if (kind === "flat") return 1;
+    if (kind === "v") return 1 - Math.sqrt(1 - t);
+    if (kind === "cove") return 1 - Math.sqrt(t);
+    return Math.sqrt(t); // round
+  }
+
+  function layerField(L, u, v, p, ext) {
+    // returns [mask (0..1), value (mm)] for one sample
+    var r = Math.hypot(u, v), th = Math.atan2(v, u), t, q, s;
+    var rot = (L.rotation || 0) * Math.PI / 180;
+    switch (L.type) {
+      case "frame": {
+        var e = plateSize(p) / 2 - Math.max(Math.abs(u), Math.abs(v));
+        t = 1 - Math.pow((e - L.inset) / L.width, 2);
+        if (t <= 0) return null;
+        return [1, profile(L.profile, t)];
+      }
+      case "ring": {
+        t = 1 - Math.pow((r - L.radius) / L.width, 2);
+        if (t <= 0) return null;
+        return [1, profile(L.profile, t)];
+      }
+      case "disc": {
+        if (r >= L.radius) return null;
+        q = r / L.radius;
+        if (L.profile === "dome") return [1, Math.sqrt(1 - q * q)];
+        if (L.profile === "cone") return [1, 1 - q];
+        if (L.profile === "bowl") return [1, q * q];
+        return [1, 1];
+      }
+      case "square": {
+        var m = Math.max(Math.abs(u * Math.cos(rot) + v * Math.sin(rot)), Math.abs(-u * Math.sin(rot) + v * Math.cos(rot)));
+        if (m >= L.size / 2) return null;
+        q = m / (L.size / 2);
+        if (L.profile === "dome") return [1, Math.sqrt(1 - q * q)];
+        if (L.profile === "cone") return [1, 1 - q];
+        if (L.profile === "bowl") return [1, q * q];
+        return [1, 1];
+      }
+      case "petals": {
+        var best = null;
+        for (var k = 0; k < L.count; k++) {
+          var ang = rot + k * 2 * Math.PI / L.count, cu = Math.cos(ang), su = Math.sin(ang);
+          var x = u * cu + v * su - L.distance, y = -u * su + v * cu;
+          var taper = 1 - L.taper * Math.max(-1, Math.min(1, x / L.length));
+          q = (x / L.length) * (x / L.length) + Math.pow(y / (L.width * taper), 2);
+          if (q >= 1) continue;
+          var hp = Math.sqrt(1 - q);
+          if (L.vein && q < 0.8) hp -= 0.35 * Math.exp(-Math.pow(y / 0.25, 2));
+          if (!best || hp > best[1]) best = [1, hp];
+        }
+        return best;
+      }
+      case "rays": {
+        if (r < L.inner || r > L.outer) return null;
+        var w = Math.pow(0.5 + 0.5 * Math.cos(L.count * (th - rot)), L.sharpness);
+        var f = 1;
+        if (L.fade === "out") f = (L.outer - r) / (L.outer - L.inner);
+        else if (L.fade === "in") f = (r - L.inner) / (L.outer - L.inner);
+        return [1, (0.2 + 0.8 * w) * Math.max(0, f)];
+      }
+      case "dots": {
+        for (var d = 0; d < L.count; d++) {
+          var a2 = rot + d * 2 * Math.PI / L.count;
+          var dd = Math.hypot(u - L.radius * Math.cos(a2), v - L.radius * Math.sin(a2));
+          if (dd < L.size) return [1, Math.sqrt(1 - Math.pow(dd / L.size, 2))];
+        }
+        if (L.center && r < L.size) return [1, Math.sqrt(1 - Math.pow(r / L.size, 2))];
+        return null;
+      }
+      case "star": {
+        var n = Math.max(3, Math.round(L.points)), half = Math.PI / n;
+        var phi = ((th - rot) % (2 * half) + 2 * half) % (2 * half);
+        if (phi > half) phi = 2 * half - phi;
+        var P1 = [L.outer, 0], P2 = [L.inner * Math.cos(half), L.inner * Math.sin(half)];
+        var dx = P2[0] - P1[0], dy = P2[1] - P1[1];
+        var cr = function (ax, ay, bx, by) { return ax * by - ay * bx; };
+        var rb = cr(P1[0], P1[1], dx, dy) / cr(Math.cos(phi), Math.sin(phi), dx, dy);
+        if (r >= rb) return null;
+        return [1, L.profile === "pyramid" ? 1 - r / rb : 1];
+      }
+      case "text":
+      case "image": {
+        var g = ext && ext[L.id];
+        if (!g) return null;
+        var gs = plateGrid(p, ext._res);
+        var fi = Math.round((u + gs.s / 2) / gs.step), fj = Math.round((v + gs.s / 2) / gs.step);
+        if (fi < 0 || fj < 0 || fi >= gs.n || fj >= gs.n) return null;
+        var val = g[fi * gs.n + fj];
+        if (L.type === "text") return val > 0.001 ? [val, 1] : null;
+        return [1, val];
+      }
+    }
+    return null;
+  }
+
+  function plateHeights(design, params, res, ext) {
+    var p = Object.assign({}, DEFAULTS, params || {});
+    var G = plateGrid(p, res), n = G.n, H = new Float32Array(n * n);
+    H.fill(design.background || 0);
+    if (ext) ext._res = res;
+    var layers = (design.layers || []).filter(function (L) { return L.enabled !== false; });
+    for (var li = 0; li < layers.length; li++) {
+      var L = layers[li], base = L.base || 0, ht = L.height || 0, mode = L.mode || "raise";
+      for (var i = 0; i < n; i++) {
+        var u = -G.s / 2 + i * G.step;
+        for (var j = 0; j < n; j++) {
+          var v = -G.s / 2 + j * G.step, f = layerField(L, u, v, p, ext);
+          if (!f) continue;
+          var m = f[0], val = base + ht * f[1], idx = i * n + j, cur = H[idx];
+          if (mode === "raise") H[idx] = cur + m * (Math.max(cur, val) - cur);
+          else if (mode === "add") H[idx] = cur + m * val;
+          else if (mode === "carve") H[idx] = cur - m * (ht * f[1] + base);
+          else H[idx] = cur + m * (val - cur);   // set
+        }
+      }
+    }
+    var sigma = (design.smooth == null ? 0.12 : design.smooth) / G.step;
+    if (sigma > 0.05) blur(H, n, sigma);
+    var rel = p.relief;
+    for (var t = 0; t < H.length; t++) H[t] = Math.max(0, Math.min(rel, H[t]));
+    return { h: H, n: n, s: G.s, step: G.step };
+  }
+
+  function blur(H, n, sigma) {
+    var rad = Math.ceil(sigma * 3), k = [], sum = 0, i, j, t;
+    for (t = -rad; t <= rad; t++) { var w = Math.exp(-t * t / (2 * sigma * sigma)); k.push(w); sum += w; }
+    k = k.map(function (w) { return w / sum; });
+    var tmp = new Float32Array(n * n);
+    for (i = 0; i < n; i++) for (j = 0; j < n; j++) {
+      var acc = 0;
+      for (t = -rad; t <= rad; t++) { var jj = Math.min(n - 1, Math.max(0, j + t)); acc += H[i * n + jj] * k[t + rad]; }
+      tmp[i * n + j] = acc;
+    }
+    for (i = 0; i < n; i++) for (j = 0; j < n; j++) {
+      var acc2 = 0;
+      for (t = -rad; t <= rad; t++) { var ii = Math.min(n - 1, Math.max(0, i + t)); acc2 += tmp[ii * n + j] * k[t + rad]; }
+      H[i * n + j] = acc2;
+    }
+  }
+
+  function plateMesh(hm, params) {
+    var p = Object.assign({}, DEFAULTS, params || {});
+    var n = hm.n, s = hm.s, st = hm.step, base = p.socketDepth, ch = p.plateChamfer;
+    var X = function (i) { return -s / 2 + i * st; };
+    var top = new Float32Array(n * n), bot = new Float32Array(n * n);
+    var mg = p.magnets ? p.magnet / 2 : -1;
+    for (var i = 0; i < n; i++) for (var j = 0; j < n; j++) {
+      var u = X(i), v = X(j), d = s / 2 - Math.max(Math.abs(u), Math.abs(v));
+      top[i * n + j] = Math.min(base + hm.h[i * n + j], base - ch + d);
+      bot[i * n + j] = (Math.max(Math.abs(u), Math.abs(v)) < mg) ? p.plateMagnetDepth : 0;
+    }
+    var flatBottom = !p.magnets;
+    var nt = 2 * (n - 1) * (n - 1) + 8 * (n - 1) + (flatBottom ? 4 * (n - 1) : 2 * (n - 1) * (n - 1));
+    var out = new Float32Array(nt * 9), o = 0;
+    function P(x, y, z) { out[o++] = x; out[o++] = y; out[o++] = z; }
+    function T(a, b, c) { P(a[0], a[1], a[2]); P(b[0], b[1], b[2]); P(c[0], c[1], c[2]); }
+    var tv = function (i, j) { return [X(i), X(j), top[i * n + j]]; };
+    var bv = function (i, j) { return [X(i), X(j), bot[i * n + j]]; };
+    for (i = 0; i < n - 1; i++) for (j = 0; j < n - 1; j++) {
+      var a = tv(i, j), b = tv(i + 1, j), c = tv(i + 1, j + 1), d2 = tv(i, j + 1);
+      T(a, b, c); T(a, c, d2);
+      if (!flatBottom) { var A = bv(i, j), B = bv(i + 1, j), C = bv(i + 1, j + 1), D = bv(i, j + 1); T(A, C, B); T(A, D, C); }
+    }
+    var loop = [];
+    for (i = 0; i < n - 1; i++) loop.push([i, 0]);
+    for (j = 0; j < n - 1; j++) loop.push([n - 1, j]);
+    for (i = n - 1; i > 0; i--) loop.push([i, n - 1]);
+    for (j = n - 1; j > 0; j--) loop.push([0, j]);
+    var nb = loop.length;
+    for (var e = 0; e < nb; e++) {
+      var q0 = loop[e], q1 = loop[(e + 1) % nb];
+      var t0 = tv(q0[0], q0[1]), t1 = tv(q1[0], q1[1]), b0 = bv(q0[0], q0[1]), b1 = bv(q1[0], q1[1]);
+      T(b0, b1, t1); T(b0, t1, t0);
+      if (flatBottom) T([0, 0, 0], b1, b0);
+    }
+    return out.slice(0, o);
+  }
+
+  // ------------------------------------------------------------------ split clamp
+  // Two jaws whose front fingers interleave and together form a T-rail with 45 degree flanks.
+  // The rosette face slides over the rail (slot open at the top, stop at the bottom), which
+  // locks the jaws together. Built in the "post" frame (X across the wood, Z along it), then
+  // rotated for the shelf-edge version.
+  function faceDetailOps(p, Fr, Fs) {
+    var ops = [], S = p.socket, Sd = p.socketDepth, st = p.frameStep, sw = p.frameStepW, go = S / 2 + p.grooveOffset;
+    var gw2 = p.grooveW, gd2 = p.grooveD, h2 = Fs / 2, rw = p.ribWidth / 2;
+    [[-h2 - 1, h2 + 1, -h2 - 1, -h2 + sw], [-h2 - 1, h2 + 1, h2 - sw, h2 + 1], [-h2 - 1, -h2 + sw, -h2 - 1, h2 + 1], [h2 - sw, h2 + 1, -h2 - 1, h2 + 1]]
+      .forEach(function (q) { ops.push({ s: -1, p: fbox(Fr, q[0], q[1], q[2], q[3], -st, 1) }); });
+    [-1, 1].forEach(function (sg) {
+      ops.push({ s: -1, p: fbox(Fr, -go - gw2, go + gw2, sg * go, sg * (go + gw2), -gd2, 1) });
+      ops.push({ s: -1, p: fbox(Fr, sg * go, sg * (go + gw2), -go - gw2, go + gw2, -gd2, 1) });
+    });
+    ops.push({ s: -1, p: fbox(Fr, -S / 2, S / 2, -S / 2, S / 2, -Sd, 1) });
+    ops.push({ s: -1, p: fbox(Fr, -p.notchW / 2, p.notchW / 2, -S / 2 - p.notchD, -S / 2 + 0.01, -Sd, 1) });
+    if (p.magnets) ops.push({ s: -1, p: fbox(Fr, -p.magnet / 2, p.magnet / 2, -p.magnet / 2, p.magnet / 2, -Sd - p.magnetDepth, -Sd + 0.01) });
+    var sr = p.socketRib;
+    [-6, 6].forEach(function (off) {
+      ops.push({ s: 1, p: fbox(Fr, -S / 2, -S / 2 + sr, off - rw, off + rw, -Sd, -0.4) });
+      ops.push({ s: 1, p: fbox(Fr, S / 2 - sr, S / 2, off - rw, off + rw, -Sd, -0.4) });
+      ops.push({ s: 1, p: fbox(Fr, off - rw, off + rw, -S / 2, -S / 2 + sr, -Sd, -0.4) });
+      ops.push({ s: 1, p: fbox(Fr, off - rw, off + rw, S / 2 - sr, S / 2, -Sd, -0.4) });
+    });
+    return ops.map(function (o) { return { s: o.s, p: fboxToWorld(o.p) }; });
+  }
+
+  // rail cross-section as boxes {h: half width, y0, y1}; grow = clearance added on every side
+  function railProfile(p, grow) {
+    var b = p.splitBar, sw = p.railStem, hw = p.railHead, sh = p.railNeck, ht = p.railTop;
+    var ramp = (hw - sw) / 2, n = Math.max(1, Math.round(ramp / 0.2)), out = [];
+    out.push({ h: sw / 2 + grow, y0: -b - sh - grow, y1: -b + grow });
+    for (var k = 0; k < n; k++) {
+      var half = sw / 2 + (k + 1) * ramp / n;
+      out.push({ h: half + grow, y0: -b - sh - (k + 1) * ramp / n - grow, y1: -b - sh - k * ramp / n + grow });
+    }
+    out.push({ h: hw / 2 + grow, y0: -b - sh - ramp - ht - grow, y1: -b - sh - ramp + grow });
+    return out;
+  }
+  function railHeight(p) { return p.railNeck + (p.railHead - p.railStem) / 2 + p.railTop; }
+
+  function splitModel(params) {
+    var p = Object.assign({}, DEFAULTS, params || {});
+    var edge = p.type === "edgeSplit";
+    var P = edge ? p.shelf : p.post, L = p.length, g = p.fitClearance, w = p.wall, r = p.crushRib, rw = p.ribWidth / 2;
+    var hi = P / 2 + g, depth = edge ? p.legDepth : P + 2 * g, b = p.splitBar;
+    var nF = Math.max(2, Math.round(p.fingers)), gz = p.fingerGap, cX = 0.6;
+    var zr0 = 1.25;                                  // rail starts above the face's bottom stop (1.2)
+    var slot = function (i) { return [i === 0 ? 0 : i * L / nF + gz / 2, i === nF - 1 ? L : (i + 1) * L / nF - gz / 2]; };
+
+    function jaw(parity) {      // left jaw; the right one is the mirror of jaw(1)
+      var ops = [];
+      ops.push({ s: 1, p: box(-hi - w, -hi, -b, depth, 0, L) });
+      if (!edge && p.lips) ops.push({ s: 1, p: box(-hi - w, -hi + p.splitLip, depth, depth + p.lipThick, 0, L) });
+      for (var i = parity; i < nF; i += 2) {
+        var z = slot(i);
+        ops.push({ s: 1, p: box(-hi - w, hi - cX, -b, 0, z[0], z[1]) });
+        var zz0 = Math.max(z[0], zr0);
+        if (z[1] - zz0 > 0.5) railProfile(p, 0).forEach(function (q) { ops.push({ s: 1, p: box(-q.h, q.h, q.y0, q.y1, zz0, z[1]) }); });
+        [-P / 4, P / 4].forEach(function (xc) { ops.push({ s: 1, p: box(xc - rw, xc + rw, 0, r, z[0], z[1]) }); });
+      }
+      [depth * 0.3, depth * 0.75].forEach(function (yc) { ops.push({ s: 1, p: box(-hi, -hi + r, yc - rw, yc + rw, 0, L) }); });
+      return ops;
+    }
+
+    // face: back at y = -b - cY, slot = rail grown by the slot clearance, open at the top
+    var cY = 0.2, cs = p.railClearance, rh = railHeight(p);
+    var Fs = Math.max(p.face, p.socket + 2 * (p.grooveOffset + p.grooveW + p.frameStepW) + 1);
+    var Ff = Math.max(Fs, L);                         // face is at least as tall as the jaws
+    var yBack = -b - cY, slotDepth = rh - cY + cs, Tf = slotDepth + p.splitFloor + p.socketDepth + (p.magnets ? p.magnetDepth : 0);
+    var yFront = yBack - Tf;
+    var Fr = { o: [0, yFront, Ff / 2], u: [1, 0, 0], v: [0, 0, 1], n: [0, -1, 0] };
+    var face = [{ s: 1, p: box(-Fs / 2, Fs / 2, yFront, yBack, 0, Ff) }];
+    railProfile(p, cs).forEach(function (q) { face.push({ s: -1, p: box(-q.h, q.h, q.y0, Math.max(q.y1, yBack + 1), 1.2, Ff + 1) }); });
+    var yRibWall = -b - rh - cs;                      // slot front wall; a rib presses the rail back
+    face.push({ s: 1, p: box(-1.2, 1.2, yRibWall, yRibWall + p.railRib, 1.2, Ff - 3) });
+    face = face.concat(faceDetailOps(p, Fr, Fs));
+    return { p: p, edge: edge, jawL: jaw(0), jawR: jaw(1), face: face, frame: Fr,
+      slot: { yBack: yBack, depth: slotDepth, cs: cs, hw: p.railHead / 2, ribWall: yRibWall }, wood: [box(-P / 2, P / 2, g, edge ? 70 : g + P, edge ? -40 : -30, L + (edge ? 40 : 30))], L: L, Ff: Ff };
+  }
+
+  function xform(tris, f) {
+    var o = new Float32Array(tris.length);
+    for (var t = 0; t < tris.length; t += 3) { var q = f(tris[t], tris[t + 1], tris[t + 2]); o[t] = q[0]; o[t + 1] = q[1]; o[t + 2] = q[2]; }
+    return o;
+  }
+
+  // explode: 0 = assembled, 1 = pulled apart (view only)
+  function buildSplit(params, explode) {
+    var M = splitModel(params), e = explode || 0, p = M.p;
+    var jl = meshBoxes(M.jawL), jr = mirrorX(meshBoxes(M.jawR)), fc = meshBoxes(M.face);
+    var dx = e * 16, dz = e * (M.Ff + 10), dy = -e * 4;
+    jl = xform(jl, function (x, y, z) { return [x - dx, y, z]; });
+    jr = xform(jr, function (x, y, z) { return [x + dx, y, z]; });
+    fc = xform(fc, function (x, y, z) { return [x, y + dy, z + dz]; });
+    var F = { o: [M.frame.o[0], M.frame.o[1] + dy, M.frame.o[2] + dz], u: M.frame.u, v: M.frame.v, n: M.frame.n };
+    var wood = M.wood;
+    if (M.edge) {   // post frame -> shelf frame: (x, y, z) -> (z, y, -x)
+      var R = function (x, y, z) { return [z, y, -x]; }, Rv = function (v) { return R(v[0], v[1], v[2]); };
+      jl = xform(jl, R); jr = xform(jr, R); fc = xform(fc, R);
+      F = { o: Rv(F.o), u: Rv(F.u), v: Rv(F.v), n: Rv(F.n) };
+      wood = wood.map(function (bx) { return box(bx.z0, bx.z1, bx.y0, bx.y1, -bx.x1, -bx.x0); });
+    }
+    return { parts: [{ name: M.edge ? "jaw_top" : "jaw_left", tris: jl }, { name: M.edge ? "jaw_bottom" : "jaw_right", tris: jr }, { name: "face", tris: fc }],
+      frame: F, wood: wood, params: p, edge: M.edge };
+  }
+
+  function bedOrient(t) {
+    var lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9], i, a;
+    for (i = 0; i < t.length; i += 3) for (a = 0; a < 3; a++) { lo[a] = Math.min(lo[a], t[i + a]); hi[a] = Math.max(hi[a], t[i + a]); }
+    var cx = (lo[0] + hi[0]) / 2, cy = (lo[1] + hi[1]) / 2;
+    for (i = 0; i < t.length; i += 3) { t[i] -= cx; t[i + 1] -= cy; t[i + 2] -= lo[2]; }
+    return t;
+  }
+
+  // print-ready parts: jaws lie on the outside of their leg (fingers up), face stands on its bottom end
+  function splitPrintParts(params, fitTest) {
+    var q = Object.assign({}, params || {});
+    if (fitTest) { q.length = 10; q.fingers = 2; }
+    var M = splitModel(q), nm = M.edge ? ["jaw_top", "jaw_bottom"] : ["jaw_left", "jaw_right"];
+    var jl = xform(meshBoxes(M.jawL), function (x, y, z) { return [y, z, x]; });
+    var jr = xform(mirrorX(meshBoxes(M.jawR)), function (x, y, z) { return [y, -z, -x]; });
+    var face;
+    if (fitTest) {   // just the slot part of the face, 10 mm tall
+      var K = M.slot, ops = [{ s: 1, p: box(-K.hw - 3, K.hw + 3, K.yBack - K.depth - 1.6, K.yBack, 0, 10) }];
+      railProfile(M.p, K.cs).forEach(function (r2) { ops.push({ s: -1, p: box(-r2.h, r2.h, r2.y0, Math.max(r2.y1, K.yBack + 1), 1.2, 11) }); });
+      ops.push({ s: 1, p: box(-1.2, 1.2, K.ribWall, K.ribWall + M.p.railRib, 1.2, 7) });
+      face = meshBoxes(ops);
+    } else face = meshBoxes(M.face);
+    return [{ name: nm[0], tris: bedOrient(jl) }, { name: nm[1], tris: bedOrient(jr) }, { name: fitTest ? "slot_block" : "face", tris: bedOrient(face) }];
+  }
+
+  // ------------------------------------------------------------------ STL + zip
+  function toSTL(tris, name) {
+    var nt = tris.length / 9, buf = new ArrayBuffer(84 + nt * 50), dv = new DataView(buf);
+    var hdr = (name || "rosette").slice(0, 79);
+    for (var c = 0; c < hdr.length; c++) dv.setUint8(c, hdr.charCodeAt(c) & 127);
+    dv.setUint32(80, nt, true);
+    var off = 84;
+    for (var t = 0; t < tris.length; t += 9) {
+      var ax = tris[t], ay = tris[t + 1], az = tris[t + 2], bx = tris[t + 3], by = tris[t + 4], bz = tris[t + 5], cx = tris[t + 6], cy = tris[t + 7], cz = tris[t + 8];
+      var ux = bx - ax, uy = by - ay, uz = bz - az, vx = cx - ax, vy = cy - ay, vz = cz - az;
+      var nx = uy * vz - uz * vy, ny = uz * vx - ux * vz, nz = ux * vy - uy * vx, l = Math.hypot(nx, ny, nz) || 1;
+      dv.setFloat32(off, nx / l, true); dv.setFloat32(off + 4, ny / l, true); dv.setFloat32(off + 8, nz / l, true); off += 12;
+      for (var q = 0; q < 9; q++) { dv.setFloat32(off, tris[t + q], true); off += 4; }
+      off += 2;
+    }
+    return new Uint8Array(buf);
+  }
+
+  var CRC = (function () { var t = new Uint32Array(256); for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  function crc32(d) { var c = 0xFFFFFFFF; for (var i = 0; i < d.length; i++) c = CRC[(c ^ d[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+
+  // files: [{name, data: Uint8Array}] -> Promise<Uint8Array> (deflate when the browser can)
+  function makeZip(files) {
+    var canDeflate = typeof CompressionStream !== "undefined" && typeof Response !== "undefined";
+    var jobs = files.map(function (f) {
+      var crc = crc32(f.data);
+      if (!canDeflate) return Promise.resolve({ f: f, crc: crc, data: f.data, method: 0 });
+      var cs = new Response(new Blob([f.data]).stream().pipeThrough(new CompressionStream("deflate-raw")));
+      return cs.arrayBuffer().then(function (ab) {
+        var d = new Uint8Array(ab);
+        return d.length < f.data.length ? { f: f, crc: crc, data: d, method: 8 } : { f: f, crc: crc, data: f.data, method: 0 };
+      }).catch(function () { return { f: f, crc: crc, data: f.data, method: 0 }; });
+    });
+    return Promise.all(jobs).then(function (items) {
+      var parts = [], central = [], offset = 0, enc = function (s) { var a = new Uint8Array(s.length); for (var i = 0; i < s.length; i++) a[i] = s.charCodeAt(i) & 127; return a; };
+      items.forEach(function (it) {
+        var name = enc(it.f.name), h = new DataView(new ArrayBuffer(30));
+        h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint16(6, 0, true); h.setUint16(8, it.method, true);
+        h.setUint16(10, 0, true); h.setUint16(12, 0x21, true); h.setUint32(14, it.crc, true);
+        h.setUint32(18, it.data.length, true); h.setUint32(22, it.f.data.length, true); h.setUint16(26, name.length, true); h.setUint16(28, 0, true);
+        parts.push(new Uint8Array(h.buffer), name, it.data);
+        var c = new DataView(new ArrayBuffer(46));
+        c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint16(8, 0, true); c.setUint16(10, it.method, true);
+        c.setUint16(12, 0, true); c.setUint16(14, 0x21, true); c.setUint32(16, it.crc, true); c.setUint32(20, it.data.length, true); c.setUint32(24, it.f.data.length, true);
+        c.setUint16(28, name.length, true); c.setUint32(42, offset, true);
+        central.push(new Uint8Array(c.buffer), name);
+        offset += 30 + name.length + it.data.length;
+      });
+      var csize = central.reduce(function (a, b) { return a + b.length; }, 0);
+      var end = new DataView(new ArrayBuffer(22));
+      end.setUint32(0, 0x06054b50, true); end.setUint16(8, items.length, true); end.setUint16(10, items.length, true);
+      end.setUint32(12, csize, true); end.setUint32(16, offset, true);
+      var all = parts.concat(central, [new Uint8Array(end.buffer)]);
+      var total = all.reduce(function (a, b) { return a + b.length; }, 0), out = new Uint8Array(total), o = 0;
+      all.forEach(function (b) { out.set(b, o); o += b.length; });
+      return out;
+    });
+  }
+
+  function RC_BoxHelper(b) { return meshBoxes([{ s: 1, p: b }]); }
+
+  // place a plate mesh into the holder's socket
+  function placePlate(tris, F, p) {
+    var o = new Float32Array(tris.length), Sd = p.socketDepth;
+    for (var t = 0; t < tris.length; t += 3) {
+      var a = tris[t], b = tris[t + 1], c = tris[t + 2] - Sd;
+      o[t] = F.o[0] + a * F.u[0] + b * F.v[0] + c * F.n[0];
+      o[t + 1] = F.o[1] + a * F.u[1] + b * F.v[1] + c * F.n[1];
+      o[t + 2] = F.o[2] + a * F.u[2] + b * F.v[2] + c * F.n[2];
+    }
+    return o;
+  }
+
+  // ------------------------------------------------------------------ presets
+  var uid = 0;
+  function L(type, o) { var base = { id: "L" + (++uid) + "_" + Math.random().toString(36).slice(2, 6), type: type, enabled: true, mode: "raise", base: 0, height: 1, rotation: 0 }; return Object.assign(base, o); }
+  var LAYER_DEFAULTS = {
+    frame: { inset: 1.0, width: 0.75, height: 0.9, profile: "round" },
+    ring: { radius: 9.6, width: 0.8, height: 1.2, profile: "round" },
+    disc: { radius: 3, height: 1.4, base: 0.6, profile: "dome" },
+    square: { size: 14, height: 0.6, profile: "flat" },
+    petals: { count: 8, distance: 5.6, length: 3.9, width: 2.0, taper: 0.35, vein: true, height: 1.75 },
+    rays: { count: 16, inner: 3, outer: 10, sharpness: 3, fade: "out", height: 1.4, base: 0.2 },
+    dots: { count: 8, radius: 7.5, size: 0.6, height: 0.8, center: false },
+    star: { points: 5, outer: 9, inner: 4, height: 1.2, profile: "pyramid", rotation: 90 },
+    text: { text: "R", font: "Georgia", weight: "bold", size: 12, x: 0, y: 0, height: 1.2 },
+    image: { height: 2.0, invert: false, gamma: 1, scale: 1, base: 0 }
+  };
+  function newLayer(type, o) { return L(type, Object.assign({}, LAYER_DEFAULTS[type], o || {})); }
+
+  function presets() {
+    return {
+      classic: { name: "Classic bullseye", background: 0.25, smooth: 0.12, layers: [
+        newLayer("frame", {}),
+        newLayer("disc", { radius: 10.6, profile: "flat", mode: "set", base: 0.15, height: 0 }),
+        newLayer("ring", { radius: 9.6, width: 0.9, height: 1.3 }),
+        newLayer("ring", { radius: 7.45, width: 1.25, profile: "cove", mode: "set", base: 0.3, height: 0.6 }),
+        newLayer("ring", { radius: 5.4, width: 0.8, height: 1.6 }),
+        newLayer("ring", { radius: 3.8, width: 0.45, height: 0.6 }),
+        newLayer("disc", { radius: 3.0, profile: "dome", base: 0.9, height: 1.3 })
+      ] },
+      flower: { name: "Carved flower", background: 0.2, smooth: 0.12, layers: [
+        newLayer("frame", {}),
+        newLayer("ring", { radius: 10.3, width: 0.55, height: 0.9 }),
+        newLayer("petals", { count: 8, distance: 6.4, length: 2.6, width: 1.3, height: 1.0, vein: false, rotation: 22.5 }),
+        newLayer("petals", { count: 8, distance: 5.6, length: 3.9, width: 2.0, height: 1.75 }),
+        newLayer("petals", { count: 4, distance: 13.0, length: 1.5, width: 0.85, height: 0.9, vein: false, rotation: 45 }),
+        newLayer("disc", { radius: 2.3, profile: "dome", base: 1.4, height: 0.8 }),
+        newLayer("dots", { count: 6, radius: 1.25, size: 0.35, height: 0.35, mode: "carve" })
+      ] },
+      sunburst: { name: "Sunburst", background: 0.2, smooth: 0.12, layers: [
+        newLayer("frame", {}),
+        newLayer("rays", { count: 16, inner: 0, outer: 10, sharpness: 3, fade: "out", base: 0.2, height: 1.5 }),
+        newLayer("ring", { radius: 10.4, width: 0.55, height: 1.0 }),
+        newLayer("ring", { radius: 3.3, width: 0.5, height: 1.6 }),
+        newLayer("disc", { radius: 2.2, profile: "dome", base: 1.0, height: 1.1 })
+      ] },
+      star: { name: "Compass star", background: 0.2, smooth: 0.1, layers: [
+        newLayer("frame", { profile: "flat", height: 0.7, width: 0.6 }),
+        newLayer("ring", { radius: 10.2, width: 0.5, height: 0.8 }),
+        newLayer("star", { points: 8, outer: 9.5, inner: 3.2, height: 1.9, rotation: 22.5 }),
+        newLayer("star", { points: 4, outer: 9.8, inner: 2.6, height: 2.1, rotation: 0 }),
+        newLayer("dots", { count: 8, radius: 10.2, size: 0.45, height: 0.5, mode: "raise", base: 0.8, rotation: 22.5 })
+      ] },
+      monogram: { name: "Monogram", background: 0.2, smooth: 0.08, layers: [
+        newLayer("frame", {}),
+        newLayer("ring", { radius: 9.8, width: 0.45, height: 0.9 }),
+        newLayer("dots", { count: 24, radius: 8.9, size: 0.3, height: 0.5 }),
+        newLayer("text", { text: "R", size: 11, height: 1.5 })
+      ] },
+      blank: { name: "Blank", background: 0, smooth: 0.12, layers: [newLayer("frame", {})] }
+    };
+  }
+
+  return {
+    DEFAULTS: DEFAULTS, LAYER_DEFAULTS: LAYER_DEFAULTS, presets: presets, newLayer: newLayer,
+    plateSize: plateSize, faceThick: faceThick, plateGrid: plateGrid,
+    buildHolder: buildHolder, printOrient: printOrient, holderModel: holderModel,
+    buildSplit: buildSplit, splitPrintParts: splitPrintParts, _splitModel: splitModel, isSplit: function (t) { return t === "postSplit" || t === "edgeSplit"; },
+    plateHeights: plateHeights, plateMesh: plateMesh, placePlate: placePlate,
+    toSTL: toSTL, makeZip: makeZip, boxTris: RC_BoxHelper, meshBoxes: meshBoxes
+  };
+})();
+
+
+// fit-test slice: just the wood-gripping body, 6 mm long, no face
+RC.buildFitTest = function (params) {
+  var p = Object.assign({}, RC.DEFAULTS, params || {}, { yaw: 0, tilt: 0, length: 6 });
+  if (p.type === "lLeft" || p.type === "lRight") p.type = "edge";
+  var M = RC.holderModel(p);
+  var ops = M.ops.filter(function (o) { return o.p.k === 0; });
+  var tris = RC.meshBoxes(ops);
+  return RC.printOrient(tris, p, false);
+};
+
+</script>
+<script>
+(function () {
+"use strict";
+// Set REPO_URL to your GitHub repository to show a "source" link on the About page.
+var APP_VERSION = "1.2.0", REPO_URL = "https://github.com/RayDevXyz/ROSETTE-STUDIO";
+// ======================================================================= utils
+var $ = function (s, r) { return (r || document).querySelector(s); };
+function el(tag, attrs, kids) {
+  var e = document.createElement(tag);
+  if (attrs) Object.keys(attrs).forEach(function (k) {
+    if (k === "class") e.className = attrs[k];
+    else if (k === "style") e.style.cssText = attrs[k];
+    else if (k.slice(0, 2) === "on") e.addEventListener(k.slice(2), attrs[k]);
+    else if (k === "html") e.innerHTML = attrs[k];
+    else e.setAttribute(k, attrs[k]);
+  });
+  (kids || []).forEach(function (c) { if (c != null) e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+  return e;
+}
+function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+function deep(o) { return JSON.parse(JSON.stringify(o)); }
+var msgTimer;
+function say(t, err) {
+  var m = $("#msg"); m.textContent = t; m.className = "msg" + (err ? " err" : "");
+  clearTimeout(msgTimer); msgTimer = setTimeout(function () { m.textContent = ""; }, 6000);
+}
+function busy(on) { $("#dot").className = "dot" + (on ? " busy" : ""); }
+var ICON = {
+  eye: '<svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  eyeoff: '<svg viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 5.1A10.4 10.4 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.6 6.6C3.9 8.4 2 12 2 12s3.5 7 10 7c1.6 0 3-.4 4.3-1"/></svg>',
+  up: '<svg viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg>',
+  down: '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>',
+  dup: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11"/></svg>',
+  del: '<svg viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg>'
+};
+
+// ======================================================================= state
+var STORE = "rosette-studio-v1";
+var HOLDER_KEYS = ["type", "post", "shelf", "panel", "length", "legDepth", "lips", "outerLeg", "arm", "base", "fitClearance", "crushRib", "ribWidth", "wall",
+  "face", "faceFloor", "socket", "socketDepth", "socketClearance", "socketRib", "yaw", "tilt", "magnets",
+  "fingers", "fingerGap", "railClearance", "railRib"];
+function defaultHolder() { var h = {}; HOLDER_KEYS.forEach(function (k) { h[k] = RC.DEFAULTS[k]; }); return h; }
+function defaultDesign() { var d = RC.presets().classic; d.relief = 2.2; return d; }
+var S = { tab: "plate", design: defaultDesign(), holder: defaultHolder(), sel: null, wood: true, explode: 0 };
+try {
+  var saved = JSON.parse(localStorage.getItem(STORE) || "null");
+  if (saved && saved.design && saved.holder) { S.design = saved.design; S.holder = Object.assign(defaultHolder(), saved.holder); }
+} catch (e) { /* storage unavailable */ }
+if (/^#(plate|holder)$/.test(location.hash)) S.tab = location.hash.slice(1);
+var startAbout = location.hash === "#about";
+
+function snapshot() { return JSON.stringify({ design: S.design, holder: S.holder }); }
+var undoStack = [snapshot()], redoStack = [];
+function commit() {
+  var s = snapshot();
+  if (s === undoStack[undoStack.length - 1]) return;
+  undoStack.push(s); if (undoStack.length > 100) undoStack.shift(); redoStack = [];
+  persist(); updUndo();
+}
+function restore(s) { var o = JSON.parse(s); S.design = o.design; S.holder = o.holder; renderDock(); schedule(true); persist(); updUndo(); }
+function undo() { if (undoStack.length < 2) return; redoStack.push(undoStack.pop()); restore(undoStack[undoStack.length - 1]); }
+function redo() { if (!redoStack.length) return; var s = redoStack.pop(); undoStack.push(s); restore(s); }
+function updUndo() { $("#undo").disabled = undoStack.length < 2; $("#redo").disabled = !redoStack.length; }
+var persistT;
+function persist() { clearTimeout(persistT); persistT = setTimeout(function () { try { localStorage.setItem(STORE, snapshot()); } catch (e) { } }, 300); }
+
+function P() { // effective holder params
+  var p = Object.assign({}, RC.DEFAULTS, S.holder);
+  p.relief = S.design.relief == null ? 2.2 : S.design.relief;
+  p.face = Math.max(p.face, p.socket + 2 * (p.grooveOffset + p.grooveW + p.frameStepW) + 1);
+  return p;
+}
+
+// ======================================================================= text / image masks
+var maskCache = new Map(), imgCache = new Map(), scratch = document.createElement("canvas");
+function maskKey(L, n, step) {
+  var o = {};
+  ["type", "text", "font", "weight", "size", "x", "y", "rotation", "src", "scale", "invert", "gamma"].forEach(function (k) { o[k] = L[k]; });
+  return n + "|" + step.toFixed(5) + "|" + JSON.stringify(o);
+}
+function buildExt(design, p, res) {
+  var G = RC.plateGrid(p, res), ext = {};
+  (design.layers || []).forEach(function (L) {
+    if (L.enabled === false || (L.type !== "text" && L.type !== "image")) return;
+    var key = maskKey(L, G.n, G.step);
+    if (maskCache.has(key)) { ext[L.id] = maskCache.get(key); return; }
+    var m = L.type === "text" ? textMask(L, G) : imageMask(L, G);
+    if (m) { maskCache.set(key, m); if (maskCache.size > 40) maskCache.delete(maskCache.keys().next().value); ext[L.id] = m; }
+  });
+  return ext;
+}
+function readMask(ctx, n, lum) {
+  var d = ctx.getImageData(0, 0, n, n).data, m = new Float32Array(n * n);
+  for (var row = 0; row < n; row++) for (var col = 0; col < n; col++) {
+    var q = (row * n + col) * 4;
+    m[col * n + (n - 1 - row)] = lum ? (0.299 * d[q] + 0.587 * d[q + 1] + 0.114 * d[q + 2]) / 255 : d[q + 3] / 255;
+  }
+  return m;
+}
+function textMask(L, G) {
+  var n = G.n, px = 1 / G.step;
+  scratch.width = n; scratch.height = n;
+  var ctx = scratch.getContext("2d", { willReadFrequently: true });
+  ctx.clearRect(0, 0, n, n);
+  ctx.save();
+  ctx.translate(n / 2 + (L.x || 0) * px, n / 2 - (L.y || 0) * px);
+  ctx.rotate(-(L.rotation || 0) * Math.PI / 180);
+  ctx.font = (L.weight || "bold") + " " + (L.size * px).toFixed(2) + "px " + JSON.stringify(L.font || "Georgia") + ", serif";
+  ctx.textAlign = "center"; ctx.textBaseline = "alphabetic"; ctx.fillStyle = "#fff";
+  var t = String(L.text || ""), mt = ctx.measureText(t);
+  var asc = mt.actualBoundingBoxAscent || L.size * px * 0.7, des = mt.actualBoundingBoxDescent || 0;
+  ctx.fillText(t, 0, (asc - des) / 2);
+  ctx.restore();
+  return readMask(ctx, n, false);
+}
+function imageMask(L, G) {
+  if (!L.src) return null;
+  var img = imgCache.get(L.src);
+  if (!img) {
+    img = new Image();
+    img.onload = function () { schedule(true); };
+    img.src = L.src; imgCache.set(L.src, img);
+    return null;
+  }
+  if (!img.complete || !img.naturalWidth) return null;
+  var n = G.n;
+  scratch.width = n; scratch.height = n;
+  var ctx = scratch.getContext("2d", { willReadFrequently: true });
+  ctx.fillStyle = "#000"; ctx.fillRect(0, 0, n, n);
+  var s = Math.max(n / img.naturalWidth, n / img.naturalHeight) * (L.scale || 1);
+  var w = img.naturalWidth * s, h = img.naturalHeight * s;
+  ctx.drawImage(img, (n - w) / 2, (n - h) / 2, w, h);
+  var m = readMask(ctx, n, true), g = L.gamma || 1;
+  for (var i = 0; i < m.length; i++) { var v = L.invert ? 1 - m[i] : m[i]; m[i] = Math.pow(Math.max(0, v), g); }
+  return m;
+}
+
+// ======================================================================= compute
+var PREVIEW_RES = 0.15, EXPORT_RES = 0.1;
+var cur = { hm: null, plate: null, holder: null };
+var schedT, needFit = true;
+function schedule(now) {
+  clearTimeout(schedT);
+  if (now) compute(); else schedT = setTimeout(compute, 40);
+}
+function compute() {
+  busy(true);
+  try {
+    var p = P();
+    var ext = buildExt(S.design, p, PREVIEW_RES);
+    cur.hm = RC.plateHeights(S.design, p, PREVIEW_RES, ext);
+    cur.plate = RC.plateMesh(cur.hm, p);
+    drawMap(cur.hm);
+    if (S.tab === "plate") {
+      V.setFaceN(null);
+      V.set("plate", cur.plate, COL.plate, true);
+      V.clear(["holder", "seated", "wood0", "wood1", "jawA", "jawB"]);
+      $("#stat1").innerHTML = "plate <b>" + RC.plateSize(p).toFixed(1) + " × " + RC.plateSize(p).toFixed(1) + "</b> mm";
+      $("#stat2").innerHTML = "base <b>" + p.socketDepth.toFixed(1) + "</b> + relief ≤ <b>" + p.relief.toFixed(1) + "</b> mm";
+    } else {
+      var H, split = RC.isSplit(p.type);
+      if (split) {
+        var SP = RC.buildSplit(p, S.explode);
+        H = { tris: SP.parts[2].tris, frame: SP.frame, wood: SP.wood };
+        V.set("jawA", SP.parts[0].tris, COL.jawA); V.set("jawB", SP.parts[1].tris, COL.jawB);
+      } else {
+        H = RC.buildHolder(p);
+        V.clear(["jawA", "jawB"]);
+      }
+      cur.holder = H; V.setFaceN(H.frame.n);
+      V.clear(["plate"]);
+      V.set("holder", H.tris, COL.holder);
+      V.set("seated", RC.placePlate(cur.plate, H.frame, p), COL.plate, true);
+      for (var w = 0; w < 2; w++) {
+        if (H.wood[w] && S.wood) V.set("wood" + w, RC.boxTris(H.wood[w]), COL.wood);
+        else V.clear(["wood" + w]);
+      }
+      var bb = bounds(split ? concatF([H.tris, SP.parts[0].tris, SP.parts[1].tris]) : H.tris);
+      $("#stat1").innerHTML = "holder <b>" + (bb[1][0] - bb[0][0]).toFixed(1) + " × " + (bb[1][1] - bb[0][1]).toFixed(1) + " × " + (bb[1][2] - bb[0][2]).toFixed(1) + "</b> mm";
+      $("#stat2").innerHTML = "grip wood <b>" + (p.crushRib - p.fitClearance).toFixed(2) + "</b> · plate <b>" + (p.socketRib - p.socketClearance).toFixed(2) + "</b> mm/side";
+    }
+    if (needFit) { V.fit(S.tab === "plate" ? "plateIso" : "iso"); needFit = false; }
+    V.draw();
+  } catch (e) {
+    console.error(e); say("Error: " + e.message, true);
+  }
+  busy(false);
+}
+function concatF(list) { var n = 0; list.forEach(function (a) { n += a.length; }); var o = new Float32Array(n), k = 0; list.forEach(function (a) { o.set(a, k); k += a.length; }); return o; }
+function bounds(t) {
+  var lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9];
+  for (var i = 0; i < t.length; i += 3) for (var a = 0; a < 3; a++) { var v = t[i + a]; if (v < lo[a]) lo[a] = v; if (v > hi[a]) hi[a] = v; }
+  return [lo, hi];
+}
+
+// ======================================================================= height map
+function drawMap(hm) {
+  var cv = $("#map"), ctx = cv.getContext("2d"), n = hm.n, H = hm.h, rel = P().relief;
+  var off = document.createElement("canvas"); off.width = n; off.height = n;
+  var octx = off.getContext("2d"), img = octx.createImageData(n, n), d = img.data;
+  for (var i = 0; i < n; i++) for (var j = 0; j < n; j++) {
+    var h = H[i * n + j];
+    var dx = (H[Math.min(n - 1, i + 1) * n + j] - H[Math.max(0, i - 1) * n + j]) / (2 * hm.step);
+    var dy = (H[i * n + Math.min(n - 1, j + 1)] - H[i * n + Math.max(0, j - 1)]) / (2 * hm.step);
+    var nx = -dx, ny = -dy, nz = 1, l = Math.hypot(nx, ny, nz);
+    var sh = Math.max(0, (nx * -0.5 + ny * 0.6 + nz * 0.62) / l);
+    var t = h / rel;
+    var r = 62 + 180 * t, g = 38 + 184 * t, b = 20 + 152 * t;
+    var k = 0.35 + 0.8 * sh;
+    var q = ((n - 1 - j) * n + i) * 4;
+    d[q] = clamp(r * k, 0, 255); d[q + 1] = clamp(g * k, 0, 255); d[q + 2] = clamp(b * k, 0, 255); d[q + 3] = 255;
+  }
+  octx.putImageData(img, 0, 0);
+  ctx.imageSmoothingEnabled = true;
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  ctx.drawImage(off, 0, 0, cv.width, cv.height);
+  var mx = 0; for (var z = 0; z < H.length; z++) if (H[z] > mx) mx = H[z];
+  $("#miniInfo").textContent = "peak " + mx.toFixed(2) + " mm";
+}
+
+// ======================================================================= WebGL viewer
+var COL = { plate: [0.88, 0.73, 0.50], holder: [0.83, 0.78, 0.68], wood: [0.31, 0.19, 0.10], jawA: [0.52, 0.60, 0.64], jawB: [0.68, 0.33, 0.27] };
+var V = (function () {
+  var cv = $("#view"), gl = cv.getContext("webgl", { antialias: true, alpha: true, premultipliedAlpha: false });
+  var meshes = {}, order = ["wood0", "wood1", "jawA", "jawB", "holder", "seated", "plate"];
+  var cam = { t: [0, 0, 0], d: 80, az: -2.1, el: 0.45, fov: 32 * Math.PI / 180 };
+  if (!gl) { say("WebGL is not available in this browser, so the 3D view is off. Export still works.", true); }
+  var prog, aP, aN, uMVP, uNM, uC;
+  function sh(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; }
+  if (gl) {
+    prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER,
+      "attribute vec3 aP;attribute vec3 aN;uniform mat4 uMVP;uniform mat3 uNM;varying vec3 vN;" +
+      "void main(){vN=uNM*aN;gl_Position=uMVP*vec4(aP,1.0);}"));
+    gl.attachShader(prog, sh(gl.FRAGMENT_SHADER,
+      "precision mediump float;varying vec3 vN;uniform vec3 uC;" +
+      "void main(){vec3 n=normalize(vN);if(!gl_FrontFacing)n=-n;" +
+      "vec3 L1=normalize(vec3(-0.45,0.62,0.65));vec3 L2=normalize(vec3(0.75,-0.2,0.45));" +
+      "float d1=max(dot(n,L1),0.0);float d2=max(dot(n,L2),0.0);" +
+      "float rim=pow(1.0-max(n.z,0.0),3.0);" +
+      "float sp=pow(max(dot(n,normalize(L1+vec3(0.0,0.0,1.0))),0.0),36.0);" +
+      "vec3 c=uC*(vec3(0.19,0.17,0.16)+0.74*d1*vec3(1.0,0.90,0.74)+0.22*d2*vec3(0.70,0.78,0.95))+vec3(0.30,0.16,0.05)*rim*0.45+vec3(0.20,0.15,0.08)*sp;" +
+      "gl_FragColor=vec4(c,1.0);}"));
+    gl.linkProgram(prog);
+    aP = gl.getAttribLocation(prog, "aP"); aN = gl.getAttribLocation(prog, "aN");
+    uMVP = gl.getUniformLocation(prog, "uMVP"); uNM = gl.getUniformLocation(prog, "uNM"); uC = gl.getUniformLocation(prog, "uC");
+  }
+  function set(key, tris, color, smooth) {
+    if (!gl) { meshes[key] = { tris: tris, on: true }; return; }
+    var m = meshes[key] || { p: gl.createBuffer(), n: gl.createBuffer() };
+    var nrm = new Float32Array(tris.length);
+    for (var t = 0; t < tris.length; t += 9) {
+      var ux = tris[t + 3] - tris[t], uy = tris[t + 4] - tris[t + 1], uz = tris[t + 5] - tris[t + 2];
+      var vx = tris[t + 6] - tris[t], vy = tris[t + 7] - tris[t + 1], vz = tris[t + 8] - tris[t + 2];
+      var nx = uy * vz - uz * vy, ny = uz * vx - ux * vz, nz = ux * vy - uy * vx, l = Math.hypot(nx, ny, nz) || 1;
+      for (var q = 0; q < 9; q += 3) { nrm[t + q] = nx / l; nrm[t + q + 1] = ny / l; nrm[t + q + 2] = nz / l; }
+    }
+    if (smooth) { // average normals of coincident vertices, but keep creases sharper than ~50 degrees
+      var acc = new Map(), keyOf = function (i) { return Math.round(tris[i] * 2000) + "," + Math.round(tris[i + 1] * 2000) + "," + Math.round(tris[i + 2] * 2000); };
+      var keys = new Array(tris.length / 3);
+      for (var i = 0; i < tris.length; i += 3) {
+        var k = keys[i / 3] = keyOf(i), a = acc.get(k);
+        if (!a) acc.set(k, a = [0, 0, 0]);
+        a[0] += nrm[i]; a[1] += nrm[i + 1]; a[2] += nrm[i + 2];
+      }
+      for (i = 0; i < tris.length; i += 3) {
+        var s = acc.get(keys[i / 3]), sl = Math.hypot(s[0], s[1], s[2]) || 1;
+        var sx = s[0] / sl, sy = s[1] / sl, sz = s[2] / sl;
+        if (sx * nrm[i] + sy * nrm[i + 1] + sz * nrm[i + 2] > 0.64) { nrm[i] = sx; nrm[i + 1] = sy; nrm[i + 2] = sz; }
+      }
+    }
+    gl.bindBuffer(gl.ARRAY_BUFFER, m.p); gl.bufferData(gl.ARRAY_BUFFER, tris, gl.DYNAMIC_DRAW);
+    gl.bindBuffer(gl.ARRAY_BUFFER, m.n); gl.bufferData(gl.ARRAY_BUFFER, nrm, gl.DYNAMIC_DRAW);
+    m.count = tris.length / 3; m.color = color; m.tris = tris; m.on = true;
+    meshes[key] = m;
+  }
+  function clear(keys) { keys.forEach(function (k) { if (meshes[k]) meshes[k].on = false; }); }
+  // --- matrices (column-major)
+  function persp(f, a, n, fa) { var t = 1 / Math.tan(f / 2); return [t / a, 0, 0, 0, 0, t, 0, 0, 0, 0, (fa + n) / (n - fa), -1, 0, 0, 2 * fa * n / (n - fa), 0]; }
+  function look(e, c, u) {
+    var z = norm3([e[0] - c[0], e[1] - c[1], e[2] - c[2]]), x = norm3(cr3(u, z)), y = cr3(z, x);
+    return [x[0], y[0], z[0], 0, x[1], y[1], z[1], 0, x[2], y[2], z[2], 0, -dt3(x, e), -dt3(y, e), -dt3(z, e), 1];
+  }
+  function mul4(a, b) { var o = new Array(16); for (var i = 0; i < 4; i++) for (var j = 0; j < 4; j++) { var s = 0; for (var k = 0; k < 4; k++) s += a[k * 4 + j] * b[i * 4 + k]; o[i * 4 + j] = s; } return o; }
+  function norm3(a) { var l = Math.hypot(a[0], a[1], a[2]) || 1; return [a[0] / l, a[1] / l, a[2] / l]; }
+  function cr3(a, b) { return [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]; }
+  function dt3(a, b) { return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]; }
+  function eye() { var c = Math.cos(cam.el); return [cam.t[0] + cam.d * c * Math.cos(cam.az), cam.t[1] + cam.d * c * Math.sin(cam.az), cam.t[2] + cam.d * Math.sin(cam.el)]; }
+  var raf = 0;
+  function draw() { if (!raf) raf = requestAnimationFrame(render); }
+  function render() {
+    raf = 0; if (!gl) return;
+    var dpr = Math.min(2, window.devicePixelRatio || 1), w = Math.round(cv.clientWidth * dpr), h = Math.round(cv.clientHeight * dpr);
+    if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+    gl.viewport(0, 0, w, h); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.enable(gl.DEPTH_TEST); gl.disable(gl.CULL_FACE);
+    var e = eye(), up = Math.abs(Math.cos(cam.el)) < 1e-3 ? [0, 1, 0] : [0, 0, 1];
+    var Vm = look(e, cam.t, up), Pm = persp(cam.fov, w / Math.max(1, h), cam.d * 0.02, cam.d * 30);
+    var MVP = mul4(Pm, Vm), NM = [Vm[0], Vm[1], Vm[2], Vm[4], Vm[5], Vm[6], Vm[8], Vm[9], Vm[10]];
+    gl.useProgram(prog);
+    gl.uniformMatrix4fv(uMVP, false, new Float32Array(MVP)); gl.uniformMatrix3fv(uNM, false, new Float32Array(NM));
+    order.forEach(function (k) {
+      var m = meshes[k]; if (!m || !m.on || !m.count) return;
+      gl.uniform3fv(uC, m.color);
+      gl.bindBuffer(gl.ARRAY_BUFFER, m.p); gl.enableVertexAttribArray(aP); gl.vertexAttribPointer(aP, 3, gl.FLOAT, false, 0, 0);
+      gl.bindBuffer(gl.ARRAY_BUFFER, m.n); gl.enableVertexAttribArray(aN); gl.vertexAttribPointer(aN, 3, gl.FLOAT, false, 0, 0);
+      gl.drawArrays(gl.TRIANGLES, 0, m.count);
+    });
+  }
+  function fit(view) {
+    var lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9], any = false;
+    ["holder", "seated", "plate", "jawA", "jawB"].forEach(function (k) {
+      var m = meshes[k]; if (!m || !m.on) return; any = true;
+      var b = bounds(m.tris); for (var a = 0; a < 3; a++) { lo[a] = Math.min(lo[a], b[0][a]); hi[a] = Math.max(hi[a], b[1][a]); }
+    });
+    if (!any) return;
+    cam.t = [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, (lo[2] + hi[2]) / 2];
+    var r = Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 2;
+    cam.d = r / Math.sin(cam.fov / 2) * 1.45;
+    var n = faceN || [0, -1, 0], naz = Math.atan2(n[1], n[0]), nel = Math.asin(clamp(n[2], -1, 1));
+    var V0 = { iso: [naz - 0.6, nel + 0.38], front: [naz, nel + 0.04], top: [-Math.PI / 2, 1.5707], plateIso: [-1.85, 0.95] }[view || "iso"];
+    cam.az = V0[0]; cam.el = clamp(V0[1], -1.5, 1.5707);
+    // shift the target so the model sits in the free area right of the dock
+    var dockW = $("#dock").classList.contains("hide") ? 0 : 330, W = Math.max(1, cv.clientWidth);
+    var shiftPx = Math.min(dockW / 2, W / 4);
+    if (shiftPx > 0) pan(shiftPx, 0);
+    draw();
+  }
+  // --- input
+  var ptrs = new Map(), last = null, pinch = null;
+  cv.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+  cv.addEventListener("pointerdown", function (e) { cv.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY, b: e.button, s: e.shiftKey }); });
+  cv.addEventListener("pointerup", function (e) { ptrs.delete(e.pointerId); pinch = null; });
+  cv.addEventListener("pointercancel", function (e) { ptrs.delete(e.pointerId); pinch = null; });
+  cv.addEventListener("pointermove", function (e) {
+    var p = ptrs.get(e.pointerId); if (!p) return;
+    var dx = e.clientX - p.x, dy = e.clientY - p.y; p.x = e.clientX; p.y = e.clientY;
+    if (ptrs.size === 2) {
+      var a = Array.from(ptrs.values()), dist = Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y);
+      if (pinch) cam.d = clamp(cam.d * pinch / dist, 5, 2000);
+      pinch = dist; pan(dx / 2, dy / 2); draw(); return;
+    }
+    if (p.b === 2 || p.b === 1 || e.shiftKey) pan(dx, dy);
+    else { cam.az -= dx * 0.008; cam.el = clamp(cam.el + dy * 0.008, -1.55, 1.5707); }
+    draw();
+  });
+  function pan(dx, dy) {
+    var e = eye(), z = norm3([e[0] - cam.t[0], e[1] - cam.t[1], e[2] - cam.t[2]]), x = norm3(cr3([0, 0, 1], z));
+    if (!isFinite(x[0])) x = [1, 0, 0];
+    var y = cr3(z, x), k = cam.d * Math.tan(cam.fov / 2) * 2 / Math.max(200, cv.clientHeight);
+    for (var a = 0; a < 3; a++) cam.t[a] += (-x[a] * dx + y[a] * dy) * k;
+  }
+  cv.addEventListener("wheel", function (e) { e.preventDefault(); cam.d = clamp(cam.d * Math.exp(e.deltaY * 0.0012), 5, 2000); draw(); }, { passive: false });
+  cv.addEventListener("dblclick", function () { fit(S.tab === "plate" ? "plateIso" : "iso"); });
+  window.addEventListener("resize", draw);
+  var faceN = null;
+  function setFaceN(n) { faceN = n; }
+  return { set: set, clear: clear, draw: draw, fit: fit, cam: cam, setFaceN: setFaceN };
+})();
+
+// ======================================================================= controls
+function setFill(r) { var t = (r.value - r.min) / (r.max - r.min) * 100; r.style.setProperty("--p", t + "%"); }
+function slider(label, get, set, min, max, step, opts) {
+  opts = opts || {};
+  var r = el("input", { type: "range", min: min, max: max, step: step });
+  var n = el("input", { class: "num", type: "number", min: min, max: max, step: step });
+  var fmt = function (v) { var d = step >= 1 ? 0 : step >= 0.1 ? 1 : 2; return (+v).toFixed(d); };
+  r.value = get(); n.value = fmt(get()); setFill(r);
+  r.addEventListener("input", function () { set(+r.value); n.value = fmt(r.value); setFill(r); schedule(); if (opts.after) opts.after(); });
+  r.addEventListener("change", commit);
+  n.addEventListener("change", function () { var v = +n.value; if (!isFinite(v)) v = get(); set(v); r.value = v; setFill(r); n.value = fmt(v); schedule(); commit(); if (opts.after) opts.after(); });
+  return el("div", { class: "row" + (opts.cy ? " cy" : ""), title: opts.title || "" }, [el("label", {}, [label]), r, n]);
+}
+function choice(label, get, set, options, opts) {
+  var s = el("select", {});
+  options.forEach(function (o) { var v = Array.isArray(o) ? o[0] : o, t = Array.isArray(o) ? o[1] : o; s.appendChild(el("option", { value: v }, [t])); });
+  s.value = get();
+  s.addEventListener("change", function () { set(s.value); schedule(); commit(); if (opts && opts.after) opts.after(); });
+  return el("div", { class: "row wide" }, [el("label", {}, [label]), s]);
+}
+function toggle(label, get, set, opts) {
+  var i = el("input", { type: "checkbox" }); i.checked = !!get();
+  i.addEventListener("change", function () { set(i.checked); schedule(); commit(); if (opts && opts.after) opts.after(); });
+  return el("label", { class: "tog" }, [i, el("span", { class: "sw" }), label]);
+}
+function textIn(label, get, set) {
+  var i = el("input", { class: "txt", type: "text", value: get() });
+  i.addEventListener("input", function () { set(i.value); schedule(); });
+  i.addEventListener("change", commit);
+  return el("div", { class: "row wide" }, [el("label", {}, [label]), i]);
+}
+function section(title, kids) { return el("div", { class: "sec" }, [el("h4", {}, [title])].concat(kids)); }
+
+// ======================================================================= plate dock
+var PROF = [["round", "round"], ["flat", "flat"], ["v", "v / ridge"], ["cove", "cove (hollow)"]];
+var SHAPE = [["flat", "flat"], ["dome", "dome"], ["cone", "cone"], ["bowl", "bowl"]];
+var FONTS = ["Georgia", "Times New Roman", "Palatino Linotype", "Book Antiqua", "Garamond", "Arial", "Impact", "Trebuchet MS", "Courier New", "Brush Script MT", "Segoe Script"];
+var LT = {
+  frame: { name: "Frame bead", p: [["inset", "inset", 0, 6, 0.05], ["width", "width", 0.2, 3, 0.05], ["profile", "profile", PROF]] },
+  ring: { name: "Ring", p: [["radius", "radius", 0, 16, 0.05], ["width", "width", 0.1, 4, 0.05], ["profile", "profile", PROF]] },
+  disc: { name: "Disc / dome", p: [["radius", "radius", 0.2, 16.5, 0.05], ["profile", "shape", SHAPE]] },
+  square: { name: "Square", p: [["size", "size", 1, 24, 0.1], ["profile", "shape", SHAPE], ["rotation", "rotate °", -180, 180, 0.5]] },
+  petals: { name: "Petals", p: [["count", "count", 1, 24, 1], ["distance", "distance", 0, 14, 0.05], ["length", "length", 0.3, 10, 0.05], ["width", "width", 0.2, 6, 0.05], ["taper", "taper", -0.9, 0.9, 0.05], ["vein", "center vein", "bool"], ["rotation", "rotate °", -180, 180, 0.5]] },
+  rays: { name: "Rays", p: [["count", "count", 2, 64, 1], ["inner", "inner r", 0, 14, 0.1], ["outer", "outer r", 0.5, 17, 0.1], ["sharpness", "sharpness", 0.5, 12, 0.1], ["fade", "fade", [["none", "none"], ["out", "fade outward"], ["in", "fade inward"]]], ["rotation", "rotate °", -180, 180, 0.5]] },
+  dots: { name: "Dots", p: [["count", "count", 1, 64, 1], ["radius", "ring r", 0, 16, 0.05], ["size", "dot size", 0.1, 4, 0.05], ["center", "center dot", "bool"], ["rotation", "rotate °", -180, 180, 0.5]] },
+  star: { name: "Star / polygon", p: [["points", "points", 3, 24, 1], ["outer", "outer r", 0.5, 16.5, 0.05], ["inner", "inner r", 0.2, 16.5, 0.05], ["profile", "shape", [["pyramid", "pyramid"], ["flat", "flat"]]], ["rotation", "rotate °", -180, 180, 0.5]] },
+  text: { name: "Text", p: [["text", "text", "text"], ["font", "font", FONTS.map(function (f) { return [f, f]; })], ["weight", "weight", [["bold", "bold"], ["normal", "normal"]]], ["size", "size", 2, 24, 0.1], ["x", "x", -12, 12, 0.05], ["y", "y", -12, 12, 0.05], ["rotation", "rotate °", -180, 180, 0.5]] },
+  image: { name: "Image", p: [["src", "image", "image"], ["scale", "scale", 0.2, 3, 0.01], ["invert", "invert", "bool"], ["gamma", "gamma", 0.2, 4, 0.05]] }
+};
+function layerSummary(L) {
+  switch (L.type) {
+    case "ring": return "Ring r" + (+L.radius).toFixed(1);
+    case "disc": return (L.profile === "dome" ? "Dome" : "Disc") + " r" + (+L.radius).toFixed(1);
+    case "petals": return L.count + " petals";
+    case "rays": return L.count + " rays";
+    case "dots": return L.count + " dots";
+    case "star": return L.points + "-point star";
+    case "text": return "Text “" + (L.text || "") + "”";
+    default: return LT[L.type].name;
+  }
+}
+
+function renderPlateDock(body) {
+  var d = S.design;
+  var pre = RC.presets();
+  body.appendChild(section("Start from", [el("div", { class: "chips" }, Object.keys(pre).map(function (k) {
+    return el("button", { class: "chip", onclick: function () {
+      var nd = pre[k]; nd.relief = d.relief == null ? 2.2 : d.relief; S.design = nd; S.sel = null; renderDock(); schedule(true); commit(); say("Loaded preset: " + nd.name);
+    } }, [pre[k].name]);
+  }))]));
+  body.appendChild(section("Surface", [
+    slider("background", function () { return d.background || 0; }, function (v) { d.background = v; }, 0, 2.2, 0.05),
+    slider("smoothing", function () { return d.smooth == null ? 0.12 : d.smooth; }, function (v) { d.smooth = v; }, 0, 0.6, 0.01, { title: "Softens sharp steps so they print cleanly (mm)" }),
+    slider("max relief", function () { return d.relief == null ? 2.2 : d.relief; }, function (v) { d.relief = v; }, 0.4, 4, 0.05, { title: "Everything is clipped to this height above the plate base" })
+  ]));
+  var list = el("div", {});
+  (d.layers || []).forEach(function (L, idx) { list.appendChild(layerRow(L, idx)); });
+  if (!d.layers.length) list.appendChild(el("div", { class: "hint" }, ["No layers yet. Add one below."]));
+  body.appendChild(section("Layers · applied top to bottom", [list]));
+  body.appendChild(section("Add layer", [el("div", { class: "addgrid" }, Object.keys(LT).map(function (t) {
+    return el("button", { onclick: function () {
+      var L = RC.newLayer(t); d.layers.push(L); S.sel = L.id; renderDock(); schedule(true); commit();
+      if (t === "image") $("#imgFile").click();
+    } }, ["+ " + LT[t].name.split(" ")[0]]);
+  }))]));
+  body.appendChild(el("div", { class: "hint", html: "Plate fits a <b>" + P().socket.toFixed(1) + " mm</b> socket. Heights are in mm above the plate base. <b>Raise</b> keeps the higher surface, <b>add</b> stacks, <b>carve</b> cuts in, <b>set</b> overrides." }));
+}
+
+function layerRow(L, idx) {
+  var d = S.design, sel = S.sel === L.id;
+  var wrap = el("div", { class: "layer" + (sel ? " sel" : "") + (L.enabled === false ? " off" : "") });
+  var ib = function (svg, title, fn) { var b = el("button", { class: "ib", title: title, html: svg }); b.addEventListener("click", function (e) { e.stopPropagation(); fn(); }); return b; };
+  var head = el("div", { class: "lh", onclick: function () { S.sel = sel ? null : L.id; renderDock(); } }, [
+    ib(L.enabled === false ? ICON.eyeoff : ICON.eye, "Show / hide", function () { L.enabled = L.enabled === false; renderDock(); schedule(); commit(); }),
+    el("span", { class: "nm" }, [layerSummary(L)]),
+    el("span", { class: "md " + (L.mode || "raise") }, [L.mode || "raise"]),
+    ib(ICON.up, "Move up", function () { if (idx > 0) { d.layers.splice(idx - 1, 0, d.layers.splice(idx, 1)[0]); renderDock(); schedule(); commit(); } }),
+    ib(ICON.down, "Move down", function () { if (idx < d.layers.length - 1) { d.layers.splice(idx + 1, 0, d.layers.splice(idx, 1)[0]); renderDock(); schedule(); commit(); } }),
+    ib(ICON.dup, "Duplicate", function () { var c = deep(L); c.id = RC.newLayer(L.type).id; d.layers.splice(idx + 1, 0, c); S.sel = c.id; renderDock(); schedule(); commit(); }),
+    ib(ICON.del, "Delete", function () { d.layers.splice(idx, 1); if (S.sel === L.id) S.sel = null; renderDock(); schedule(); commit(); })
+  ]);
+  wrap.appendChild(head);
+  if (sel) {
+    var b = el("div", { class: "lb" });
+    var refreshHead = function () { head.querySelector(".nm").textContent = layerSummary(L); var md = head.querySelector(".md"); md.textContent = L.mode; md.className = "md " + L.mode; };
+    b.appendChild(choice("blend", function () { return L.mode || "raise"; }, function (v) { L.mode = v; }, [["raise", "raise (keep higher)"], ["add", "add (stack)"], ["carve", "carve (cut in)"], ["set", "set (override)"]], { after: refreshHead }));
+    b.appendChild(slider(L.mode === "carve" ? "depth" : "height", function () { return L.height || 0; }, function (v) { L.height = v; }, 0, 3, 0.05));
+    b.appendChild(slider("lift", function () { return L.base || 0; }, function (v) { L.base = v; }, 0, 3, 0.05, { title: "Raises the whole shape off the background" }));
+    LT[L.type].p.forEach(function (sp) {
+      var k = sp[0], lab = sp[1];
+      if (sp[2] === "bool") b.appendChild(toggle(lab, function () { return L[k]; }, function (v) { L[k] = v; }));
+      else if (sp[2] === "text") b.appendChild(textIn(lab, function () { return L[k] || ""; }, function (v) { L[k] = v; refreshHead(); }));
+      else if (sp[2] === "image") b.appendChild(el("div", { class: "row wide" }, [el("label", {}, ["image"]), el("button", { class: "btn sm", onclick: function () { imgTarget = L.id; $("#imgFile").click(); } }, [L.src ? "REPLACE IMAGE…" : "CHOOSE IMAGE…"])]));
+      else if (Array.isArray(sp[2])) b.appendChild(choice(lab, function () { return L[k]; }, function (v) { L[k] = v; }, sp[2], { after: refreshHead }));
+      else b.appendChild(slider(lab, function () { return L[k] == null ? 0 : L[k]; }, function (v) { L[k] = v; refreshHead(); }, sp[2], sp[3], sp[4]));
+    });
+    if (L.type === "image") b.appendChild(el("div", { class: "hint" }, ["White = high, black = low. Depth maps and grayscale drawings work best."]));
+    wrap.appendChild(b);
+  }
+  return wrap;
+}
+
+var imgTarget = null;
+$("#imgFile").addEventListener("change", function (e) {
+  var f = e.target.files[0]; e.target.value = "";
+  if (!f) return;
+  var L = S.design.layers.filter(function (x) { return x.id === (imgTarget || S.sel); })[0];
+  if (!L || L.type !== "image") { L = RC.newLayer("image"); S.design.layers.push(L); S.sel = L.id; }
+  imgTarget = null;
+  var url = URL.createObjectURL(f), img = new Image();
+  img.onload = function () {
+    var m = 480, s = Math.min(1, m / Math.max(img.naturalWidth, img.naturalHeight));
+    var c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
+    var x = c.getContext("2d"); x.fillStyle = "#000"; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, 0, 0, c.width, c.height);
+    var id = x.getImageData(0, 0, c.width, c.height), dd = id.data;
+    for (var i = 0; i < dd.length; i += 4) { var g = 0.299 * dd[i] + 0.587 * dd[i + 1] + 0.114 * dd[i + 2]; dd[i] = dd[i + 1] = dd[i + 2] = g; }
+    x.putImageData(id, 0, 0);
+    L.src = c.toDataURL("image/png");
+    URL.revokeObjectURL(url);
+    renderDock(); schedule(true); commit(); say("Image loaded: " + f.name);
+  };
+  img.onerror = function () { say("Could not read that image.", true); };
+  img.src = url;
+});
+
+// ======================================================================= holder dock
+var TYPES = [["post", "POST", "Wraps a square post / upright"], ["edge", "SHELF EDGE", "Clamps the front edge of a shelf"], ["lLeft", "L · LEFT", "Shelf meets a side panel on its left"], ["lRight", "L · RIGHT", "Shelf meets a side panel on its right"],
+  ["postSplit", "SPLIT POST", "Two jaws slide together around a post; the rosette face slides down over them and locks them"],
+  ["edgeSplit", "SPLIT EDGE", "Two jaws slide together over a shelf edge; the rosette face slides in from the side and locks them"]];
+function renderHolderDock(body) {
+  var h = S.holder;
+  var seg = el("div", { class: "seg c", style: "flex-wrap:wrap" }, TYPES.map(function (t) {
+    return el("button", { class: h.type === t[0] ? "on" : "", title: t[2], onclick: function () { h.type = t[0]; needFit = true; renderDock(); schedule(true); commit(); } }, [t[1]]);
+  }));
+  var cur = TYPES.filter(function (t) { return t[0] === h.type; })[0];
+  body.appendChild(section("Holder type", [seg, el("div", { class: "hint" }, [cur[2] + "."])]));
+
+  var split = RC.isSplit(h.type);
+  if (split) {
+    body.appendChild(section("Assembly", [
+      slider("explode", function () { return S.explode; }, function (v) { S.explode = v; }, 0, 1, 0.01, { cy: true, title: "View only: pull the parts apart to see how they fit" }),
+      el("div", { class: "hint", html: "<b>1.</b> Put the jaws on from both sides; their fingers slide into each other in front of the wood. <b>2.</b> Slide the rosette face over the rail" + (h.type === "postSplit" ? " from the top, down to its stop" : " from the side, to its stop") + ". This locks the jaws together. <b>3.</b> Press the plate in." })
+    ]));
+  }
+  var angleHint = el("div", { class: "hint" });
+  var updAngle = function () {
+    angleHint.innerHTML = (h.yaw || h.tilt)
+      ? "Angled holders export as three overlapping solids (clip, wedge, face). Your slicer merges them into one part."
+      : "0° = the rosette faces straight forward.";
+  };
+  updAngle();
+  var chips = el("div", { class: "chips", style: "margin:4px 0 2px" }, [[0, 0, "straight"], [45, 0, "45° corner"], [-45, 0, "−45° corner"], [0, 20, "tip up 20°"], [0, -20, "tip down 20°"]].map(function (c) {
+    return el("button", { class: "chip", onclick: function () { h.yaw = c[0]; h.tilt = c[1]; needFit = true; renderDock(); schedule(true); commit(); } }, [c[2]]);
+  }));
+  if (!split) body.appendChild(section("Rosette angle", [
+    slider("turn ↔ °", function () { return h.yaw; }, function (v) { h.yaw = clamp(v, -60, 60); }, -60, 60, 1, { cy: true, after: updAngle, title: "Rotate the rosette around the vertical axis (+ = to the right)" }),
+    slider("tip ↕ °", function () { return h.tilt; }, function (v) { h.tilt = clamp(v, -45, 45); }, -45, 45, 1, { cy: true, after: updAngle, title: "Tip the rosette up (+) or down (−)" }),
+    chips, angleHint
+  ]));
+
+  var wood = [];
+  if (h.type === "post" || h.type === "postSplit") {
+    wood.push(slider("post size", function () { return h.post; }, function (v) { h.post = v; }, 8, 60, 0.1));
+    wood.push(slider("clip length", function () { return h.length; }, function (v) { h.length = v; }, 10, 80, 0.5));
+    wood.push(toggle("snap lips behind the post", function () { return h.lips; }, function (v) { h.lips = v; }));
+  } else if (h.type === "edge" || h.type === "edgeSplit") {
+    wood.push(slider("shelf thick", function () { return h.shelf; }, function (v) { h.shelf = v; }, 8, 50, 0.1));
+    wood.push(slider("clip length", function () { return h.length; }, function (v) { h.length = v; }, 10, 80, 0.5));
+    wood.push(slider("leg depth", function () { return h.legDepth; }, function (v) { h.legDepth = v; }, 6, 40, 0.5));
+  } else {
+    wood.push(slider("panel thick", function () { return h.panel; }, function (v) { h.panel = v; }, 8, 50, 0.1));
+    wood.push(slider("shelf thick", function () { return h.shelf; }, function (v) { h.shelf = v; }, 8, 50, 0.1));
+    wood.push(slider("arm length", function () { return h.arm; }, function (v) { h.arm = v; }, 20, 90, 0.5));
+    wood.push(slider("leg depth", function () { return h.legDepth; }, function (v) { h.legDepth = v; }, 6, 40, 0.5));
+    wood.push(toggle("leg on the outside of the panel", function () { return h.outerLeg; }, function (v) { h.outerLeg = v; }));
+  }
+  body.appendChild(section("Wood", wood));
+  if (split) body.appendChild(section("Split clamp", [
+    slider("fingers", function () { return h.fingers; }, function (v) { h.fingers = Math.round(v); }, 2, 12, 1, { title: "Number of interleaving fingers (both jaws together)" }),
+    slider("finger gap", function () { return h.fingerGap; }, function (v) { h.fingerGap = v; }, 0.1, 0.6, 0.01, { title: "Gap between neighbouring fingers" }),
+    slider("rail gap", function () { return h.railClearance; }, function (v) { h.railClearance = v; }, 0.05, 0.5, 0.01, { title: "Clearance between the rail and the slot in the face" }),
+    slider("slot rib", function () { return h.railRib; }, function (v) { h.railRib = v; }, 0, 0.6, 0.01, { title: "Friction rib in the slot; grip = slot rib − rail gap" }),
+    el("div", { class: "hint", html: "The face grips the rail by <b>" + Math.max(0, (h.railRib - h.railClearance)).toFixed(2) + " mm</b>. Too stiff to slide? Lower the slot rib by 0.05." })
+  ]));
+
+  body.appendChild(section("Rosette face", [
+    slider("face size", function () { return h.face; }, function (v) { h.face = v; }, 20, 60, 0.5),
+    slider("socket", function () { return h.socket; }, function (v) { h.socket = v; }, 12, 50, 0.5, { title: "Plate size = socket − 2 × plate clearance" }),
+    slider("socket depth", function () { return h.socketDepth; }, function (v) { h.socketDepth = v; }, 1.2, 5, 0.1, { title: "= plate base thickness, so plates sit flush" }),
+    slider("floor", function () { return h.faceFloor; }, function (v) { h.faceFloor = v; }, 0.8, 4, 0.1),
+    toggle("magnet pockets (6×2 holder, 6×1 plate)", function () { return h.magnets; }, function (v) { h.magnets = v; })
+  ]));
+
+  var fitInfo = el("div", { class: "hint" });
+  var updFit = function () {
+    var p = P();
+    fitInfo.innerHTML = "Grip on the wood: <b>" + (p.crushRib - p.fitClearance).toFixed(2) + " mm</b> per side · grip on the plate: <b>" + (p.socketRib - p.socketClearance).toFixed(2) + " mm</b> per side. Print the fit-test slice first, then adjust the ribs in 0.05 mm steps.";
+  };
+  updFit();
+  body.appendChild(section("Fit & tolerances", [
+    slider("wood gap", function () { return h.fitClearance; }, function (v) { h.fitClearance = v; }, 0, 0.6, 0.01, { after: updFit }),
+    slider("crush rib", function () { return h.crushRib; }, function (v) { h.crushRib = v; }, 0, 1, 0.01, { after: updFit }),
+    slider("plate gap", function () { return h.socketClearance; }, function (v) { h.socketClearance = v; }, 0, 0.6, 0.01, { after: updFit }),
+    slider("socket rib", function () { return h.socketRib; }, function (v) { h.socketRib = v; }, 0, 0.8, 0.01, { after: updFit }),
+    slider("rib width", function () { return h.ribWidth; }, function (v) { h.ribWidth = v; }, 0.4, 2, 0.05),
+    slider("wall", function () { return h.wall; }, function (v) { h.wall = v; }, 1.2, 4, 0.1),
+    slider("base plate", function () { return h.base; }, function (v) { h.base = v; }, 0.8, 4, 0.1),
+    fitInfo
+  ]));
+  var orient = { post: "Print standing on its end (as exported). No supports.", edge: "Print standing on its end (as exported). No supports.", lLeft: "Exported face-down when straight, legs-down when angled.", lRight: "Exported face-down when straight, legs-down when angled.",
+    postSplit: "Jaws lie on their leg with the fingers up; the face stands on its bottom end. All as exported, no supports.", edgeSplit: "Jaws lie on their leg with the fingers up; the face stands on its end. All as exported, no supports." }[h.type];
+  body.appendChild(el("div", { class: "hint", html: "<b>Printing:</b> " + orient + " PETG grips best." }));
+}
+
+function renderDock() {
+  var body = $("#dockBody"), st = body.scrollTop; body.innerHTML = "";
+  $("#dockTitle").textContent = S.tab === "plate" ? "PLATE DESIGN" : "HOLDER";
+  if (S.tab === "plate") renderPlateDock(body); else renderHolderDock(body);
+  body.scrollTop = st;
+  $("#mini").style.display = S.tab === "plate" ? "" : "none";
+  $("#woodBtn").style.display = S.tab === "plate" ? "none" : "";
+}
+
+// ======================================================================= tabs / view / keys
+function setTab(t) {
+  var about = t === "about";
+  $("#about").classList.toggle("open", about);
+  Array.prototype.forEach.call(document.querySelectorAll("#tabs button"), function (b) { b.classList.toggle("on", b.dataset.tab === t); });
+  try { history.replaceState(null, "", "#" + t); } catch (e) { location.hash = t; }
+  if (about) { closeMenus(); return; }
+  S.tab = t; needFit = true;
+  renderDock(); schedule(true);
+}
+Array.prototype.forEach.call(document.querySelectorAll("#tabs button"), function (b) { b.addEventListener("click", function () { setTab(b.dataset.tab); }); });
+window.addEventListener("hashchange", function () {
+  var t = location.hash.slice(1), aboutOpen = $("#about").classList.contains("open");
+  if (t === "about" && !aboutOpen) setTab("about");
+  else if ((t === "plate" || t === "holder") && (t !== S.tab || aboutOpen)) setTab(t);
+});
+Array.prototype.forEach.call(document.querySelectorAll("#vt [data-view]"), function (b) {
+  b.addEventListener("click", function () { var v = b.dataset.view; V.fit(S.tab === "plate" && v === "iso" ? "plateIso" : v); });
+});
+$("#woodBtn").addEventListener("click", function () { S.wood = !S.wood; schedule(true); });
+$("#undo").addEventListener("click", undo); $("#redo").addEventListener("click", redo);
+function dock(show) { $("#dock").classList.toggle("hide", !show); $("#dockShow").style.display = show ? "none" : ""; }
+$("#dockHide").addEventListener("click", function () { dock(false); });
+$("#dockShow").addEventListener("click", function () { dock(true); });
+dock(true);
+document.addEventListener("keydown", function (e) {
+  var typing = /INPUT|SELECT|TEXTAREA/.test((e.target || {}).tagName || "");
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { if (typing && e.target.type === "text") return; e.preventDefault(); if (e.shiftKey) redo(); else undo(); return; }
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") { e.preventDefault(); redo(); return; }
+  if (typing) return;
+  if (e.key === "Escape") { closeMenus(); closeModal(); if ($("#about").classList.contains("open")) setTab(S.tab); }
+  else if ($("#about").classList.contains("open")) return;
+  else if (e.key === "Tab") { e.preventDefault(); dock($("#dock").classList.contains("hide")); }
+  else if (e.key === "1") V.fit(S.tab === "plate" ? "plateIso" : "iso");
+  else if (e.key === "2") V.fit("front");
+  else if (e.key === "3") V.fit("top");
+  else if (e.key.toLowerCase() === "w" && S.tab === "holder") { S.wood = !S.wood; schedule(true); }
+});
+
+// ======================================================================= menus / modal
+function closeMenus() { Array.prototype.forEach.call(document.querySelectorAll(".menu"), function (m) { m.classList.remove("open"); }); }
+function openMenu(btn, menu) {
+  var was = menu.classList.contains("open"); closeMenus(); if (was) return;
+  var r = btn.getBoundingClientRect(); menu.classList.add("open");
+  menu.style.top = (r.bottom + 6) + "px"; menu.style.left = Math.max(8, Math.min(window.innerWidth - menu.offsetWidth - 8, r.right - menu.offsetWidth)) + "px";
+}
+$("#exportBtn").addEventListener("click", function (e) { e.stopPropagation(); openMenu(this, $("#exportMenu")); });
+$("#fileBtn").addEventListener("click", function (e) { e.stopPropagation(); openMenu(this, $("#fileMenu")); });
+document.addEventListener("click", function (e) { if (!e.target.closest(".menu")) closeMenus(); });
+function closeModal() { $("#modal").classList.remove("open"); }
+$("#modal").addEventListener("click", function (e) { if (e.target.id === "modal") closeModal(); });
+function modal(title, nodes) { var b = $("#modalBox"); b.innerHTML = ""; b.appendChild(el("h3", {}, [title])); nodes.forEach(function (n) { b.appendChild(n); }); $("#modal").classList.add("open"); }
+
+// ======================================================================= downloads
+var dlNS;
+function getDL() {
+  if (dlNS !== undefined) return Promise.resolve(dlNS);
+  if (window.claude && typeof window.claude.use === "function") {
+    return window.claude.use("downloads").then(function (ns) { dlNS = ns || null; return dlNS; }, function () { dlNS = null; return null; });
+  }
+  dlNS = null; return Promise.resolve(null);
+}
+getDL();
+function saveFile(name, bytes) {
+  return getDL().then(function (ns) {
+    if (ns) {
+      return ns.save({ filename: name, data: new Blob([bytes]) }).then(function () { say("Saved " + name); }, function (err) {
+        var c = err && err.code;
+        if (c === "declined") say("Download cancelled.");
+        else if (c === "rate_limited") say("A download prompt is already open — try again in a moment.", true);
+        else say("Downloads aren't available here (" + (c || "error") + "). Use File → Copy JSON, or open this page from a saved copy.", true);
+      });
+    }
+    var url = URL.createObjectURL(new Blob([bytes]));
+    var a = el("a", { href: url, download: name }); document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+    say("Downloading " + name);
+  });
+}
+
+function slug(s) { return String(s || "design").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "design"; }
+function holderName(p) { if (RC.isSplit(p.type)) return "split_" + (p.type === "postSplit" ? "post" : "edge") + (p.magnets ? "_magnet" : ""); return "holder_" + p.type + (p.yaw ? "_turn" + p.yaw : "") + (p.tilt ? "_tip" + p.tilt : "") + (p.magnets ? "_magnet" : ""); }
+function exportPlateTris() {
+  var p = P(), ext = buildExt(S.design, p, EXPORT_RES);
+  return RC.plateMesh(RC.plateHeights(S.design, p, EXPORT_RES, ext), p);
+}
+function readme(p, what) {
+  if (RC.isSplit(p.type)) return [
+    "ROSETTE STUDIO — split clamp print notes", "",
+    "Contents: " + what.join(", "), "",
+    "PRINT (all as exported, no supports, PETG or PLA, 0.2 mm layers, 3 walls)",
+    "  Jaws lie on the outside of their leg with the fingers pointing up.",
+    "  The face stands on its bottom end, so the locking slot prints vertically.",
+    "  The fit_test_* parts are a 10 mm version of all three; print them first.", "",
+    "ASSEMBLE",
+    "  1. Put the two jaws on the wood from both sides. Their fingers slide into each other in front of it.",
+    "  2. Slide the rosette face over the rail" + (p.type === "postSplit" ? " from the top, down to its stop." : " from the open side, to its stop."),
+    "     The face locks the jaws together. To remove it, slide the face back off the rail.",
+    "  3. Press the plate into the socket. Pry it out with a fingernail in the notch.", "",
+    "FIT",
+    "  Grip on the wood: " + (p.crushRib - p.fitClearance).toFixed(2) + " mm per side (crush ribs).",
+    "  Face on the rail: " + Math.max(0, p.railRib - p.railClearance).toFixed(2) + " mm (friction rib in the slot).",
+    "  Grip on the plate: " + (p.socketRib - p.socketClearance).toFixed(2) + " mm per side.",
+    "  Plate: " + RC.plateSize(p).toFixed(2) + " mm square, base " + p.socketDepth + " mm, relief up to " + p.relief + " mm. Print flat, carving up.",
+    p.magnets ? "  Magnets: 6x2 mm in the face, 6x1 mm in the plate (glue in)." : ""
+  ].filter(function (l) { return l !== ""; }).join("\n") + "\n";
+  var t = p.type, orient = t === "post" || t === "edge" ? "standing on its end, as exported" : ((p.yaw || p.tilt) ? "legs down, rosette face up, as exported" : "face down on the bed, as exported");
+  return [
+    "ROSETTE STUDIO — print notes", "",
+    "Contents: " + what.join(", "), "",
+    "HOLDER (" + t + ", turn " + p.yaw + "°, tip " + p.tilt + "°)",
+    "  Print " + orient + ". " + ((p.yaw || p.tilt) ? "Check the slicer preview for overhangs under the rosette face; supports are rarely needed up to 45 degrees." : "No supports needed.") + " PETG grips best; PLA works.",
+    "  0.2 mm layers, 3 walls.",
+    (p.yaw || p.tilt) ? "  Angled holders are three overlapping solids (clip, wedge, rosette face). Slicers merge them into one part." : "",
+    "  Grip on the wood: " + (p.crushRib - p.fitClearance).toFixed(2) + " mm per side (crush ribs).",
+    "  Print fit_test.stl first (6 mm slice). Too loose or too tight? Change 'crush rib' by 0.05 mm.", "",
+    "PLATE",
+    "  " + RC.plateSize(p).toFixed(2) + " x " + RC.plateSize(p).toFixed(2) + " mm, base " + p.socketDepth + " mm, relief up to " + p.relief + " mm.",
+    "  Print flat, carving up, no supports. Fine layers (0.08-0.12 mm) bring out the carving.",
+    "  Grip in the socket: " + (p.socketRib - p.socketClearance).toFixed(2) + " mm per side. Pry out with a fingernail in the notch.",
+    p.magnets ? "  Magnets: 6x2 mm in the holder, 6x1 mm in the plate (glue in)." : "", ""
+  ].filter(function (l) { return l !== ""; }).join("\n") + "\n";
+}
+function enc(s) { return new TextEncoder().encode(s); }
+function doExport(kind) {
+  closeMenus(); busy(true); say("Building STL…");
+  setTimeout(function () {
+    try {
+      var p = P(), files = [], name = slug(S.design.name || "design");
+      if (kind === "plate" || kind === "all") files.push({ name: "plate_" + name + ".stl", data: RC.toSTL(exportPlateTris(), "plate " + name) });
+      if ((kind === "holder" || kind === "all") && RC.isSplit(p.type)) {
+        RC.splitPrintParts(p, false).forEach(function (pt) { files.push({ name: holderName(p) + "_" + pt.name + ".stl", data: RC.toSTL(pt.tris, pt.name) }); });
+        RC.splitPrintParts(p, true).forEach(function (pt) { files.push({ name: "fit_test_" + pt.name + ".stl", data: RC.toSTL(pt.tris, "fit " + pt.name) }); });
+      } else if (kind === "holder" || kind === "all") {
+        var H = RC.buildHolder(p);
+        files.push({ name: holderName(p) + ".stl", data: RC.toSTL(RC.printOrient(H.tris, p, H.angled), holderName(p)) });
+        files.push({ name: "fit_test_" + (p.type === "post" ? "post" : "edge") + ".stl", data: RC.toSTL(RC.buildFitTest(p), "fit test") });
+      }
+      if (kind === "all") files.push({ name: "design.json", data: enc(designJSON()) });
+      files.push({ name: "PRINT-NOTES.txt", data: enc(readme(p, files.map(function (f) { return f.name; }))) });
+      RC.makeZip(files).then(function (zip) {
+        busy(false);
+        var zname = kind === "plate" ? "rosette_plate_" + name + ".zip" : kind === "holder" ? "rosette_" + holderName(p) + ".zip" : "rosette_" + name + "_set.zip";
+        return saveFile(zname, zip);
+      }).catch(function (e) { busy(false); say("Export failed: " + e.message, true); });
+    } catch (e) { busy(false); console.error(e); say("Export failed: " + e.message, true); }
+  }, 30);
+}
+Array.prototype.forEach.call(document.querySelectorAll("#exportMenu button"), function (b) { b.addEventListener("click", function () { doExport(b.dataset.act); }); });
+
+function designJSON() { return JSON.stringify({ app: "rosette-studio", version: 1, design: S.design, holder: S.holder }, null, 1); }
+function loadJSON(txt) {
+  var o = JSON.parse(txt);
+  if (!o || !o.design || !Array.isArray(o.design.layers)) throw new Error("not a Rosette Studio design");
+  S.design = o.design; S.holder = Object.assign(defaultHolder(), o.holder || {}); S.sel = null; needFit = true;
+  renderDock(); schedule(true); commit(); say("Design loaded.");
+}
+$("#openFile").addEventListener("change", function (e) {
+  var f = e.target.files[0]; e.target.value = ""; if (!f) return;
+  f.text().then(function (t) { try { loadJSON(t); } catch (err) { say("Could not open: " + err.message, true); } });
+});
+Array.prototype.forEach.call(document.querySelectorAll("#fileMenu button"), function (b) {
+  b.addEventListener("click", function () {
+    closeMenus();
+    var a = b.dataset.act;
+    if (a === "save") saveFile("rosette_" + slug(S.design.name) + ".json", enc(designJSON()));
+    else if (a === "load") $("#openFile").click();
+    else if (a === "copy") {
+      var ta = el("textarea", {}); ta.value = designJSON();
+      modal("DESIGN JSON", [
+        el("div", { class: "hint" }, ["Copy this to keep your design, or paste a design here and press Apply."]), ta,
+        el("div", { style: "display:flex;gap:8px;margin-top:10px;justify-content:flex-end" }, [
+          el("button", { class: "btn", onclick: function () { ta.select(); (navigator.clipboard ? navigator.clipboard.writeText(ta.value) : Promise.reject()).then(function () { say("Copied."); }, function () { say("Select the text and press Ctrl+C."); }); } }, ["COPY"]),
+          el("button", { class: "btn cy", onclick: function () { try { loadJSON(ta.value); closeModal(); } catch (e) { say("Invalid JSON: " + e.message, true); } } }, ["APPLY"]),
+          el("button", { class: "btn", onclick: closeModal }, ["CLOSE"])
+        ])
+      ]);
+    } else if (a === "help") {
+      modal("HOW IT WORKS", [el("div", { class: "hint", html:
+        "<p><b>Plate</b>: stack layers (rings, petals, rays, stars, dots, text, an image) to carve a rosette. Everything is in mm. The plate is a " + RC.plateSize(P()).toFixed(1) + " mm square with a " + P().socketDepth + " mm base, so it sits flush in the holder's socket and pops in and out on small crush ribs.</p>" +
+        "<p><b>Holder</b>: choose how it grips your bookcase: a 20×20 <b>post</b>, a <b>shelf edge</b>, or an <b>L</b> where a shelf meets the side panel. <b>Turn</b> and <b>tip</b> angle the rosette, e.g. 45° to face across a corner.</p>" +
+        "<p><b>Export</b> gives a .zip with print-ready STLs, a 6 mm fit-test slice and print notes. Under a shelf, use the other-hand L turned upside down.</p>" +
+        "<p><span class='kbd'>drag</span> orbit · <span class='kbd'>right-drag</span>/<span class='kbd'>shift</span> pan · <span class='kbd'>wheel</span> zoom · <span class='kbd'>dbl-click</span> fit · <span class='kbd'>1</span><span class='kbd'>2</span><span class='kbd'>3</span> views · <span class='kbd'>W</span> wood · <span class='kbd'>Tab</span> panel · <span class='kbd'>Ctrl+Z</span> undo</p>" +
+        "<p>Your work is kept in this browser automatically. Use File → Save to keep a copy.</p>" }),
+        el("div", { style: "text-align:right" }, [el("button", { class: "btn", onclick: closeModal }, ["CLOSE"])])]);
+    }
+  });
+});
+
+// ======================================================================= go
+$("#aboutVersion").textContent = "Version " + APP_VERSION;
+if (REPO_URL) $("#aboutRepo").appendChild(el("a", { href: REPO_URL, target: "_blank", rel: "noopener" }, ["Source on GitHub"]));
+updUndo();
+setTab(S.tab);
+if (startAbout) setTab("about");
+window.__studio = { S: S, P: P, compute: compute, doExport: doExport, V: V };
+})();
+
+</script>
+</body>
+</html>

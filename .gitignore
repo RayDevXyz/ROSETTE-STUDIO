@@ -1,0 +1,6 @@
+tests/out/
+generator/stl/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
